@@ -52,10 +52,112 @@ for root_dir, _, files in os.walk(ROOT):
                     file.write(updated)
                 fixed_count += 1
 
+UI_SCREENS_CONTENT = {
+    "brewing_stand_screen.json": {
+        "namespace": "brewing_stand",
+        "st_brewing_bg": {
+            "type": "image",
+            "texture": "textures/ui/containers/panel/brewing_stand",
+            "size":,
+            "layer": 1
+        },
+        "brewing_stand_panel": {
+            "$show_close_button": False,
+            "type": "stack_panel",
+            "orientation": "horizontal",
+            "size": ["default", 166],
+            "modifications": [
+                {"control_name": "container_gamepad_helpers", "operation": "remove"},
+                {"control_name": "selected_item_details_factory", "operation": "remove"},
+                {"control_name": "item_lock_notification_factory", "operation": "remove"},
+                {"control_name": "flying_item_renderer", "operation": "remove"},
+                {
+                    "array_name": "controls",
+                    "operation": "insert_front",
+                    "value": [
+                        {"brewing_guide_panel@totalutility:brewing_guide.brewing_guide_panel": {}},
+                        {"brewing_guide_center_fold@ryCGE:common.center_fold": {}},
+                        {"st_bg@brewing_stand.st_brewing_bg": {}}
+                    ]
+                },
+                {
+                    "array_name": "controls",
+                    "operation": "insert_back",
+                    "value": [
+                        {"brewing_guide_toolbar_anchor@ryCGE:common.toolbar_anchor": {}}
+                    ]
+                }
+            ]
+        },
+        "brewing_stand_with_guide": {
+            "type": "panel",
+            "controls": [
+                {"container_gamepad_helpers@common.container_gamepad_helpers": {}},
+                {"selected_item_details_factory@common.selected_item_details_factory": {}},
+                {"item_lock_notification_factory@common.item_lock_notification_factory": {}},
+                {"brewing_stand_panel@brewing_stand.brewing_stand_panel": {}},
+                {"flying_item_renderer@common.flying_item_renderer": {"layer": 15}}
+            ]
+        },
+        "brewing_stand_screen": {
+            "$screen_content": "brewing_stand.brewing_stand_with_guide",
+            "$screen_bg_content": "common.screen_background",
+            "$screen_background_alpha": 0.4,
+            "modifications": [
+                {"array_name": "variables", "operation": "remove", "where": {"requires": "$desktop_screen"}},
+                {"array_name": "variables", "operation": "remove", "where": {"requires": "$pocket_screen"}}
+            ]
+        }
+    },
+
+    "smithing_table_2_screen.json": {
+        "namespace": "smithing_table_2",
+        "st_smithing_bg": {
+            "type": "image",
+            "texture": "textures/ui/containers/panel/smithing_table",
+            "size":,
+            "layer": 1
+        },
+        "smithing_table_panel": {
+            "modifications": [
+                {
+                    "array_name": "controls",
+                    "operation": "insert_front",
+                    "value": [{"st_bg@smithing_table_2.st_smithing_bg": {}}]
+                }
+            ]
+        },
+        "toolbar_panel/toolbar_background/toolbar_stack_panel/help_button_panel": {
+            "modifications": [{"control_name": "help_button", "operation": "remove"}]
+        }
+    },
+    "ui_template_tabs.json": {
+        "namespace": "common_tabs",
+        "pocket_tab_help_button": {
+            "modifications": [{"control_name": "help_button", "operation": "remove"}]
+        },
+        "pocket_tab_close_and_help_button": {
+            "size": ["100%", 34],
+            "modifications": [{"control_name": "help_button", "operation": "remove"}]
+        },
+        "tab_close_and_help_button": {
+            "modifications": [{"control_name": "help_button", "operation": "remove"}]
+        }
+    }
+}
+
+for sp in ["aventura", "modo_tecnico", "personalizado"]:
+    for fname, data in UI_SCREENS_CONTENT.items():
+        target_p = os.path.join(ROOT, "subpacks", sp, "ui", fname)
+        os.makedirs(os.path.dirname(target_p), exist_ok=True)
+        with open(target_p, "w", encoding="utf-8") as uf:
+            json.dump(data, uf, indent=2, ensure_ascii=False)
+            uf.write("\n")
+
 desactivado_lang = os.path.join(ROOT, "subpacks", "desactivado", "texts", "en_US.lang")
 os.makedirs(os.path.dirname(desactivado_lang), exist_ok=True)
 if not os.path.exists(desactivado_lang) or os.path.getsize(desactivado_lang) == 0:
     with open(desactivado_lang, "w", encoding="utf-8") as dl:
         dl.write("pack.name=Simple Technician (Desactivado)\n")
 
-print(f"Rutas y sintaxis JSON reparadas en {fixed_count} archivos.")
+print(f"Rutas reparadas en {fixed_count} archivos y 9 pantallas de mesas completadas.")
