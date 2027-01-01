@@ -1,10 +1,9 @@
-pack.name=Simple Technician
-pack.description=Modular utility, dark UI, PvP and technical tools pack for Minecraft Bedrock 1.26.71.1
 
+pack.name=Simple Technician
+pack.description=Simple Technician - Modular Resource Pack (1.26.71.1)
 st.config.master_title=Master Configuration (Subpacks)
 st.config.master_desc=Use the subpack slider above to select: Disabled, Adventure, PvP, Technical or Custom.
 st.config.advanced_title=Advanced Configuration (Custom Mode)
-
 st.opt.aesthetic=World Aesthetics (Ultramarin)
 st.opt.bossbar=Enhanced Boss Bar
 st.opt.guides=Crafting & Anvil Guides
@@ -14,7 +13,6 @@ st.opt.be_tech=3D Technical Projections (Armor Stand)
 st.opt.hitboxes=3D Hitboxes + Mob Health
 st.opt.lightlevel=Floor Light Level Indicator
 st.opt.nofog=Clear Vision (No Fog)
-
 hud.menu.modules_section=Tactical Modules
 hud.menu.crosshair_section=36 Crosshairs Selector
 hud.menu.hotbar_section=Hotbar Style

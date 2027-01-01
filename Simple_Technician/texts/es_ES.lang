@@ -1,10 +1,9 @@
-pack.name=Simple Technician
-pack.description=Pack modular de utilidad, UI oscura, PvP y herramientas técnicas para Minecraft Bedrock 1.26.71.1
 
+pack.name=Simple Technician
+pack.description=Simple Technician - Modular Resource Pack (1.26.71.1)
 st.config.master_title=Configuración Maestra (Subpacks)
 st.config.master_desc=Usa el selector de subpacks arriba para elegir: Desactivado, Aventura, PvP, Técnico o Personalizado.
 st.config.advanced_title=Configuración Avanzada (Personalizado)
-
 st.opt.aesthetic=Estética de Mundo (Ultramarin)
 st.opt.bossbar=Barra de Jefe Mejorada
 st.opt.guides=Guías de Mesas y Yunque
@@ -14,7 +13,6 @@ st.opt.be_tech=Proyecciones 3D (Armor Stand)
 st.opt.hitboxes=Hitboxes 3D + Vida sobre Mobs
 st.opt.lightlevel=Indicador de Nivel de Luz
 st.opt.nofog=Visión Clara sin Niebla
-
 hud.menu.modules_section=Módulos Tácticos
 hud.menu.crosshair_section=Selector de 36 Miras
 hud.menu.hotbar_section=Estilo de Hotbar
