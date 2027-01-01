@@ -1,59 +1,65 @@
 import os
-import shutil
+import re
+import json
 
-ROOT = "Simple_Technician"
-TRASH = "basura"
-SUBPACKS = ["aventura", "modo_tecnico", "modo_pvp", "personalizado"]
-
-os.makedirs(TRASH, exist_ok=True)
-for sp in SUBPACKS:
-    os.makedirs(os.path.join(ROOT, "subpacks", sp), exist_ok=True)
-
-ALLOWED_ROOT = {"manifest.json", "pack_icon.png", "texts", "subpacks"}
-
-for item in os.listdir(ROOT):
-    src = os.path.join(ROOT, item)
-    if item in ALLOWED_ROOT:
-        continue
-    if item in {"ui", "textures", "font"}:
-        for sp in ["aventura", "modo_tecnico", "personalizado"]:
-            dst = os.path.join(ROOT, "subpacks", sp, item)
-            shutil.copytree(src, dst, dirs_exist_ok=True)
-        shutil.rmtree(src)
-    else:
-        dst_trash = os.path.join(TRASH, item)
-        if os.path.exists(dst_trash):
-            shutil.rmtree(dst_trash) if os.path.isdir(dst_trash) else os.remove(dst_trash)
-        shutil.move(src, dst_trash)
-
-if os.path.exists("ZenXvedaUl"):
-    pvp_dir = os.path.join(ROOT, "subpacks", "modo_pvp")
-    pers_dir = os.path.join(ROOT, "subpacks", "personalizado")
-    for folder in ["ui", "textures", "animations", "attachables", "models", "render_controllers", "fogs"]:
-        z_src = os.path.join("ZenXvedaUl", folder)
-        if os.path.exists(z_src):
-            shutil.copytree(z_src, os.path.join(pvp_dir, folder), dirs_exist_ok=True)
-            for root_dir, _, files in os.walk(z_src):
-                rel = os.path.relpath(root_dir, z_src)
-                target_dir = os.path.join(pers_dir, folder, rel)
-                os.makedirs(target_dir, exist_ok=True)
-                for f in files:
-                    prefixed = f"zx_{f}" if f.endswith(".json") and not f.startswith("_") else f
-                    shutil.copy2(os.path.join(root_dir, f), os.path.join(target_dir, prefixed))
-
-OBSOLETE_FILES = [
-    "ui/hud_modules/ore_viz.json",
-    "textures/ui/hud_images/orviz_ic.png",
-    "textures/ui/quick_loot_icon.png",
-    "textures/ui/drop_all_icon.png",
-    "textures/ui/drop_one_icon.png"
+BAKU_DIR = "BakuJavaHi/entity"
+TOTAL_DIR = "TotalUtili/entity"
+OUT_DIRS = [
+    "Simple_Technician/subpacks/modo_pvp/entity",
+    "Simple_Technician/subpacks/modo_tecnico/entity"
 ]
 
-for sp in SUBPACKS:
-    for rel_path in OBSOLETE_FILES:
-        full_path = os.path.join(ROOT, "subpacks", sp, rel_path)
-        if os.path.exists(full_path):
-            trash_target = os.path.join(TRASH, f"{sp}_{os.path.basename(full_path)}")
-            shutil.move(full_path, trash_target)
+def load_clean_json(path):
+    with open(path, "r", encoding="utf-8") as f:
+        text = f.read()
+    text = re.sub(r"//.*", "", text)
+    text = re.sub(r"/\*.*?\*/", "", text, flags=re.DOTALL)
+    text = re.sub(r",\s*([}\]])", r"\1", text)
+    return json.loads(text)
 
-print("Reorganizacion completada. Revisa la carpeta 'basura/' para archivos sobrantes.")
+for out_dir in OUT_DIRS:
+    os.makedirs(out_dir, exist_ok=True)
+
+if not os.path.exists(BAKU_DIR) or not os.path.exists(TOTAL_DIR):
+    print("Aviso: Carpetas base BakuJavaHi/entity o TotalUtili/entity no encontradas. Saltando fusion de mobs.")
+    exit(0)
+
+for filename in os.listdir(BAKU_DIR):
+    if not filename.endswith(".entity.json") or filename == "player.entity.json":
+        continue
+    baku_path = os.path.join(BAKU_DIR, filename)
+    total_path = os.path.join(TOTAL_DIR, filename)
+    if not os.path.exists(total_path):
+        continue
+
+    baku_data = load_clean_json(baku_path)
+    total_data = load_clean_json(total_path)
+    baku_desc = baku_data["minecraft:client_entity"]["description"]
+    total_desc = total_data["minecraft:client_entity"]["description"]
+
+    total_desc.setdefault("materials", {})["hpi_text"] = "entity_alphatest"
+    total_desc.setdefault("materials", {})["emissive"] = "entity_alphatest"
+    total_desc.setdefault("textures", {}).update(baku_desc.get("textures", {}))
+    total_desc.setdefault("geometry", {}).update(baku_desc.get("geometry", {}))
+    total_desc.setdefault("animations", {}).update(baku_desc.get("animations", {}))
+
+    pre_anim = total_desc.setdefault("scripts", {}).setdefault("pre_animation", [])
+    for i, line in enumerate(pre_anim):
+        if "variable.hpi_recent" in line:
+            pre_anim[i] = "variable.hpi_recent = (query.life_time - variable.hpi_hit) < 3.0;"
+
+    anim_list = total_desc["scripts"].setdefault("animate", [])
+    if "baku_baby_scale" in baku_desc.get("animations", {}) and "baku_baby_scale" not in anim_list:
+        anim_list.append("baku_baby_scale")
+
+    rc_list = total_desc.setdefault("render_controllers", [])
+    hitbox_rc = {"controller.render.baku_hitbox": "!query.is_invisible && !query.is_in_ui"}
+    if hitbox_rc not in rc_list:
+        rc_list.append(hitbox_rc)
+
+    for out_dir in OUT_DIRS:
+        out_path = os.path.join(out_dir, filename)
+        with open(out_path, "w", encoding="utf-8") as f:
+            json.dump(total_data, f, indent=2, ensure_ascii=False)
+
+print("Entidades fusionadas correctamente.")
