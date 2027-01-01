@@ -590,11 +590,11 @@
   },
   "1": {
     "type": "image",
-    "texture": "textures/ui/.texture_assets/.hud_images/md_ic"
+    "texture": "textures/ui/textures/ui/hud_images/md_ic"
   },
   "2": {
     "type": "image",
-    "texture": "textures/ui/.texture_assets/.hud_images/ch_ic_s"
+    "texture": "textures/ui/textures/ui/hud_images/ch_ic_s"
   },
   "3": {
     "type": "image",
@@ -724,28 +724,6 @@
           "$button_content": "menu.player_list_icon"
         }
       },
-      {
-        "orebt_pan": {
-          "size": [
-            "33%",
-            "100%"
-          ],
-          "type": "input_panel",
-          "controls": [
-            {
-              "ore@common_toggles.light_content_toggle": {
-                "$toggle_view_binding_name": "ore_viz",
-                "$button_content": "menu.ore_viz_icon",
-                "bindings": [
-                  {
-                    "binding_name": "#player_position_visible",
-                    "binding_name_override": "#enabled",
-                    "binding_condition": "always",
-                    "binding_type": "global"
-                  }
-                ]
-              }
-            },
             {
               "wrnbt@uvi_buttons.red_content_button": {
                 "$button_content": "menu.db_wrn",
@@ -812,7 +790,7 @@
             }
           ],
           "type": "image",
-          "texture": "textures/ui/.texture_assets/.hud_images/db_on",
+          "texture": "textures/ui/textures/ui/hud_images/db_on",
           "size": "$ic_size"
         }
       },
@@ -827,7 +805,7 @@
             }
           ],
           "type": "image",
-          "texture": "textures/ui/.texture_assets/.hud_images/db_off",
+          "texture": "textures/ui/textures/ui/hud_images/db_off",
           "size": "$ic_size"
         }
       }
@@ -835,27 +813,27 @@
   },
   "inventory_hud_icon": {
     "type": "image",
-    "texture": "textures/ui/.texture_assets/.hud_images/ivh",
+    "texture": "textures/ui/textures/ui/hud_images/ivh",
     "size": "$ic_size"
   },
   "hotbar_selector_icon": {
     "type": "image",
-    "texture": "textures/ui/.texture_assets/.hud_images/hbs",
+    "texture": "textures/ui/textures/ui/hud_images/hbs",
     "size": "$ic_size"
   },
   "rgb_xp_icon": {
     "type": "image",
-    "texture": "textures/ui/.texture_assets/.hud_images/rxic",
+    "texture": "textures/ui/textures/ui/hud_images/rxic",
     "size": "$ic_size"
   },
   "ore_viz_icon": {
     "type": "image",
-    "texture": "textures/ui/.texture_assets/.hud_images/orviz_ic",
+    "texture": "textures/ui/textures/ui/hud_images/orviz_ic",
     "size": "$ic_size"
   },
   "player_list_icon": {
     "type": "image",
-    "texture": "textures/ui/.texture_assets/.hud_images/plic",
+    "texture": "textures/ui/textures/ui/hud_images/plic",
     "size": "$ic_size"
   },
   "ch_panel_up@t.i": {
@@ -877,7 +855,7 @@
             {
               "preview": {
                 "type": "image",
-                "texture": "textures/ui/.texture_assets/.hud_images/ch_prev",
+                "texture": "textures/ui/textures/ui/hud_images/ch_prev",
                 "size": [
                   444,
                   150
@@ -975,7 +953,7 @@
             {
               "preview": {
                 "type": "image",
-                "texture": "textures/ui/.texture_assets/.hud_images/hb_prev",
+                "texture": "textures/ui/textures/ui/hud_images/hb_prev",
                 "size": [
                   444,
                   150
@@ -1063,7 +1041,7 @@
             {
               "preview": {
                 "type": "image",
-                "texture": "textures/ui/.texture_assets/.hud_images/hb_prev",
+                "texture": "textures/ui/textures/ui/hud_images/hb_prev",
                 "size": [
                   444,
                   150
@@ -1151,7 +1129,7 @@
             {
               "preview": {
                 "type": "image",
-                "texture": "textures/ui/.texture_assets/.hud_images/gm_prev",
+                "texture": "textures/ui/textures/ui/hud_images/gm_prev",
                 "size": [
                   444,
                   150

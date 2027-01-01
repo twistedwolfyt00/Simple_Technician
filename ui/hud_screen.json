@@ -1,1 +1,190 @@
-{}
+{
+  "root_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "debug_panel@debug.debug_panel": {
+              "anchor_to": "top_left",
+              "anchor_from": "top_left",
+              "layer": 100,
+              "bindings": [
+                {
+                  "binding_type": "view",
+                  "source_control_name": "dim_panel",
+                  "source_property_name": "#toggle_state",
+                  "target_property_name": "#visible"
+                }
+              ]
+            }
+          },
+          { "menu@menu.menu_panel2": {} },
+          {
+            "menu_button@menu.menu_button": {
+              "anchor_to": "top_left",
+              "anchor_from": "top_left",
+              "offset": [ 63, 2 ]
+            }
+          },
+          {
+            "menu_button_close@menu.menu_button_close": {
+              "anchor_to": "top_left",
+              "anchor_from": "top_left",
+              "offset": [ 63, 2 ]
+            }
+          },
+          { "f1_top@hud_essentials.f1_top": {} },
+          { "gg@gamma.gamma_panel": {} },
+          { "tab_playerlist@playerlist.tab_playerlist": {} },
+          { "pwrn@warnings.pwrcontent": {} },
+          {
+            "cust_hb@chotbar.custom_hotbar": {
+              "bindings": [
+                {
+                  "binding_name": "#inventory_touch_button",
+                  "binding_name_override": "#visible"
+                }
+              ]
+            }
+          },
+          {
+            "cust_hb_win@chotbar.custom_hotbar_win": {
+              "bindings": [
+                {
+                  "binding_name": "(not #inventory_touch_button)",
+                  "binding_name_override": "#visible"
+                }
+              ]
+            }
+          },
+          { "selector_stack@hbsl.selector_stack": {} },
+          { "durability_viewer@durability.durability_viewer": {} },
+          { "dd_hud_content@dd_hud.dd_content": {} },
+          { "player_pos@bindings.player_pos": {} },
+          { "day_played@bindings.day_played": {} },
+          { "inventory_hud_content@inv_hud.inventory_hud_content": {} },
+          { "custom_crosshairs@crosshair.custom_crosshairs": {} }
+        ]
+      },
+      {
+        "array_name": "controls",
+        "operation": "insert_back",
+        "value": [
+          { "ui_scale_ref@helpers.ui_scale_ref": {} }
+        ]
+      }
+    ]
+  },
+  "hud_content": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          { "f1_rev_1@hud_essentials.f1_rev_1": {} }
+        ]
+      }
+    ]
+  },
+  "centered_gui_elements/hud_player_rend_desktop": { "ignored": true },
+  "root_panel/chat_stack/number_of_days_played": { "ignored": true },
+  "root_panel/chat_stack/player_position": { "ignored": true },
+  "level_number_border@progress_text_label": {
+    "color": [ 0.0, 0.0, 0.0 ],
+    "layer": 6
+  },
+  "full_progress_bar": {
+    "texture": "textures/gui/hud/xp_bar/normal/full_xp_bar"
+  },
+  "empty_progress_bar": {
+    "texture": "textures/gui/hud/xp_bar/normal/empty_xp_bar"
+  },
+  "progress_bar_nub": {
+    "texture": "textures/ui/null",
+    "controls": [
+      { "expbar_percent_stack2@xpcalc.expbar_percent_stack": {} },
+      {
+        "horse_jump_rend@horse_jump_renderer": {
+          "anchor_from": "bottom_middle",
+          "anchor_to": "bottom_middle",
+          "size": [ 182, 5 ],
+          "layer": 7,
+          "controls": [
+            {
+              "dash_rend@dash_renderer": {
+                "anchor_from": "bottom_middle",
+                "anchor_to": "bottom_middle",
+                "size": [ 182, 5 ],
+                "layer": 7,
+                "controls": [
+                  { "hotbar@hotbar_chooser": { "offset": [ 4, 16 ] } }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      { "xaicecx@xpcalc.calculator": {} },
+      { "posit@corday.posstack": {} },
+      { "dayyit@corday.daystack": {} }
+    ]
+  },
+  "hotbar_slot_selected_image": {
+    "texture": "textures/ui/null",
+    "controls": [
+      { "panelll@cshotbar.custom_selected_hotbar": {} }
+    ],
+    "$slhb_size|default": [ 24, 24 ]
+  },
+  "boss_health_panel": {
+    "controls": [
+      { "boss_name@boss_name_panel": {} },
+      {
+        "ender_dragon_progress_bar_for_collections@bossbar.ender_dragon_progress_bar_for_collections": {
+          "offset": [ 0, 10 ],
+          "bindings": [
+            { "binding_name": "#bossName", "binding_type": "collection", "binding_collection_name": "boss_bars" },
+            { "binding_type": "view", "source_property_name": "(not((#bossName-§1§r)=#bossName))", "target_property_name": "#visible" }
+          ]
+        }
+      },
+      {
+        "wither_progress_bar_for_collections@bossbar.wither_progress_bar_for_collections": {
+          "offset": [ 0, 10 ],
+          "bindings": [
+            { "binding_name": "#bossName", "binding_type": "collection", "binding_collection_name": "boss_bars" },
+            { "binding_type": "view", "source_property_name": "(not((#bossName-§0§r)=#bossName))", "target_property_name": "#visible" }
+          ]
+        }
+      },
+      {
+        "raid_progress_bar_for_collections@bossbar.raid_progress_bar_for_collections": {
+          "offset": [ 0, 10 ],
+          "bindings": [
+            { "binding_name": "#bossName", "binding_type": "collection", "binding_collection_name": "boss_bars" },
+            { "binding_type": "view", "source_property_name": "(not((#bossName-§2§r)=#bossName))", "target_property_name": "#visible" }
+          ]
+        }
+      },
+      {
+        "progress_bar_for_collections@common.progress_bar_for_collections": {
+          "offset": [ 0, 10 ],
+          "bindings": [
+            { "binding_name": "#bossName", "binding_type": "collection", "binding_collection_name": "boss_bars" },
+            { "binding_type": "view", "source_property_name": "((#bossName-'§0§r'-'§1§r'-'§2§r')=#bossName)", "target_property_name": "#visible" }
+          ]
+        }
+      }
+    ]
+  },
+  "hud_screen@common.base_screen": {
+    "$use_loading_bars": false,
+    "always_accepts_input": true,
+    "render_only_when_topmost": false,
+    "send_telemetry": false,
+    "cache_screen": true,
+    "$screen_animations": []
+  }
+}
