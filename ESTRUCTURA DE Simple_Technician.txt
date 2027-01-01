@@ -602,6 +602,17 @@
 │   │   │       ├── ui_common.json
 │   │   │       └── ui_template_tabs.json
 │   │   └── personalizado
+│   │       ├── animation_controllers
+│   │       │   └── baku_hitbox.animation_controllers.json
+│   │       ├── animations
+│   │       │   ├── baku_hitbox.animation.json
+│   │       │   ├── baku_hostile_baby_scale.animation.json
+│   │       │   ├── baku_passive_baby_scale.animation.json
+│   │       │   └── gurjar_ts.animation.json
+│   │       ├── attachables
+│   │       │   └── shield.entity.json
+│   │       ├── entity
+│   │       │   └── armor_stand.entity.json
 │   │       ├── fogs
 │   │       │   ├── bamboo_jungle_fog_setting.json
 │   │       │   ├── bamboo_jungle_hills_fog_setting.json
@@ -676,11 +687,143 @@
 │   │       │   ├── the_end_fog_setting.json
 │   │       │   ├── warm_ocean_fog_setting.json
 │   │       │   └── warped_forest_fog_setting.json
+│   │       ├── models
+│   │       │   └── entity
+│   │       │       ├── baku_hitbox.geo.json
+│   │       │       ├── baku_hostile_box_blaze.geo.json
+│   │       │       ├── baku_hostile_box_bogged.geo.json
+│   │       │       ├── baku_hostile_box_breeze.geo.json
+│   │       │       ├── baku_hostile_box_cave_spider.geo.json
+│   │       │       ├── baku_hostile_box_creaking.geo.json
+│   │       │       ├── baku_hostile_box_creeper.geo.json
+│   │       │       ├── baku_hostile_box_drowned.geo.json
+│   │       │       ├── baku_hostile_box_elder_guardian.geo.json
+│   │       │       ├── baku_hostile_box_enderman.geo.json
+│   │       │       ├── baku_hostile_box_endermite.geo.json
+│   │       │       ├── baku_hostile_box_evocation_illager.geo.json
+│   │       │       ├── baku_hostile_box_ghast.geo.json
+│   │       │       ├── baku_hostile_box_guardian.geo.json
+│   │       │       ├── baku_hostile_box_hoglin.geo.json
+│   │       │       ├── baku_hostile_box_husk.geo.json
+│   │       │       ├── baku_hostile_box_magma_cube.geo.json
+│   │       │       ├── baku_hostile_box_parched.geo.json
+│   │       │       ├── baku_hostile_box_phantom.geo.json
+│   │       │       ├── baku_hostile_box_piglin.geo.json
+│   │       │       ├── baku_hostile_box_piglin_brute.geo.json
+│   │       │       ├── baku_hostile_box_pillager.geo.json
+│   │       │       ├── baku_hostile_box_ravager.geo.json
+│   │       │       ├── baku_hostile_box_shulker.geo.json
+│   │       │       ├── baku_hostile_box_silverfish.geo.json
+│   │       │       ├── baku_hostile_box_skeleton.geo.json
+│   │       │       ├── baku_hostile_box_slime.geo.json
+│   │       │       ├── baku_hostile_box_spider.geo.json
+│   │       │       ├── baku_hostile_box_stray.geo.json
+│   │       │       ├── baku_hostile_box_vex.geo.json
+│   │       │       ├── baku_hostile_box_vindicator.geo.json
+│   │       │       ├── baku_hostile_box_warden.geo.json
+│   │       │       ├── baku_hostile_box_witch.geo.json
+│   │       │       ├── baku_hostile_box_wither.geo.json
+│   │       │       ├── baku_hostile_box_wither_skeleton.geo.json
+│   │       │       ├── baku_hostile_box_zoglin.geo.json
+│   │       │       ├── baku_hostile_box_zombie.geo.json
+│   │       │       ├── baku_hostile_box_zombie_nautilus.geo.json
+│   │       │       ├── baku_hostile_box_zombie_pigman.geo.json
+│   │       │       ├── baku_hostile_box_zombie_villager_v2.geo.json
+│   │       │       ├── baku_passive_box_chicken.geo.json
+│   │       │       ├── baku_passive_box_cow.geo.json
+│   │       │       ├── baku_passive_box_horse.geo.json
+│   │       │       ├── baku_passive_box_pig.geo.json
+│   │       │       ├── baku_passive_box_sheep.geo.json
+│   │       │       └── baku_player_visibility.geo.json
 │   │       ├── particles
 │   │       │   ├── flat_light_level.json
 │   │       │   ├── flat_sky_light_level.json
 │   │       │   ├── light_level.json
 │   │       │   └── light_sky_level.json
+│   │       ├── render_controllers
+│   │       │   ├── baku_hitbox.render_controllers.json
+│   │       │   ├── baku_player_visibility.render_controllers.json
+│   │       │   └── gurjar_ts.render_controllers.json
+│   │       ├── textures
+│   │       │   ├── blocks
+│   │       │   │   ├── fire_0.png
+│   │       │   │   ├── fire_1.png
+│   │       │   │   ├── soul_fire_0.png
+│   │       │   │   └── soul_fire_1.png
+│   │       │   ├── entity
+│   │       │   │   └── baku_hitbox
+│   │       │   │       ├── hitbox.png
+│   │       │   │       ├── mob_hitbox.png
+│   │       │   │       └── player_visibility.png
+│   │       │   ├── items
+│   │       │   │   ├── apple_golden.png
+│   │       │   │   ├── arrow.png
+│   │       │   │   ├── bow_pulling_0.png
+│   │       │   │   ├── bow_pulling_1.png
+│   │       │   │   ├── bow_pulling_2.png
+│   │       │   │   ├── copper_axe.png
+│   │       │   │   ├── copper_sword.png
+│   │       │   │   ├── crossbow_arrow.png
+│   │       │   │   ├── crossbow_firework.png
+│   │       │   │   ├── crossbow_pulling_0.png
+│   │       │   │   ├── crossbow_pulling_1.png
+│   │       │   │   ├── crossbow_pulling_2.png
+│   │       │   │   ├── crossbow_standby.png
+│   │       │   │   ├── diamond_axe.png
+│   │       │   │   ├── diamond_sword.png
+│   │       │   │   ├── ender_pearl.png
+│   │       │   │   ├── gold_axe.png
+│   │       │   │   ├── gold_sword.png
+│   │       │   │   ├── iron_axe.png
+│   │       │   │   ├── iron_sword.png
+│   │       │   │   ├── mace.png
+│   │       │   │   ├── netherite_axe.png
+│   │       │   │   ├── netherite_sword.png
+│   │       │   │   ├── spear
+│   │       │   │   │   ├── copper_spear.png
+│   │       │   │   │   ├── diamond_spear.png
+│   │       │   │   │   ├── gold_spear.png
+│   │       │   │   │   ├── iron_spear.png
+│   │       │   │   │   ├── netherite_spear.png
+│   │       │   │   │   ├── stone_spear.png
+│   │       │   │   │   └── wood_spear.png
+│   │       │   │   ├── stone_axe.png
+│   │       │   │   ├── stone_sword.png
+│   │       │   │   ├── totem.png
+│   │       │   │   ├── trident.png
+│   │       │   │   ├── wind_charge.png
+│   │       │   │   ├── wood_axe.png
+│   │       │   │   └── wood_sword.png
+│   │       │   └── ui
+│   │       │       ├── background_panel.png
+│   │       │       ├── button_border.png
+│   │       │       ├── button_border_hover.png
+│   │       │       ├── button_border_pressed.png
+│   │       │       ├── cell_image.png
+│   │       │       ├── cell_image_invert.png
+│   │       │       ├── crafting_grid_background.png
+│   │       │       ├── crafting_grid_background_opaque.png
+│   │       │       ├── dark_bg.png
+│   │       │       ├── dialog_background.png
+│   │       │       ├── dialog_background_opaque.png
+│   │       │       ├── header_bar.png
+│   │       │       ├── hotbar_slot.png
+│   │       │       ├── inventory_background.png
+│   │       │       ├── inventory_slot.png
+│   │       │       ├── panel_outline.png
+│   │       │       ├── recipe_back_panel.png
+│   │       │       ├── recipe_book_dark_button.png
+│   │       │       ├── recipe_book_dark_button_pressed.png
+│   │       │       ├── recipe_book_light_button.png
+│   │       │       ├── recipe_book_light_button_pressed.png
+│   │       │       ├── scroller_left_track.png
+│   │       │       ├── scroller_right_track.png
+│   │       │       ├── scroller_track.png
+│   │       │       ├── scroller_track_inventory.png
+│   │       │       ├── scroller_track_recipe.png
+│   │       │       ├── slots_bg.png
+│   │       │       ├── spyglass_scope.png
+│   │       │       └── toolbar_background.png
 │   │       └── ui
 │   │           ├── _global_variables.json
 │   │           ├── _ui_defs.json
@@ -1153,4 +1296,4 @@
     ├── list_empty_files.py
     └── merge_mobs.py
 
-119 directories, 1035 files
+133 directories, 1164 files
