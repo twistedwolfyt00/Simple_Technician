@@ -51,7 +51,6 @@ for item in os.listdir(ROOT):
         if os.path.exists(dst_trash):
             shutil.rmtree(dst_trash) if os.path.isdir(dst_trash) else os.remove(dst_trash)
         shutil.move(src, dst_trash)
-
 for sp in ["aventura", "modo_tecnico", "personalizado"]:
     sp_dir = os.path.join(ROOT, "subpacks", sp)
     for asset_folder in SHARED_ASSETS:
@@ -59,6 +58,20 @@ for sp in ["aventura", "modo_tecnico", "personalizado"]:
         if os.path.exists(sp_asset):
             shutil.copytree(sp_asset, os.path.join(ROOT, asset_folder), dirs_exist_ok=True)
             shutil.rmtree(sp_asset)
+
+pvp_dir = os.path.join(ROOT, "subpacks", "modo_pvp")
+tech_dir = os.path.join(ROOT, "subpacks", "modo_tecnico")
+pers_dir = os.path.join(ROOT, "subpacks", "personalizado")
+
+for folder in ["animations", "animation_controllers", "attachables", "entity", "models", "render_controllers", "textures"]:
+    src_pvp = os.path.join(pvp_dir, folder)
+    if os.path.exists(src_pvp):
+        shutil.copytree(src_pvp, os.path.join(pers_dir, folder), dirs_exist_ok=True)
+
+tech_armor_stand = os.path.join(tech_dir, "entity", "armor_stand.entity.json")
+if os.path.exists(tech_armor_stand):
+    os.makedirs(os.path.join(pers_dir, "entity"), exist_ok=True)
+    shutil.copy2(tech_armor_stand, os.path.join(pers_dir, "entity", "armor_stand.entity.json"))
 
 BASE_FLIPBOOK = [
     {"flipbook_texture": "textures/blocks/fire_0", "atlas_tile": "fire_0", "ticks_per_frame": 2},
@@ -72,4 +85,4 @@ os.makedirs(os.path.dirname(fb_path), exist_ok=True)
 with open(fb_path, "w", encoding="utf-8") as f:
     json.dump(BASE_FLIPBOOK, f, indent=2)
 
-print("Arquitectura sin duplicados organizada correctamente.")
+print("Arquitectura sin duplicados y modo personalizado completos.")
