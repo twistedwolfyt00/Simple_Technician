@@ -2,6 +2,9 @@ name: Crear Estructura Simple_Technician
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/crear_estructura.yml'
 
 permissions:
   contents: write
