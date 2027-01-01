@@ -1,4 +1,5 @@
 import os
+import json
 import shutil
 
 ROOT = "Simple_Technician"
@@ -30,6 +31,7 @@ for item in os.listdir("."):
     else:
         shutil.copy2(src, dst)
         os.remove(src)
+
 ALLOWED_ROOT = {"manifest.json", "pack_icon.png", "texts", "subpacks"}
 
 for item in os.listdir(ROOT):
@@ -50,12 +52,27 @@ for item in os.listdir(ROOT):
                 os.remove(dst_trash)
         shutil.move(src, dst_trash)
 
+BASE_FLIPBOOK = [
+    {"flipbook_texture": "textures/blocks/fire_0", "atlas_tile": "fire_0", "ticks_per_frame": 2},
+    {"flipbook_texture": "textures/blocks/fire_1", "atlas_tile": "fire_1", "ticks_per_frame": 2},
+    {"flipbook_texture": "textures/blocks/soul_fire_0", "atlas_tile": "soul_fire_0", "ticks_per_frame": 2},
+    {"flipbook_texture": "textures/blocks/soul_fire_1", "atlas_tile": "soul_fire_1", "ticks_per_frame": 2}
+]
+
+for sp in ["aventura", "modo_tecnico", "personalizado"]:
+    fb_path = os.path.join(ROOT, "subpacks", sp, "textures", "flipbook_textures.json")
+    os.makedirs(os.path.dirname(fb_path), exist_ok=True)
+    with open(fb_path, "w", encoding="utf-8") as f:
+        json.dump(BASE_FLIPBOOK, f, indent=2)
+
 for root_dir, _, files in os.walk(ROOT):
     for f in files:
         if f.endswith(".json"):
             full_p = os.path.join(root_dir, f)
-            if os.path.getsize(full_p) == 0:
+            with open(full_p, "r", encoding="utf-8") as check_f:
+                content = check_f.read().strip()
+            if not content:
                 with open(full_p, "w", encoding="utf-8") as empty_f:
                     empty_f.write("{}\n")
 
-print("Proyecto organizado y archivos JSON vacios inicializados.")
+print("Proyecto organizado, flipbooks reparados y JSON vacios inicializados.")
