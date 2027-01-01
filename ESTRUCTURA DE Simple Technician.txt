@@ -3,18 +3,11 @@
 ├── blocks.json
 ├── flipbook_textures.json
 ├── font
-│   └── .gitkeep
+│   ├── .gitkeep
+│   ├── glyph_F1.png
+│   └── glyph_F5.png
 ├── manifest.json
 ├── pack_icon.png
-├── sounds
-│   ├── damage
-│   │   └── .gitkeep
-│   ├── mob
-│   │   └── player
-│   │       └── attack
-│   │           └── .gitkeep
-│   └── random
-│       └── .gitkeep
 ├── subpacks
 │   ├── aventura
 │   │   ├── biomes_client.json
@@ -94,21 +87,272 @@
 │   └── es_MX.lang
 ├── textures
 │   ├── crosshair
-│   │   └── .gitkeep
+│   │   ├── .gitkeep
+│   │   ├── Iarrow.png
+│   │   ├── Iarrow_dot.png
+│   │   ├── Oarrow.png
+│   │   ├── Oarrow_dot.png
+│   │   ├── balance.png
+│   │   ├── balance_Ssquare.png
+│   │   ├── balance_circle.png
+│   │   ├── balance_circle_dot.png
+│   │   ├── balance_corner.png
+│   │   ├── balance_corner_dot.png
+│   │   ├── balance_dot.png
+│   │   ├── balance_dothalf.png
+│   │   ├── balancehalf.png
+│   │   ├── circle.png
+│   │   ├── circle_dot.png
+│   │   ├── corner.png
+│   │   ├── cornerI.png
+│   │   ├── corner_dot.png
+│   │   ├── cross.png
+│   │   ├── cross_dot.png
+│   │   ├── crosshalf.png
+│   │   ├── default.png
+│   │   ├── default_circle.png
+│   │   ├── default_corner.png
+│   │   ├── default_s.png
+│   │   ├── dot.png
+│   │   ├── heart.png
+│   │   ├── heartr.png
+│   │   ├── horiz.png
+│   │   ├── horiz_Ssquare.png
+│   │   ├── horiz_circle.png
+│   │   ├── horiz_circle_dot.png
+│   │   ├── horiz_dot.png
+│   │   ├── horiz_small.png
+│   │   ├── square.png
+│   │   └── square_dot.png
 │   ├── gui
-│   │   └── .gitkeep
+│   │   ├── .gitkeep
+│   │   └── hud
+│   │       └── xp_bar
+│   │           └── rgb
+│   │               ├── empty_xp_bar.png
+│   │               └── full_xp_bar.png
 │   ├── items
 │   │   └── .gitkeep
 │   ├── misc
-│   │   └── .gitkeep
+│   │   ├── .gitkeep
+│   │   └── pumpkinblur.png
 │   └── ui
-│       └── .gitkeep
+│       ├── .gitkeep
+│       ├── boss
+│       │   ├── dragonhead.png
+│       │   ├── ender_dragon_empty_progress_bar.png
+│       │   ├── ender_dragon_filled_progress_bar.png
+│       │   ├── raid_empty_progress_bar.png
+│       │   ├── raid_filled_progress_bar.png
+│       │   ├── raidoverlay.png
+│       │   ├── wither_empty_progress_bar.png
+│       │   ├── wither_filled_progress_bar.png
+│       │   ├── withereye.png
+│       │   ├── witherhead.png
+│       │   └── witheroverlay.png
+│       ├── containers
+│       │   ├── animations
+│       │   │   ├── anvil_hammer.png
+│       │   │   ├── armors_and_tools_slot_overlay.png
+│       │   │   ├── armors_slot_overlay.png
+│       │   │   ├── bee.png
+│       │   │   ├── brewing_bottle.png
+│       │   │   ├── compass.png
+│       │   │   ├── dye.png
+│       │   │   ├── ender_eye.png
+│       │   │   ├── fox.png
+│       │   │   ├── ingot.png
+│       │   │   ├── magma.png
+│       │   │   ├── map.png
+│       │   │   ├── obsidian.png
+│       │   │   ├── pattern.png
+│       │   │   ├── piston_1.png
+│       │   │   ├── piston_2.png
+│       │   │   ├── pocket_portal.png
+│       │   │   ├── pocket_smithing_armors_and_tools_slot_overlay.png
+│       │   │   ├── pocket_smithing_armors_slot_overlay.png
+│       │   │   ├── pocket_smithing_material_slot_overlay.png
+│       │   │   ├── pocket_smithing_templates_slot_overlay.png
+│       │   │   ├── portal.png
+│       │   │   ├── smithing_hammer.png
+│       │   │   ├── smithing_material_slot_overlay.png
+│       │   │   ├── smithing_templates_slot_overlay.png
+│       │   │   ├── snow_fox.png
+│       │   │   └── stonecutter.png
+│       │   ├── buttons
+│       │   │   ├── armor_stand.png
+│       │   │   ├── armor_stand_hover.png
+│       │   │   ├── armor_stand_pressed.png
+│       │   │   ├── arrow.png
+│       │   │   ├── arrow_active_furnace.png
+│       │   │   ├── arrow_inactive_furnace.png
+│       │   │   ├── arrow_large.png
+│       │   │   ├── banner.png
+│       │   │   ├── banner_outline.png
+│       │   │   ├── beacon_button_default.png
+│       │   │   ├── beacon_button_hover.png
+│       │   │   ├── beacon_button_locked.png
+│       │   │   ├── beacon_button_locked_hover.png
+│       │   │   ├── beacon_button_pressed.png
+│       │   │   ├── beacon_button_pressed_hover.png
+│       │   │   ├── blast_furnace_output_cell_overlay.png
+│       │   │   ├── brewing_arrow_empty.png
+│       │   │   ├── brewing_arrow_full.png
+│       │   │   ├── brewing_fuel.png
+│       │   │   ├── brewing_fuel_bar_empty.png
+│       │   │   ├── brewing_fuel_bar_full.png
+│       │   │   ├── brewing_fuel_empty_pocket.png
+│       │   │   ├── cartography_edit_box_indent.png
+│       │   │   ├── cartography_edit_box_indent_hover.png
+│       │   │   ├── cartography_plus.png
+│       │   │   ├── clear_craft.png
+│       │   │   ├── crafting_toolbar_background.png
+│       │   │   ├── flame_empty_image.png
+│       │   │   ├── flame_full_image.png
+│       │   │   ├── furnace_output_cell_overlay.png
+│       │   │   ├── ingot_image.png
+│       │   │   ├── loom_pattern_book_bg.png
+│       │   │   ├── minecoin.png
+│       │   │   ├── name_tag.png
+│       │   │   ├── name_tag_hover.png
+│       │   │   ├── name_tag_pressed.png
+│       │   │   ├── out_of_stock.png
+│       │   │   ├── plus.png
+│       │   │   ├── pocket_enchanting_default.png
+│       │   │   ├── pocket_enchanting_hover.png
+│       │   │   ├── pocket_enchanting_pressed.png
+│       │   │   ├── pocket_smithing_ingot_image.png
+│       │   │   ├── quick_craft.png
+│       │   │   ├── quick_craft_1.png
+│       │   │   ├── quick_craft_button.png
+│       │   │   ├── quick_craft_button_hover.png
+│       │   │   ├── quick_craft_button_pressed.png
+│       │   │   ├── rope.png
+│       │   │   ├── smithing_edit_box_indent.png
+│       │   │   ├── smithing_edit_box_indent_hover.png
+│       │   │   ├── smithing_guide_middle.png
+│       │   │   ├── smithing_guide_top.png
+│       │   │   ├── smithing_slider_background.png
+│       │   │   ├── smithing_slider_background_hover.png
+│       │   │   ├── smithing_slider_border.png
+│       │   │   ├── smithing_slider_progress.png
+│       │   │   ├── smithing_slider_progress_hover.png
+│       │   │   ├── smoker_output_cell_overlay.png
+│       │   │   ├── stonecutter_quick_craft.png
+│       │   │   ├── trade.png
+│       │   │   ├── trade_arrow.png
+│       │   │   ├── trade_arrow_pressed.png
+│       │   │   ├── trade_progress.png
+│       │   │   ├── trade_progress_empty.png
+│       │   │   ├── trade_progress_possible.png
+│       │   │   └── trade_scroll_bg.png
+│       │   ├── panel
+│       │   │   ├── anvil.png
+│       │   │   ├── barrel.png
+│       │   │   ├── beacon.png
+│       │   │   ├── blast_furnace.png
+│       │   │   ├── brewing_stand.png
+│       │   │   ├── cartography_table.png
+│       │   │   ├── crafter.png
+│       │   │   ├── crafting_inventory.png
+│       │   │   ├── dispenser.png
+│       │   │   ├── dropper.png
+│       │   │   ├── enchanting_table.png
+│       │   │   ├── ender_chest.png
+│       │   │   ├── furnace.png
+│       │   │   ├── grindstone.png
+│       │   │   ├── hopper.png
+│       │   │   ├── horse.png
+│       │   │   ├── large_chest.png
+│       │   │   ├── large_copper_chest.png
+│       │   │   ├── loom.png
+│       │   │   ├── minecart_chest.png
+│       │   │   ├── player_inventory.png
+│       │   │   ├── shulker.png
+│       │   │   ├── small_chest.png
+│       │   │   ├── small_copper_chest.png
+│       │   │   ├── smithing_table.png
+│       │   │   ├── smoker.png
+│       │   │   ├── stonecutter.png
+│       │   │   └── trade.png
+│       │   └── quick_loot
+│       │       ├── auto_place_all.png
+│       │       ├── auto_place_one.png
+│       │       ├── chest.png
+│       │       ├── default.png
+│       │       ├── destroy.png
+│       │       ├── drop_all.png
+│       │       ├── drop_one.png
+│       │       ├── hotbar.png
+│       │       └── inventory.png
+│       ├── hud_images
+│       │   ├── ch_ic_s.png
+│       │   ├── ch_prev.jpeg
+│       │   ├── db_off.png
+│       │   ├── db_on.png
+│       │   ├── f1_button.png
+│       │   ├── gamma_on.png
+│       │   ├── gamma_overlay.png
+│       │   ├── gm_prev.jpg
+│       │   ├── goldenBorder.json
+│       │   ├── goldenBorder.png
+│       │   ├── hb_prev.jpg
+│       │   ├── hbs.png
+│       │   ├── hotbar_double.png
+│       │   ├── hud_tip_text_background_f1.json
+│       │   ├── hud_tip_text_background_f1.png
+│       │   ├── ivh.png
+│       │   ├── md_ic.png
+│       │   ├── orviz_ic.png
+│       │   ├── plic.png
+│       │   ├── rtcic_d.png
+│       │   ├── rtcic_u.png
+│       │   ├── rxic.png
+│       │   ├── sd_nether.png
+│       │   └── sd_overworld.png
+│       └── riyo_modules
+│           └── container_guide
+│               ├── best_item_enchantment_icon.png
+│               ├── best_item_enchantment_order_icon.png
+│               ├── border.json
+│               ├── border.png
+│               ├── color_codes_icon.png
+│               ├── experience_orb.png
+│               ├── formatting_codes_icon.png
+│               ├── nametag_easter_eggs_icon.png
+│               ├── section_sign.png
+│               ├── shield.png
+│               └── xp.png
 └── ui
     ├── _global_variables.json
     ├── _ui_defs.json
     ├── anvil_screen.json
     ├── brewing_stand_screen.json
     ├── chest_screen.json
+    ├── durability_display
+    │   ├── common.json
+    │   ├── config.json
+    │   ├── container_data.json
+    │   └── hud.json
+    ├── hud_modules
+    │   ├── boss_percent.json
+    │   ├── bossbar.json
+    │   ├── coord_and_day.json
+    │   ├── custom_crosshair.json
+    │   ├── custom_hotbar.json
+    │   ├── custom_selected_hotbar.json
+    │   ├── debug.json
+    │   ├── durability.json
+    │   ├── essentials.json
+    │   ├── gamma.json
+    │   ├── hotbar_selector.json
+    │   ├── invent_hud.json
+    │   ├── item_name.json
+    │   ├── menu.json
+    │   ├── ore_viz.json
+    │   ├── playerlist.json
+    │   ├── rgb_xp_bar.json
+    │   └── xp_counter.json
     ├── hud_screen.json
     ├── inventory_screen.json
     ├── mouse_wheel_tweaks
@@ -120,6 +364,7 @@
     ├── st_common.json
     ├── total_utility
     │   ├── brewing_guide.json
+    │   ├── info_bar.json
     │   ├── item_rarity.json
     │   └── quick_buttons_pocket.json
     ├── trade_2_screen.json
@@ -127,4 +372,4 @@
     ├── ui_common.json
     └── ui_template_tabs.json
 
-59 directories, 69 files
+67 directories, 306 files
