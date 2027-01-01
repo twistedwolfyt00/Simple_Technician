@@ -1,0 +1,78 @@
+name: Generar Estructura Simple_Technician
+
+on:
+  workflow_dispatch: # Permite ejecutarlo manualmente con un botón desde la pestaña "Actions"
+
+permissions:
+  contents: write # Permiso necesario para que GitHub cree los archivos y haga commit
+
+jobs:
+  build-structure:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Clonar repositorio
+        uses: actions/checkout@v4
+
+      - name: Crear carpetas y archivos del proyecto
+        run: |
+          ROOT="Simple_Technician"
+
+          # 1. Crear jerarquía completa de carpetas
+          mkdir -p "$ROOT"/{texts,font,textures/{crosshair,gui,items,misc,ui},sounds/{damage,mob/player/attack,random}}
+          mkdir -p "$ROOT"/ui/{mouse_wheel_tweaks,total_utility}
+
+          # Subpacks
+          mkdir -p "$ROOT"/subpacks/desactivado/texts
+          mkdir -p "$ROOT"/subpacks/aventura/{particles,textures/{blocks,environment,ui}}
+          mkdir -p "$ROOT"/subpacks/modo_pvp/{animation_controllers,animations,attachables,entity,fogs,models/entity,render_controllers,ui,textures/{blocks,entity,hpi,items,ui}}
+          mkdir -p "$ROOT"/subpacks/modo_tecnico/{animation_controllers,animations,entity,fogs,models/entity,particles,render_controllers,textures/{blocks,entity,hpi,particles,tech}}
+          mkdir -p "$ROOT"/subpacks/personalizado
+
+          # 2. Crear archivos .lang (traducciones)
+          touch "$ROOT"/texts/{es_ES.lang,es_MX.lang,en_US.lang}
+          touch "$ROOT"/subpacks/desactivado/texts/en_US.lang
+
+          # 3. Crear archivos .json con llaves {} válidas (evita que fallen validadores JSON)
+          JSON_FILES=(
+            "$ROOT/manifest.json"
+            "$ROOT/blocks.json"
+            "$ROOT/flipbook_textures.json"
+            "$ROOT/ui/_ui_defs.json"
+            "$ROOT/ui/_global_variables.json"
+            "$ROOT/ui/pack_settings_screen.json"
+            "$ROOT/ui/st_common.json"
+            "$ROOT/ui/rainbow.json"
+            "$ROOT/ui/hud_screen.json"
+            "$ROOT/ui/inventory_screen.json"
+            "$ROOT/ui/chest_screen.json"
+            "$ROOT/ui/anvil_screen.json"
+            "$ROOT/ui/brewing_stand_screen.json"
+            "$ROOT/ui/smithing_table_2_screen.json"
+            "$ROOT/ui/trade_2_screen.json"
+            "$ROOT/ui/trade_2_screen_pocket.json"
+            "$ROOT/ui/ui_common.json"
+            "$ROOT/ui/ui_template_tabs.json"
+            "$ROOT/ui/mouse_wheel_tweaks/_defs.json"
+            "$ROOT/ui/mouse_wheel_tweaks/main.json"
+            "$ROOT/ui/total_utility/brewing_guide.json"
+            "$ROOT/ui/total_utility/item_rarity.json"
+            "$ROOT/ui/total_utility/quick_buttons_pocket.json"
+            "$ROOT/subpacks/aventura/biomes_client.json"
+          )
+
+          for file in "${JSON_FILES[@]}"; do
+            if [ ! -f "$file" ]; then
+              echo "{}" > "$file"
+            fi
+          done
+
+          # 4. Agregar .gitkeep en carpetas vacías para que Git las rastree y no las ignore
+          find "$ROOT" -type d -empty -exec touch {}/.gitkeep \;
+
+      - name: Guardar cambios en el repositorio (Commit & Push)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add .
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: generar estructura inicial de Simple_Technician" && git push)
