@@ -1,4 +1,5 @@
 import os
+import json
 
 ITEM_INFO_TEXTS = "ItemInfo+v/Item Info+ v1.17/texts"
 OUT_TEXTS = "Simple_Technician/texts"
@@ -17,7 +18,16 @@ TRANSLATIONS = {
         "be_tech": "Proyecciones 3D (Armor Stand)",
         "hitboxes": "Hitboxes 3D + Vida sobre Mobs",
         "lightlevel": "Indicador de Nivel de Luz",
-        "nofog": "Visión Clara sin Niebla"
+        "nofog": "Visión Clara sin Niebla",
+        "modules": "Módulos Tácticos",
+        "crosshair": "Selector de 36 Miras",
+        "hotbar": "Estilo de Hotbar",
+        "mute_chat": "Silenciar Chat",
+        "hide_enchant": "Ocultar Encantamientos",
+        "hide_oscc": "Ocultar Controles Táctiles",
+        "hide_vignette": "Ocultar Viñeta Oscura",
+        "bottom_chat": "Chat Inferior",
+        "coord_warn": "Activa \"Mostrar coordenadas\" en los ajustes del mundo para usar Debug."
     },
     "es_MX": {
         "master_title": "Configuración Maestra (Subpacks)",
@@ -31,7 +41,16 @@ TRANSLATIONS = {
         "be_tech": "Proyecciones 3D (Armor Stand)",
         "hitboxes": "Hitboxes 3D + Vida sobre Mobs",
         "lightlevel": "Indicador de Nivel de Luz",
-        "nofog": "Visión Clara sin Niebla"
+        "nofog": "Visión Clara sin Niebla",
+        "modules": "Módulos Tácticos",
+        "crosshair": "Selector de 36 Miras",
+        "hotbar": "Estilo de Hotbar",
+        "mute_chat": "Silenciar Chat",
+        "hide_enchant": "Ocultar Encantamientos",
+        "hide_oscc": "Ocultar Controles Táctiles",
+        "hide_vignette": "Ocultar Viñeta Oscura",
+        "bottom_chat": "Chat Inferior",
+        "coord_warn": "Activa \"Mostrar coordenadas\" en los ajustes del mundo para usar Debug."
     },
     "en_US": {
         "master_title": "Master Configuration (Subpacks)",
@@ -45,7 +64,16 @@ TRANSLATIONS = {
         "be_tech": "3D Technical Projections (Armor Stand)",
         "hitboxes": "3D Hitboxes + Mob Health",
         "lightlevel": "Floor Light Level Indicator",
-        "nofog": "Clear Vision (No Fog)"
+        "nofog": "Clear Vision (No Fog)",
+        "modules": "Tactical Modules",
+        "crosshair": "36 Crosshairs Selector",
+        "hotbar": "Hotbar Style",
+        "mute_chat": "Mute Chat",
+        "hide_enchant": "Hide Enchantments",
+        "hide_oscc": "Hide Touch Controls",
+        "hide_vignette": "Hide Dark Vignette",
+        "bottom_chat": "Bottom Chat",
+        "coord_warn": "Enable \"Show Coordinates\" in world settings to use Debug."
     },
     "pt_BR": {
         "master_title": "Configuração Mestra (Subpacks)",
@@ -59,7 +87,16 @@ TRANSLATIONS = {
         "be_tech": "Projeções 3D (Suporte de Armadura)",
         "hitboxes": "Hitboxes 3D + Vida dos Mobs",
         "lightlevel": "Indicador de Nível de Luz",
-        "nofog": "Visão Clara sem Neblina"
+        "nofog": "Visão Clara sem Neblina",
+        "modules": "Módulos Táticos",
+        "crosshair": "Seletor de 36 Miras",
+        "hotbar": "Estilo da Hotbar",
+        "mute_chat": "Silenciar Chat",
+        "hide_enchant": "Ocultar Encantamentos",
+        "hide_oscc": "Ocultar Controles de Toque",
+        "hide_vignette": "Ocultar Vinheta Escura",
+        "bottom_chat": "Chat Inferior",
+        "coord_warn": "Ative \"Mostrar coordenadas\" nas opções do mundo para usar o Debug."
     },
     "fr_FR": {
         "master_title": "Configuration Principale (Subpacks)",
@@ -73,7 +110,16 @@ TRANSLATIONS = {
         "be_tech": "Projections 3D (Porte-Armure)",
         "hitboxes": "Hitboxes 3D + Vie des Mobs",
         "lightlevel": "Indicateur de Niveau de Lumière",
-        "nofog": "Vision Claire sans Brouillard"
+        "nofog": "Vision Claire sans Brouillard",
+        "modules": "Modules Tactiques",
+        "crosshair": "Sélecteur de 36 Viseurs",
+        "hotbar": "Style de Barre",
+        "mute_chat": "Couper le Chat",
+        "hide_enchant": "Masquer les Enchantements",
+        "hide_oscc": "Masquer les Commandes Tactiles",
+        "hide_vignette": "Masquer la Vignette Sombre",
+        "bottom_chat": "Chat en Bas",
+        "coord_warn": "Activez \"Afficher les coordonnées\" dans les paramètres du monde."
     },
     "de_DE": {
         "master_title": "Hauptkonfiguration (Subpacks)",
@@ -87,7 +133,16 @@ TRANSLATIONS = {
         "be_tech": "3D-Projektionen (Rüstungsständer)",
         "hitboxes": "3D-Hitboxen + Mob-Leben",
         "lightlevel": "Lichtlevel-Anzeige am Boden",
-        "nofog": "Klare Sicht ohne Nebel"
+        "nofog": "Klare Sicht ohne Nebel",
+        "modules": "Taktische Module",
+        "crosshair": "36 Fadenkreuze",
+        "hotbar": "Hotbar-Stil",
+        "mute_chat": "Chat stummschalten",
+        "hide_enchant": "Verzauberungen ausblenden",
+        "hide_oscc": "Touch-Steuerung ausblenden",
+        "hide_vignette": "Dunkle Vignette ausblenden",
+        "bottom_chat": "Chat unten",
+        "coord_warn": "Aktiviere \"Koordinaten anzeigen\" in den Welteinstellungen für Debug."
     },
     "it_IT": {
         "master_title": "Configurazione Principale (Subpacks)",
@@ -101,7 +156,16 @@ TRANSLATIONS = {
         "be_tech": "Proiezioni 3D (Supporto Armatura)",
         "hitboxes": "Hitbox 3D + Vita dei Mob",
         "lightlevel": "Indicatore Livello Luce",
-        "nofog": "Visione Chiara senza Nebbia"
+        "nofog": "Visione Chiara senza Nebbia",
+        "modules": "Moduli Tattici",
+        "crosshair": "Selettore 36 Mirini",
+        "hotbar": "Stile Hotbar",
+        "mute_chat": "Silenzia Chat",
+        "hide_enchant": "Nascondi Incantesimi",
+        "hide_oscc": "Nascondi Controlli Touch",
+        "hide_vignette": "Nascondi Vignetta Scura",
+        "bottom_chat": "Chat in Basso",
+        "coord_warn": "Attiva \"Mostra coordinate\" nelle impostazioni del mondo per Debug."
     },
     "ru_RU": {
         "master_title": "Основная настройка (Субпаки)",
@@ -115,9 +179,20 @@ TRANSLATIONS = {
         "be_tech": "3D-проекции (Стойка для брони)",
         "hitboxes": "3D-хитбоксы + Здоровье мобов",
         "lightlevel": "Индикатор уровня освещения",
-        "nofog": "Чистый обзор без тумана"
+        "nofog": "Чистый обзор без тумана",
+        "modules": "Тактические модули",
+        "crosshair": "Выбор 36 прицелов",
+        "hotbar": "Стиль хотбара",
+        "mute_chat": "Отключить чат",
+        "hide_enchant": "Скрыть зачарования",
+        "hide_oscc": "Скрыть сенсорное управление",
+        "hide_vignette": "Скрыть тёмную виньетку",
+        "bottom_chat": "Чат снизу",
+        "coord_warn": "Включите \"Показать координаты\" в настройках мира для Debug."
     }
 }
+with open(os.path.join(OUT_TEXTS, "languages.json"), "w", encoding="utf-8") as lf:
+    json.dump(list(TRANSLATIONS.keys()), lf, indent=2)
 
 for lang, t in TRANSLATIONS.items():
     lines = []
@@ -144,9 +219,15 @@ for lang, t in TRANSLATIONS.items():
         f"st.opt.hitboxes={t['hitboxes']}",
         f"st.opt.lightlevel={t['lightlevel']}",
         f"st.opt.nofog={t['nofog']}",
-        "hud.menu.modules_section=Módulos",
-        "hud.menu.crosshair_section=Miras (36)",
-        "hud.menu.hotbar_section=Hotbar"
+        f"hud.menu.modules_section={t['modules']}",
+        f"hud.menu.crosshair_section={t['crosshair']}",
+        f"hud.menu.hotbar_section={t['hotbar']}",
+        f"menu.mute_chat.switch={t['mute_chat']}",
+        f"menu.hide_item_enchant.switch={t['hide_enchant']}",
+        f"menu.hide_oscc.switch={t['hide_oscc']}",
+        f"menu.hide_vignette.switch={t['hide_vignette']}",
+        f"menu.bottom_chat.switch={t['bottom_chat']}",
+        f"menu.show_coordinate.warning={t['coord_warn']}"
     ])
 
     with open(os.path.join(OUT_TEXTS, f"{lang}.lang"), "w", encoding="utf-8") as out:

@@ -22,7 +22,7 @@ for out_dir in OUT_DIRS:
     os.makedirs(out_dir, exist_ok=True)
 
 if not os.path.exists(BAKU_DIR) or not os.path.exists(TOTAL_DIR):
-    print("Aviso: Carpetas base BakuJavaHi/entity o TotalUtili/entity no encontradas. Saltando fusion de mobs.")
+    print("Aviso: Carpetas base no encontradas. Saltando fusion de mobs.")
     sys.exit(0)
 
 for filename in os.listdir(BAKU_DIR):
