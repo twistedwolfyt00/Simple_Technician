@@ -1,1 +1,133 @@
-{}
+{
+  "namespace": "st_common",
+
+  "st_toggle_row": {
+    "type": "panel",
+    "size": [ "100%", 20 ],
+    "controls": [
+      {
+        "label": {
+          "type": "label",
+          "text": "$st_label",
+          "color": [ 1.0, 1.0, 1.0 ],
+          "shadow": true,
+          "anchor_from": "left_middle",
+          "anchor_to": "left_middle",
+          "offset": [ 6, 0 ]
+        }
+      },
+      {
+        "toggle@common_toggles.light_text_toggle": {
+          "size": [ 44, 16 ],
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "offset": [ -6, 0 ],
+          "$toggle_name": "$st_toggle_id",
+          "$toggle_view_binding_name": "$st_toggle_id",
+          "$toggle_default_state": "$st_default_state",
+          "$button_text": "ON / OFF"
+        }
+      }
+    ]
+  },
+
+  "advanced_config_list": {
+    "type": "stack_panel",
+    "orientation": "vertical",
+    "size": [ "100%", "100%c" ],
+    "controls": [
+      {
+        "opt_aesthetic@st_common.st_toggle_row": {
+          "$st_label": "st.opt.aesthetic",
+          "$st_toggle_id": "st_opt_aesthetic",
+          "$st_default_state": true
+        }
+      },
+      {
+        "opt_bossbar@st_common.st_toggle_row": {
+          "$st_label": "st.opt.bossbar",
+          "$st_toggle_id": "st_opt_bossbar",
+          "$st_default_state": true
+        }
+      },
+      {
+        "opt_guides@st_common.st_toggle_row": {
+          "$st_label": "st.opt.guides",
+          "$st_toggle_id": "st_opt_guides",
+          "$st_default_state": true
+        }
+      },
+      {
+        "opt_quick_loot@st_common.st_toggle_row": {
+          "$st_label": "st.opt.quick_loot",
+          "$st_toggle_id": "st_opt_quick_loot",
+          "$st_default_state": true
+        }
+      },
+      {
+        "opt_redstone@st_common.st_toggle_row": {
+          "$st_label": "st.opt.redstone",
+          "$st_toggle_id": "st_opt_redstone",
+          "$st_default_state": true
+        }
+      },
+      {
+        "opt_be_tech@st_common.st_toggle_row": {
+          "$st_label": "st.opt.be_tech",
+          "$st_toggle_id": "st_opt_be_tech",
+          "$st_default_state": true
+        }
+      },
+      {
+        "opt_hitboxes@st_common.st_toggle_row": {
+          "$st_label": "st.opt.hitboxes",
+          "$st_toggle_id": "st_opt_hitboxes",
+          "$st_default_state": true
+        }
+      },
+      {
+        "opt_lightlevel@st_common.st_toggle_row": {
+          "$st_label": "st.opt.lightlevel",
+          "$st_toggle_id": "st_opt_lightlevel",
+          "$st_default_state": true
+        }
+      },
+      {
+        "opt_nofog@st_common.st_toggle_row": {
+          "$st_label": "st.opt.nofog",
+          "$st_toggle_id": "st_opt_nofog",
+          "$st_default_state": true
+        }
+      }
+    ]
+  },
+
+  "advanced_config_panel": {
+    "type": "image",
+    "texture": "textures/ui/dialog_background_hollow_3",
+    "size": [ 230, 195 ],
+    "layer": 950,
+    "controls": [
+      {
+        "header": {
+          "type": "label",
+          "text": "st.config.advanced_title",
+          "color": [ 0.4, 0.85, 1.0 ],
+          "shadow": true,
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "offset": [ 0, 6 ]
+        }
+      },
+      {
+        "list@st_common.advanced_config_list": {
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "size": [ "100%-12px", "100%c" ],
+          "offset": [ 0, 20 ]
+        }
+      }
+    ]
+  }
+}
+

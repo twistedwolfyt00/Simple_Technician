@@ -3,54 +3,55 @@
   "custom_crosshairs": {
     "type": "panel",
     "layer": 10,
+    "$ch_size|default": [ 16, 16 ],
+    "$ig_df|default": true,
     "controls": [
-      {
-        "chdf@crosshair.chdfimg": {}
-      },
-      {
-        "ch1@crosshair.ch1img": {}
-      },
-      {
-        "ch2@crosshair.ch2img": {}
-      },
-      {
-        "ch3@crosshair.ch3img": {}
-      },
-      {
-        "ch4@crosshair.ch4img": {}
-      },
-      {
-        "ch5@crosshair.ch5img": {}
-      },
-      {
-        "ch6@crosshair.ch6img": {}
-      },
-      {
-        "ch7@crosshair.ch7img": {}
-      },
-      {
-        "ch8@crosshair.ch8img": {}
-      },
-      {
-        "ch9@crosshair.ch9img": {}
-      },
-      {
-        "ch10@crosshair.ch10img": {}
-      }
-    ],
-    "$ch_size|default": [
-      16,
-      16
-    ],
-    "$ig_df|default": true
+      { "ch0@crosshair.ch_item": { "$ch": 0, "$tex": "textures/ui/cross_hair" } },
+      { "ch1@crosshair.ch_item": { "$ch": 1, "$tex": "textures/crosshair/default" } },
+      { "ch2@crosshair.ch_item": { "$ch": 2, "$tex": "textures/crosshair/default_s" } },
+      { "ch3@crosshair.ch_item": { "$ch": 3, "$tex": "textures/crosshair/default_circle" } },
+      { "ch4@crosshair.ch_item": { "$ch": 4, "$tex": "textures/crosshair/default_corner" } },
+      { "ch5@crosshair.ch_item": { "$ch": 5, "$tex": "textures/crosshair/cross" } },
+      { "ch6@crosshair.ch_item": { "$ch": 6, "$tex": "textures/crosshair/cross_dot" } },
+      { "ch7@crosshair.ch_item": { "$ch": 7, "$tex": "textures/crosshair/crosshalf" } },
+      { "ch8@crosshair.ch_item": { "$ch": 8, "$tex": "textures/crosshair/dot" } },
+      { "ch9@crosshair.ch_item": { "$ch": 9, "$tex": "textures/crosshair/circle" } },
+      { "ch10@crosshair.ch_item": { "$ch": 10, "$tex": "textures/crosshair/circle_dot" } },
+      { "ch11@crosshair.ch_item": { "$ch": 11, "$tex": "textures/crosshair/square" } },
+      { "ch12@crosshair.ch_item": { "$ch": 12, "$tex": "textures/crosshair/square_dot" } },
+      { "ch13@crosshair.ch_item": { "$ch": 13, "$tex": "textures/crosshair/corner" } },
+      { "ch14@crosshair.ch_item": { "$ch": 14, "$tex": "textures/crosshair/corner_dot" } },
+      { "ch15@crosshair.ch_item": { "$ch": 15, "$tex": "textures/crosshair/cornerI" } },
+      { "ch16@crosshair.ch_item": { "$ch": 16, "$tex": "textures/crosshair/Iarrow" } },
+      { "ch17@crosshair.ch_item": { "$ch": 17, "$tex": "textures/crosshair/Iarrow_dot" } },
+      { "ch18@crosshair.ch_item": { "$ch": 18, "$tex": "textures/crosshair/Oarrow" } },
+      { "ch19@crosshair.ch_item": { "$ch": 19, "$tex": "textures/crosshair/Oarrow_dot" } },
+      { "ch20@crosshair.ch_item": { "$ch": 20, "$tex": "textures/crosshair/balance" } },
+      { "ch21@crosshair.ch_item": { "$ch": 21, "$tex": "textures/crosshair/balance_dot" } },
+      { "ch22@crosshair.ch_item": { "$ch": 22, "$tex": "textures/crosshair/balancehalf" } },
+      { "ch23@crosshair.ch_item": { "$ch": 23, "$tex": "textures/crosshair/balance_dothalf" } },
+      { "ch24@crosshair.ch_item": { "$ch": 24, "$tex": "textures/crosshair/balance_Ssquare" } },
+      { "ch25@crosshair.ch_item": { "$ch": 25, "$tex": "textures/crosshair/balance_circle" } },
+      { "ch26@crosshair.ch_item": { "$ch": 26, "$tex": "textures/crosshair/balance_circle_dot" } },
+      { "ch27@crosshair.ch_item": { "$ch": 27, "$tex": "textures/crosshair/balance_corner" } },
+      { "ch28@crosshair.ch_item": { "$ch": 28, "$tex": "textures/crosshair/balance_corner_dot" } },
+      { "ch29@crosshair.ch_item": { "$ch": 29, "$tex": "textures/crosshair/horiz" } },
+      { "ch30@crosshair.ch_item": { "$ch": 30, "$tex": "textures/crosshair/horiz_small" } },
+      { "ch31@crosshair.ch_item": { "$ch": 31, "$tex": "textures/crosshair/horiz_dot" } },
+      { "ch32@crosshair.ch_item": { "$ch": 32, "$tex": "textures/crosshair/horiz_Ssquare" } },
+      { "ch33@crosshair.ch_item": { "$ch": 33, "$tex": "textures/crosshair/horiz_circle" } },
+      { "ch34@crosshair.ch_item": { "$ch": 34, "$tex": "textures/crosshair/horiz_circle_dot" } },
+      { "ch35@crosshair.ch_item": { "$ch": 35, "$tex": "textures/crosshair/heartr" } },
+      { "ch36@crosshair.ch_item": { "$ch": 36, "$tex": "textures/crosshair/heart" } }
+    ]
   },
-  "chdfimg": {
+  "ch_item": {
     "type": "panel",
     "controls": [
       {
         "texture": {
           "type": "image",
-          "texture": "textures/ui/cross_hair",
+          "texture": "$tex",
           "size": "$ch_size",
           "bindings": [
             {
@@ -65,11 +66,9 @@
       {
         "rgb_texture": {
           "type": "image",
-          "texture": "textures/ui/cross_hair",
+          "texture": "$tex",
           "size": "$ch_size",
-          "anims": [
-            "@crosshair.rgb_1"
-          ],
+          "anims": [ "@crosshair.rgb_1" ],
           "bindings": [
             {
               "binding_type": "view",
@@ -88,478 +87,7 @@
         "source_property_name": "(#slider_value = $ch)",
         "target_property_name": "#visible"
       }
-    ],
-    "$ch": 0
-  },
-  "ch1img": {
-    "type": "panel",
-    "controls": [
-      {
-        "texture": {
-          "type": "image",
-          "texture": "('textures/ui/.texture_assets/.custom_crosshairs/'+$ch)",
-          "size": "$ch_size",
-          "bindings": [
-            {
-              "binding_type": "view",
-              "source_control_name": "rgb_ch",
-              "source_property_name": "(not (#toggle_state))",
-              "target_property_name": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "rgb_texture": {
-          "type": "image",
-          "texture": "('textures/ui/.texture_assets/.custom_crosshairs/'+$ch)",
-          "size": "$ch_size",
-          "anims": [
-            "@crosshair.rgb_1"
-          ],
-          "bindings": [
-            {
-              "binding_type": "view",
-              "source_control_name": "rgb_ch",
-              "source_property_name": "#toggle_state",
-              "target_property_name": "#visible"
-            }
-          ]
-        }
-      }
-    ],
-    "bindings": [
-      {
-        "binding_type": "view",
-        "source_control_name": "cc_s",
-        "source_property_name": "(#slider_value = $ch)",
-        "target_property_name": "#visible"
-      }
-    ],
-    "$ch": 1
-  },
-  "ch2img": {
-    "type": "panel",
-    "controls": [
-      {
-        "texture": {
-          "type": "image",
-          "texture": "('textures/ui/.texture_assets/.custom_crosshairs/'+$ch)",
-          "size": "$ch_size",
-          "bindings": [
-            {
-              "binding_type": "view",
-              "source_control_name": "rgb_ch",
-              "source_property_name": "(not (#toggle_state))",
-              "target_property_name": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "rgb_texture": {
-          "type": "image",
-          "texture": "('textures/ui/.texture_assets/.custom_crosshairs/'+$ch)",
-          "size": "$ch_size",
-          "anims": [
-            "@crosshair.rgb_1"
-          ],
-          "bindings": [
-            {
-              "binding_type": "view",
-              "source_control_name": "rgb_ch",
-              "source_property_name": "#toggle_state",
-              "target_property_name": "#visible"
-            }
-          ]
-        }
-      }
-    ],
-    "bindings": [
-      {
-        "binding_type": "view",
-        "source_control_name": "cc_s",
-        "source_property_name": "(#slider_value = $ch)",
-        "target_property_name": "#visible"
-      }
-    ],
-    "$ch": 2
-  },
-  "ch3img": {
-    "type": "panel",
-    "controls": [
-      {
-        "texture": {
-          "type": "image",
-          "texture": "('textures/ui/.texture_assets/.custom_crosshairs/'+$ch)",
-          "size": "$ch_size",
-          "bindings": [
-            {
-              "binding_type": "view",
-              "source_control_name": "rgb_ch",
-              "source_property_name": "(not (#toggle_state))",
-              "target_property_name": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "rgb_texture": {
-          "type": "image",
-          "texture": "('textures/ui/.texture_assets/.custom_crosshairs/'+$ch)",
-          "size": "$ch_size",
-          "anims": [
-            "@crosshair.rgb_1"
-          ],
-          "bindings": [
-            {
-              "binding_type": "view",
-              "source_control_name": "rgb_ch",
-              "source_property_name": "#toggle_state",
-              "target_property_name": "#visible"
-            }
-          ]
-        }
-      }
-    ],
-    "bindings": [
-      {
-        "binding_type": "view",
-        "source_control_name": "cc_s",
-        "source_property_name": "(#slider_value = $ch)",
-        "target_property_name": "#visible"
-      }
-    ],
-    "$ch": 3
-  },
-  "ch4img": {
-    "type": "panel",
-    "controls": [
-      {
-        "texture": {
-          "type": "image",
-          "texture": "('textures/ui/.texture_assets/.custom_crosshairs/'+$ch)",
-          "size": "$ch_size",
-          "bindings": [
-            {
-              "binding_type": "view",
-              "source_control_name": "rgb_ch",
-              "source_property_name": "(not (#toggle_state))",
-              "target_property_name": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "rgb_texture": {
-          "type": "image",
-          "texture": "('textures/ui/.texture_assets/.custom_crosshairs/'+$ch)",
-          "size": "$ch_size",
-          "anims": [
-            "@crosshair.rgb_1"
-          ],
-          "bindings": [
-            {
-              "binding_type": "view",
-              "source_control_name": "rgb_ch",
-              "source_property_name": "#toggle_state",
-              "target_property_name": "#visible"
-            }
-          ]
-        }
-      }
-    ],
-    "bindings": [
-      {
-        "binding_type": "view",
-        "source_control_name": "cc_s",
-        "source_property_name": "(#slider_value = $ch)",
-        "target_property_name": "#visible"
-      }
-    ],
-    "$ch": 4
-  },
-  "ch5img": {
-    "type": "panel",
-    "controls": [
-      {
-        "texture": {
-          "type": "image",
-          "texture": "('textures/ui/.texture_assets/.custom_crosshairs/'+$ch)",
-          "size": "$ch_size",
-          "bindings": [
-            {
-              "binding_type": "view",
-              "source_control_name": "rgb_ch",
-              "source_property_name": "(not (#toggle_state))",
-              "target_property_name": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "rgb_texture": {
-          "type": "image",
-          "texture": "('textures/ui/.texture_assets/.custom_crosshairs/'+$ch)",
-          "size": "$ch_size",
-          "anims": [
-            "@crosshair.rgb_1"
-          ],
-          "bindings": [
-            {
-              "binding_type": "view",
-              "source_control_name": "rgb_ch",
-              "source_property_name": "#toggle_state",
-              "target_property_name": "#visible"
-            }
-          ]
-        }
-      }
-    ],
-    "bindings": [
-      {
-        "binding_type": "view",
-        "source_control_name": "cc_s",
-        "source_property_name": "(#slider_value = $ch)",
-        "target_property_name": "#visible"
-      }
-    ],
-    "$ch": 5
-  },
-  "ch6img": {
-    "type": "panel",
-    "controls": [
-      {
-        "texture": {
-          "type": "image",
-          "texture": "('textures/ui/.texture_assets/.custom_crosshairs/'+$ch)",
-          "size": "$ch_size",
-          "bindings": [
-            {
-              "binding_type": "view",
-              "source_control_name": "rgb_ch",
-              "source_property_name": "(not (#toggle_state))",
-              "target_property_name": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "rgb_texture": {
-          "type": "image",
-          "texture": "('textures/ui/.texture_assets/.custom_crosshairs/'+$ch)",
-          "size": "$ch_size",
-          "anims": [
-            "@crosshair.rgb_1"
-          ],
-          "bindings": [
-            {
-              "binding_type": "view",
-              "source_control_name": "rgb_ch",
-              "source_property_name": "#toggle_state",
-              "target_property_name": "#visible"
-            }
-          ]
-        }
-      }
-    ],
-    "bindings": [
-      {
-        "binding_type": "view",
-        "source_control_name": "cc_s",
-        "source_property_name": "(#slider_value = $ch)",
-        "target_property_name": "#visible"
-      }
-    ],
-    "$ch": 6
-  },
-  "ch7img": {
-    "type": "panel",
-    "controls": [
-      {
-        "texture": {
-          "type": "image",
-          "texture": "('textures/ui/.texture_assets/.custom_crosshairs/'+$ch)",
-          "size": "$ch_size",
-          "bindings": [
-            {
-              "binding_type": "view",
-              "source_control_name": "rgb_ch",
-              "source_property_name": "(not (#toggle_state))",
-              "target_property_name": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "rgb_texture": {
-          "type": "image",
-          "texture": "('textures/ui/.texture_assets/.custom_crosshairs/'+$ch)",
-          "size": "$ch_size",
-          "anims": [
-            "@crosshair.rgb_1"
-          ],
-          "bindings": [
-            {
-              "binding_type": "view",
-              "source_control_name": "rgb_ch",
-              "source_property_name": "#toggle_state",
-              "target_property_name": "#visible"
-            }
-          ]
-        }
-      }
-    ],
-    "bindings": [
-      {
-        "binding_type": "view",
-        "source_control_name": "cc_s",
-        "source_property_name": "(#slider_value = $ch)",
-        "target_property_name": "#visible"
-      }
-    ],
-    "$ch": 7
-  },
-  "ch8img": {
-    "type": "panel",
-    "controls": [
-      {
-        "texture": {
-          "type": "image",
-          "texture": "('textures/ui/.texture_assets/.custom_crosshairs/'+$ch)",
-          "size": "$ch_size",
-          "bindings": [
-            {
-              "binding_type": "view",
-              "source_control_name": "rgb_ch",
-              "source_property_name": "(not (#toggle_state))",
-              "target_property_name": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "rgb_texture": {
-          "type": "image",
-          "texture": "('textures/ui/.texture_assets/.custom_crosshairs/'+$ch)",
-          "size": "$ch_size",
-          "anims": [
-            "@crosshair.rgb_1"
-          ],
-          "bindings": [
-            {
-              "binding_type": "view",
-              "source_control_name": "rgb_ch",
-              "source_property_name": "#toggle_state",
-              "target_property_name": "#visible"
-            }
-          ]
-        }
-      }
-    ],
-    "bindings": [
-      {
-        "binding_type": "view",
-        "source_control_name": "cc_s",
-        "source_property_name": "(#slider_value = $ch)",
-        "target_property_name": "#visible"
-      }
-    ],
-    "$ch": 8
-  },
-  "ch9img": {
-    "type": "panel",
-    "controls": [
-      {
-        "texture": {
-          "type": "image",
-          "texture": "('textures/ui/.texture_assets/.custom_crosshairs/'+$ch)",
-          "size": "$ch_size",
-          "bindings": [
-            {
-              "binding_type": "view",
-              "source_control_name": "rgb_ch",
-              "source_property_name": "(not (#toggle_state))",
-              "target_property_name": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "rgb_texture": {
-          "type": "image",
-          "texture": "('textures/ui/.texture_assets/.custom_crosshairs/'+$ch)",
-          "size": "$ch_size",
-          "anims": [
-            "@crosshair.rgb_1"
-          ],
-          "bindings": [
-            {
-              "binding_type": "view",
-              "source_control_name": "rgb_ch",
-              "source_property_name": "#toggle_state",
-              "target_property_name": "#visible"
-            }
-          ]
-        }
-      }
-    ],
-    "bindings": [
-      {
-        "binding_type": "view",
-        "source_control_name": "cc_s",
-        "source_property_name": "(#slider_value = $ch)",
-        "target_property_name": "#visible"
-      }
-    ],
-    "$ch": 9
-  },
-  "ch10img": {
-    "type": "panel",
-    "controls": [
-      {
-        "texture": {
-          "type": "image",
-          "texture": "('textures/ui/.texture_assets/.custom_crosshairs/'+$ch)",
-          "size": "$ch_size",
-          "bindings": [
-            {
-              "binding_type": "view",
-              "source_control_name": "rgb_ch",
-              "source_property_name": "(not (#toggle_state))",
-              "target_property_name": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "rgb_texture": {
-          "type": "image",
-          "texture": "('textures/ui/.texture_assets/.custom_crosshairs/'+$ch)",
-          "size": "$ch_size",
-          "anims": [
-            "@crosshair.rgb_1"
-          ],
-          "bindings": [
-            {
-              "binding_type": "view",
-              "source_control_name": "rgb_ch",
-              "source_property_name": "#toggle_state",
-              "target_property_name": "#visible"
-            }
-          ]
-        }
-      }
-    ],
-    "bindings": [
-      {
-        "binding_type": "view",
-        "source_control_name": "cc_s",
-        "source_property_name": "(#slider_value = $ch)",
-        "target_property_name": "#visible"
-      }
-    ],
-    "$ch": 10
+    ]
   },
   "rgb_template": {
     "anim_type": "color",
@@ -567,81 +95,33 @@
     "$custom_anim_duration|default": 0.8
   },
   "rgb_1@rgb_template": {
-    "from": [
-      0.1,
-      0.1,
-      0.7
-    ],
-    "to": [
-      0.7,
-      0.1,
-      0.7
-    ],
+    "from": [ 0.1, 0.1, 0.7 ],
+    "to": [ 0.7, 0.1, 0.7 ],
     "next": "@crosshair.rgb_2"
   },
   "rgb_2@rgb_template": {
-    "from": [
-      0.7,
-      0.1,
-      0.7
-    ],
-    "to": [
-      0.7,
-      0.1,
-      0.1
-    ],
+    "from": [ 0.7, 0.1, 0.7 ],
+    "to": [ 0.7, 0.1, 0.1 ],
     "next": "@crosshair.rgb_3"
   },
   "rgb_3@rgb_template": {
-    "from": [
-      0.7,
-      0.1,
-      0.1
-    ],
-    "to": [
-      0.7,
-      0.7,
-      0.1
-    ],
+    "from": [ 0.7, 0.1, 0.1 ],
+    "to": [ 0.7, 0.7, 0.1 ],
     "next": "@crosshair.rgb_4"
   },
   "rgb_4@rgb_template": {
-    "from": [
-      0.7,
-      0.7,
-      0.1
-    ],
-    "to": [
-      0.1,
-      0.7,
-      0.1
-    ],
+    "from": [ 0.7, 0.7, 0.1 ],
+    "to": [ 0.1, 0.7, 0.1 ],
     "next": "@crosshair.rgb_5"
   },
   "rgb_5@rgb_template": {
-    "from": [
-      0.1,
-      0.7,
-      0.1
-    ],
-    "to": [
-      0.1,
-      0.7,
-      0.7
-    ],
+    "from": [ 0.1, 0.7, 0.1 ],
+    "to": [ 0.1, 0.7, 0.7 ],
     "next": "@crosshair.rgb_6"
   },
   "rgb_6@rgb_template": {
-    "from": [
-      0.1,
-      0.7,
-      0.7
-    ],
-    "to": [
-      0.1,
-      0.1,
-      0.7
-    ],
+    "from": [ 0.1, 0.7, 0.7 ],
+    "to": [ 0.1, 0.1, 0.7 ],
     "next": "@crosshair.rgb_1"
   }
 }
