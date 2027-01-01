@@ -1,7 +1,5 @@
 .
 ├── ESTRUCTURA DE Simple Technician.txt
-├── blocks.json
-├── flipbook_textures.json
 ├── font
 │   ├── .gitkeep
 │   ├── glyph_F1.png
@@ -9,6 +7,7 @@
 ├── manifest.json
 ├── pack_icon.png
 ├── scripts
+│   ├── build_langs.py
 │   └── merge_mobs.py
 ├── subpacks
 │   ├── aventura
@@ -20,6 +19,7 @@
 │   │       │   └── .gitkeep
 │   │       ├── environment
 │   │       │   └── .gitkeep
+│   │       ├── flipbook_textures.json
 │   │       └── ui
 │   │           └── .gitkeep
 │   ├── desactivado
@@ -59,6 +59,7 @@
 │   │   │   └── .gitkeep
 │   │   ├── animations
 │   │   │   └── .gitkeep
+│   │   ├── blocks.json
 │   │   ├── entity
 │   │   │   ├── .gitkeep
 │   │   │   └── armor_stand.entity.json
@@ -80,14 +81,16 @@
 │   │       │   └── .gitkeep
 │   │       ├── particles
 │   │       │   └── .gitkeep
-│   │       └── tech
-│   │           └── .gitkeep
+│   │       ├── tech
+│   │       │   └── .gitkeep
+│   │       └── terrain_texture.json
 │   └── personalizado
 │       └── .gitkeep
 ├── texts
 │   ├── en_US.lang
 │   ├── es_ES.lang
-│   └── es_MX.lang
+│   ├── es_MX.lang
+│   └── languages.json
 ├── textures
 │   ├── crosshair
 │   │   ├── .gitkeep
@@ -127,6 +130,7 @@
 │   │   ├── horiz_small.png
 │   │   ├── square.png
 │   │   └── square_dot.png
+│   ├── flipbook_textures.json
 │   ├── gui
 │   │   ├── .gitkeep
 │   │   └── hud
@@ -373,4 +377,4 @@
     ├── ui_common.json
     └── ui_template_tabs.json
 
-68 directories, 306 files
+68 directories, 310 files
