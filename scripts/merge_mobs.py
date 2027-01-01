@@ -1,5 +1,6 @@
 import os
 import re
+import sys
 import json
 
 BAKU_DIR = "BakuJavaHi/entity"
@@ -20,6 +21,10 @@ def load_clean_json(path):
 for out_dir in OUT_DIRS:
     os.makedirs(out_dir, exist_ok=True)
 
+if not os.path.exists(BAKU_DIR) or not os.path.exists(TOTAL_DIR):
+    print("Aviso: Carpetas base BakuJavaHi/entity o TotalUtili/entity no encontradas. Saltando fusion de mobs.")
+    sys.exit(0)
+
 for filename in os.listdir(BAKU_DIR):
     if not filename.endswith(".entity.json") or filename == "player.entity.json":
         continue
@@ -32,6 +37,7 @@ for filename in os.listdir(BAKU_DIR):
     total_data = load_clean_json(total_path)
     baku_desc = baku_data["minecraft:client_entity"]["description"]
     total_desc = total_data["minecraft:client_entity"]["description"]
+
     total_desc.setdefault("materials", {})["hpi_text"] = "entity_alphatest"
     total_desc.setdefault("materials", {})["emissive"] = "entity_alphatest"
     total_desc.setdefault("textures", {}).update(baku_desc.get("textures", {}))
