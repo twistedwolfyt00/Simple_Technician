@@ -1,0 +1,18 @@
+
+pack.name=Simple Technician
+pack.description=Simple Technician - Modular Resource Pack (1.26.71.1)
+st.config.master_title=Configuração Mestra (Subpacks)
+st.config.master_desc=Use o seletor acima para escolher: Desativado, Aventura, PvP, Técnico ou Personalizado.
+st.config.advanced_title=Configuração Avançada (Personalizado)
+st.opt.aesthetic=Estética de Mundo (Ultramarin)
+st.opt.bossbar=Barra de Chefe Melhorada
+st.opt.guides=Guias de Bancadas e Bigorna
+st.opt.quick_loot=Botões Rápidos em Baús
+st.opt.redstone=Redstone e Blocos Direcionais
+st.opt.be_tech=Projeções 3D (Suporte de Armadura)
+st.opt.hitboxes=Hitboxes 3D + Vida dos Mobs
+st.opt.lightlevel=Indicador de Nível de Luz
+st.opt.nofog=Visão Clara sem Neblina
+hud.menu.modules_section=Módulos
+hud.menu.crosshair_section=Miras (36)
+hud.menu.hotbar_section=Hotbar

@@ -1,0 +1,18 @@
+
+pack.name=Simple Technician
+pack.description=Simple Technician - Modular Resource Pack (1.26.71.1)
+st.config.master_title=Основная настройка (Субпаки)
+st.config.master_desc=Выберите режим выше: Отключено, Приключение, PvP, Технический или Свой.
+st.config.advanced_title=Расширенная настройка (Свой режим)
+st.opt.aesthetic=Эстетика мира (Ultramarin)
+st.opt.bossbar=Улучшенная полоса босса
+st.opt.guides=Гайды верстаков и наковальни
+st.opt.quick_loot=Быстрые кнопки в сундуках
+st.opt.redstone=Направленный редстоун
+st.opt.be_tech=3D-проекции (Стойка для брони)
+st.opt.hitboxes=3D-хитбоксы + Здоровье мобов
+st.opt.lightlevel=Индикатор уровня освещения
+st.opt.nofog=Чистый обзор без тумана
+hud.menu.modules_section=Módulos
+hud.menu.crosshair_section=Miras (36)
+hud.menu.hotbar_section=Hotbar
