@@ -1,7 +1,130 @@
 .
 ├── ESTRUCTURA DE Simple Technician.txt
-└── pack_icon.png
+├── blocks.json
+├── flipbook_textures.json
+├── font
+│   └── .gitkeep
+├── manifest.json
+├── pack_icon.png
+├── sounds
+│   ├── damage
+│   │   └── .gitkeep
+│   ├── mob
+│   │   └── player
+│   │       └── attack
+│   │           └── .gitkeep
+│   └── random
+│       └── .gitkeep
+├── subpacks
+│   ├── aventura
+│   │   ├── biomes_client.json
+│   │   ├── particles
+│   │   │   └── .gitkeep
+│   │   └── textures
+│   │       ├── blocks
+│   │       │   └── .gitkeep
+│   │       ├── environment
+│   │       │   └── .gitkeep
+│   │       └── ui
+│   │           └── .gitkeep
+│   ├── desactivado
+│   │   └── texts
+│   │       └── en_US.lang
+│   ├── modo_pvp
+│   │   ├── animation_controllers
+│   │   │   └── .gitkeep
+│   │   ├── animations
+│   │   │   └── .gitkeep
+│   │   ├── attachables
+│   │   │   └── .gitkeep
+│   │   ├── entity
+│   │   │   └── .gitkeep
+│   │   ├── fogs
+│   │   │   └── .gitkeep
+│   │   ├── models
+│   │   │   └── entity
+│   │   │       └── .gitkeep
+│   │   ├── render_controllers
+│   │   │   └── .gitkeep
+│   │   ├── textures
+│   │   │   ├── blocks
+│   │   │   │   └── .gitkeep
+│   │   │   ├── entity
+│   │   │   │   └── .gitkeep
+│   │   │   ├── hpi
+│   │   │   │   └── .gitkeep
+│   │   │   ├── items
+│   │   │   │   └── .gitkeep
+│   │   │   └── ui
+│   │   │       └── .gitkeep
+│   │   └── ui
+│   │       └── .gitkeep
+│   ├── modo_tecnico
+│   │   ├── animation_controllers
+│   │   │   └── .gitkeep
+│   │   ├── animations
+│   │   │   └── .gitkeep
+│   │   ├── entity
+│   │   │   └── .gitkeep
+│   │   ├── fogs
+│   │   │   └── .gitkeep
+│   │   ├── models
+│   │   │   └── entity
+│   │   │       └── .gitkeep
+│   │   ├── particles
+│   │   │   └── .gitkeep
+│   │   ├── render_controllers
+│   │   │   └── .gitkeep
+│   │   └── textures
+│   │       ├── blocks
+│   │       │   └── .gitkeep
+│   │       ├── entity
+│   │       │   └── .gitkeep
+│   │       ├── hpi
+│   │       │   └── .gitkeep
+│   │       ├── particles
+│   │       │   └── .gitkeep
+│   │       └── tech
+│   │           └── .gitkeep
+│   └── personalizado
+│       └── .gitkeep
+├── texts
+│   ├── en_US.lang
+│   ├── es_ES.lang
+│   └── es_MX.lang
+├── textures
+│   ├── crosshair
+│   │   └── .gitkeep
+│   ├── gui
+│   │   └── .gitkeep
+│   ├── items
+│   │   └── .gitkeep
+│   ├── misc
+│   │   └── .gitkeep
+│   └── ui
+│       └── .gitkeep
+└── ui
+    ├── _global_variables.json
+    ├── _ui_defs.json
+    ├── anvil_screen.json
+    ├── brewing_stand_screen.json
+    ├── chest_screen.json
+    ├── hud_screen.json
+    ├── inventory_screen.json
+    ├── mouse_wheel_tweaks
+    │   ├── _defs.json
+    │   └── main.json
+    ├── pack_settings_screen.json
+    ├── rainbow.json
+    ├── smithing_table_2_screen.json
+    ├── st_common.json
+    ├── total_utility
+    │   ├── brewing_guide.json
+    │   ├── item_rarity.json
+    │   └── quick_buttons_pocket.json
+    ├── trade_2_screen.json
+    ├── trade_2_screen_pocket.json
+    ├── ui_common.json
+    └── ui_template_tabs.json
 
-1 directory, 2 files
- 1
- 
+59 directories, 69 files
