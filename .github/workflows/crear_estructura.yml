@@ -1,87 +1,117 @@
-name: Generar Estructura Simple_Technician
+name: Crear Estructura Simple_Technician
 
 on:
-  workflow_dispatch: # Permite ejecutarlo manualmente desde la pestaña "Actions"
-
-# Evita que dos ejecuciones choquen entre sí al mismo tiempo
-concurrency:
-  group: repo-updates-${{ github.ref }}
-  cancel-in-progress: false
+  workflow_dispatch:
 
 permissions:
-  contents: write # Permiso necesario para crear carpetas, archivos y hacer push
+  contents: write
 
 jobs:
-  build-structure:
+  crear-estructura:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Clonar repositorio
+      - name: Descargar repositorio
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-      - name: Crear carpetas y archivos del proyecto
+      - name: Generar carpetas y archivos base
         run: |
           ROOT="Simple_Technician"
 
-          # 1. Crear jerarquía completa de carpetas
-          mkdir -p "$ROOT"/{texts,font,textures/{crosshair,gui,items,misc,ui},sounds/{damage,mob/player/attack,random}}
-          mkdir -p "$ROOT"/ui/{mouse_wheel_tweaks,total_utility}
+          # 1. Carpetas principales
+          mkdir -p "$ROOT/texts"
+          mkdir -p "$ROOT/font"
+          mkdir -p "$ROOT/textures/crosshair"
+          mkdir -p "$ROOT/textures/gui"
+          mkdir -p "$ROOT/textures/items"
+          mkdir -p "$ROOT/textures/misc"
+          mkdir -p "$ROOT/textures/ui"
+          mkdir -p "$ROOT/sounds/damage"
+          mkdir -p "$ROOT/sounds/mob/player/attack"
+          mkdir -p "$ROOT/sounds/random"
+          mkdir -p "$ROOT/ui/mouse_wheel_tweaks"
+          mkdir -p "$ROOT/ui/total_utility"
 
-          # Subpacks
-          mkdir -p "$ROOT"/subpacks/desactivado/texts
-          mkdir -p "$ROOT"/subpacks/aventura/{particles,textures/{blocks,environment,ui}}
-          mkdir -p "$ROOT"/subpacks/modo_pvp/{animation_controllers,animations,attachables,entity,fogs,models/entity,render_controllers,ui,textures/{blocks,entity,hpi,items,ui}}
-          mkdir -p "$ROOT"/subpacks/modo_tecnico/{animation_controllers,animations,entity,fogs,models/entity,particles,render_controllers,textures/{blocks,entity,hpi,particles,tech}}
-          mkdir -p "$ROOT"/subpacks/personalizado
+          # 2. Subpacks
+          mkdir -p "$ROOT/subpacks/desactivado/texts"
+          mkdir -p "$ROOT/subpacks/aventura/particles"
+          mkdir -p "$ROOT/subpacks/aventura/textures/blocks"
+          mkdir -p "$ROOT/subpacks/aventura/textures/environment"
+          mkdir -p "$ROOT/subpacks/aventura/textures/ui"
 
-          # 2. Crear archivos .lang (traducciones)
-          touch "$ROOT"/texts/{es_ES.lang,es_MX.lang,en_US.lang}
-          touch "$ROOT"/subpacks/desactivado/texts/en_US.lang
+          mkdir -p "$ROOT/subpacks/modo_pvp/animation_controllers"
+          mkdir -p "$ROOT/subpacks/modo_pvp/animations"
+          mkdir -p "$ROOT/subpacks/modo_pvp/attachables"
+          mkdir -p "$ROOT/subpacks/modo_pvp/entity"
+          mkdir -p "$ROOT/subpacks/modo_pvp/fogs"
+          mkdir -p "$ROOT/subpacks/modo_pvp/models/entity"
+          mkdir -p "$ROOT/subpacks/modo_pvp/render_controllers"
+          mkdir -p "$ROOT/subpacks/modo_pvp/ui"
+          mkdir -p "$ROOT/subpacks/modo_pvp/textures/blocks"
+          mkdir -p "$ROOT/subpacks/modo_pvp/textures/entity"
+          mkdir -p "$ROOT/subpacks/modo_pvp/textures/hpi"
+          mkdir -p "$ROOT/subpacks/modo_pvp/textures/items"
+          mkdir -p "$ROOT/subpacks/modo_pvp/textures/ui"
 
-          # 3. Crear archivos .json con llaves {} válidas (no sobrescribe si ya existen)
-          JSON_FILES=(
-            "$ROOT/manifest.json"
-            "$ROOT/blocks.json"
-            "$ROOT/flipbook_textures.json"
-            "$ROOT/ui/_ui_defs.json"
-            "$ROOT/ui/_global_variables.json"
-            "$ROOT/ui/pack_settings_screen.json"
-            "$ROOT/ui/st_common.json"
-            "$ROOT/ui/rainbow.json"
-            "$ROOT/ui/hud_screen.json"
-            "$ROOT/ui/inventory_screen.json"
-            "$ROOT/ui/chest_screen.json"
-            "$ROOT/ui/anvil_screen.json"
-            "$ROOT/ui/brewing_stand_screen.json"
-            "$ROOT/ui/smithing_table_2_screen.json"
-            "$ROOT/ui/trade_2_screen.json"
-            "$ROOT/ui/trade_2_screen_pocket.json"
-            "$ROOT/ui/ui_common.json"
-            "$ROOT/ui/ui_template_tabs.json"
-            "$ROOT/ui/mouse_wheel_tweaks/_defs.json"
-            "$ROOT/ui/mouse_wheel_tweaks/main.json"
-            "$ROOT/ui/total_utility/brewing_guide.json"
-            "$ROOT/ui/total_utility/item_rarity.json"
-            "$ROOT/ui/total_utility/quick_buttons_pocket.json"
+          mkdir -p "$ROOT/subpacks/modo_tecnico/animation_controllers"
+          mkdir -p "$ROOT/subpacks/modo_tecnico/animations"
+          mkdir -p "$ROOT/subpacks/modo_tecnico/entity"
+          mkdir -p "$ROOT/subpacks/modo_tecnico/fogs"
+          mkdir -p "$ROOT/subpacks/modo_tecnico/models/entity"
+          mkdir -p "$ROOT/subpacks/modo_tecnico/particles"
+          mkdir -p "$ROOT/subpacks/modo_tecnico/render_controllers"
+          mkdir -p "$ROOT/subpacks/modo_tecnico/textures/blocks"
+          mkdir -p "$ROOT/subpacks/modo_tecnico/textures/entity"
+          mkdir -p "$ROOT/subpacks/modo_tecnico/textures/hpi"
+          mkdir -p "$ROOT/subpacks/modo_tecnico/textures/particles"
+          mkdir -p "$ROOT/subpacks/modo_tecnico/textures/tech"
+
+          mkdir -p "$ROOT/subpacks/personalizado"
+
+          # 3. Archivos de idioma (.lang)
+          touch "$ROOT/texts/es_ES.lang"
+          touch "$ROOT/texts/es_MX.lang"
+          touch "$ROOT/texts/en_US.lang"
+          touch "$ROOT/subpacks/desactivado/texts/en_US.lang"
+
+          # 4. Archivos JSON iniciales
+          for file in \
+            "$ROOT/manifest.json" \
+            "$ROOT/blocks.json" \
+            "$ROOT/flipbook_textures.json" \
+            "$ROOT/ui/_ui_defs.json" \
+            "$ROOT/ui/_global_variables.json" \
+            "$ROOT/ui/pack_settings_screen.json" \
+            "$ROOT/ui/st_common.json" \
+            "$ROOT/ui/rainbow.json" \
+            "$ROOT/ui/hud_screen.json" \
+            "$ROOT/ui/inventory_screen.json" \
+            "$ROOT/ui/chest_screen.json" \
+            "$ROOT/ui/anvil_screen.json" \
+            "$ROOT/ui/brewing_stand_screen.json" \
+            "$ROOT/ui/smithing_table_2_screen.json" \
+            "$ROOT/ui/trade_2_screen.json" \
+            "$ROOT/ui/trade_2_screen_pocket.json" \
+            "$ROOT/ui/ui_common.json" \
+            "$ROOT/ui/ui_template_tabs.json" \
+            "$ROOT/ui/mouse_wheel_tweaks/_defs.json" \
+            "$ROOT/ui/mouse_wheel_tweaks/main.json" \
+            "$ROOT/ui/total_utility/brewing_guide.json" \
+            "$ROOT/ui/total_utility/item_rarity.json" \
+            "$ROOT/ui/total_utility/quick_buttons_pocket.json" \
             "$ROOT/subpacks/aventura/biomes_client.json"
-          )
-
-          for file in "${JSON_FILES[@]}"; do
+          do
             if [ ! -f "$file" ]; then
               echo "{}" > "$file"
             fi
           done
 
-          # 4. Agregar .gitkeep en carpetas vacías para que Git las conserve
+          # 5. Archivos .gitkeep para que Git guarde las carpetas vacías
           find "$ROOT" -type d -empty -exec touch {}/.gitkeep \;
 
-      - name: Guardar cambios en el repositorio (Commit & Push)
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@https://github.com"
-          git add .
-          if ! git diff --staged --quiet; then
-            git commit -m "chore: generar estructura inicial de Simple_Technician"
-            git pull --rebase origin main
-            git push
-          fi
+      - name: Subir cambios a GitHub
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: crear estructura de Simple_Technician [skip ci]"
