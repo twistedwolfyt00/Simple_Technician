@@ -20,11 +20,12 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Organizar proyecto, detectar pendientes y residuos
+      - name: Organizar proyecto, reparar rutas y auditar
         run: |
           python3 scripts/assemble_subpacks.py
           python3 scripts/merge_mobs.py
           python3 scripts/build_langs.py
+          python3 scripts/fix_hud_paths.py
           python3 scripts/list_empty_files.py
           python3 scripts/detect_leftovers.py
 
@@ -38,7 +39,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@https://github.com"
           git add -A
-          git diff --staged --quiet || git commit -m "chore: organizar proyecto, listar pendientes y auditar residuos"
+          git diff --staged --quiet || git commit -m "chore: ejecutar scripts de organizacion, limpieza y auditoria"
           git push
 
       - name: Validar sintaxis JSON en Simple_Technician

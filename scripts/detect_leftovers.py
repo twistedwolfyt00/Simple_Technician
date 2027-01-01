@@ -5,11 +5,11 @@ ROOT = "Simple_Technician"
 OUT_REPORT = "REPORTE_RESIDUOS.txt"
 
 RESIDUE_PATTERNS = {
-    "HUD+Rework (rutas ocultas)": r"\.texture_assets|\.ui_assets|ore_viz|orviz_ic",
-    "TotalUtili (rutas originales)": r"riyo_modules|total_utility/quick_loot_icon|drop_all_icon|drop_one_icon",
-    "MouseWheel (rutas originales)": r"déesse_modules|deesse_modules",
-    "Ultramarin (shaders/PBR no soportados)": r"_mers|heightmap|normal_map",
-    "BE_Tech_RP (material custom)": r"\"be_tech_rp\"|be_tech_rp\.material"
+    "HUD+Rework (rutas ocultas o descartadas)": r"\.texture_assets|\.ui_assets|ore_viz|orviz_ic|\.bossbar",
+    "TotalUtili (rutas viejas de iconos)": r"total_utility/quick_loot_icon|drop_all_icon|drop_one_icon|brewing_guide/ii",
+    "MouseWheel (ruta carpeta vieja)": r"déesse_modules|deesse_modules/",
+    "Ultramarin (shaders/PBR o entorno descartado)": r"_mers|heightmap|normal_map|textures/environment/",
+    "BE_Tech_RP (material custom viejo)": r"be_tech_rp\.material"
 }
 
 findings = []

@@ -1,7 +1,6 @@
 {
-	"file_signature": "Itzriyo157",
-	"namespace": "deesse_mouseWheelTweaks_defs",
-	"flags": {
-		"$is_move_all_def": false
-	}
+  "namespace": "deesse_mouseWheelTweaks_defs",
+  "flags": {
+    "$is_move_all_def": false
+  }
 }

@@ -1,8 +1,6 @@
-// Created by @Itzriyo157
-// Do not use any code without my permission!
 {
-  "file_signature": "Itzriyo157",
   "namespace": "deesse_mouseWheelTweaks",
+
   "main": {
     "ignored": "($item_collection_name = 'recipe_book')",
     "type": "button",
@@ -49,10 +47,12 @@
       }
     ]
   },
+
   "move_all_input@deesse_mouseWheelTweaks.move_one_input": {
     "$state": "#toggle_state",
     "$pressed_button_name": "button.container_auto_place"
   },
+
   "move_one_input": {
     "$state": "(not #toggle_state)",
     "$pressed_button_name": "button.container_auto_place_one",
@@ -87,12 +87,10 @@
       }
     ]
   },
+
   "switch_mode_bind@deesse_mouseWheelTweaks_defs.flags": {
     "type": "panel",
-    "size": [
-      0,
-      0
-    ],
+    "size": [ 0, 0 ],
     "controls": [
       {
         "mouseWheelTweaks_mode_tog@common.toggle": {
