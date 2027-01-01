@@ -109,7 +109,6 @@ UI_SCREENS_CONTENT = {
             ]
         }
     },
-
     "smithing_table_2_screen.json": {
         "namespace": "smithing_table_2",
         "st_smithing_bg": {
