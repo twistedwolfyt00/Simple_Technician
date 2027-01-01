@@ -55,7 +55,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@https://github.com"
-          git add Simple_Technician basura "ESTRUCTURA DE Simple_Technician.txt"
+          git add Simple_Technician "ESTRUCTURA DE Simple_Technician.txt"
+          [ -n "$(ls -A basura 2>/dev/null)" ] && git add basura || true
           git diff --staged --quiet || git commit -m "chore: reorganizar subpacks, limpiar basura y actualizar estructura"
           git push
 
