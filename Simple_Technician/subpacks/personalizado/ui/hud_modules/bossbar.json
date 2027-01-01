@@ -23,7 +23,7 @@
   },
   "ender_dragon_empty_progress_bar": {
     "type": "image",
-    "texture": "textures/ui/.texture_assets/.bossbar/ender_dragon_empty_progress_bar",
+    "texture": "textures/ui/boss/ender_dragon_empty_progress_bar",
     "size": [
       270,
       35
@@ -32,7 +32,7 @@
       {
         "drghd": {
           "type": "image",
-          "texture": "textures/ui/.texture_assets/.bossbar/dragonhead",
+          "texture": "textures/ui/boss/dragonhead",
           "size": [
             29,
             35
@@ -55,7 +55,7 @@
   },
   "ender_dragon_filled_progress_bar": {
     "type": "image",
-    "texture": "textures/ui/.texture_assets/.bossbar/ender_dragon_filled_progress_bar",
+    "texture": "textures/ui/boss/ender_dragon_filled_progress_bar",
     "clip_direction": "left",
     "bindings": [
       {
@@ -95,7 +95,7 @@
   },
   "wither_empty_progress_bar": {
     "type": "image",
-    "texture": "textures/ui/.texture_assets/.bossbar/wither_empty_progress_bar",
+    "texture": "textures/ui/boss/wither_empty_progress_bar",
     "size": [
       208,
       17
@@ -104,7 +104,7 @@
       {
         "wthhd": {
           "type": "image",
-          "texture": "textures/ui/.texture_assets/.bossbar/witherhead",
+          "texture": "textures/ui/boss/witherhead",
           "layer": 3,
           "size": [
             62,
@@ -115,7 +115,7 @@
       {
         "wthhd": {
           "type": "image",
-          "texture": "textures/ui/.texture_assets/.bossbar/witheroverlay",
+          "texture": "textures/ui/boss/witheroverlay",
           "layer": 3,
           "size": [
             180,
@@ -126,7 +126,7 @@
       {
         "wthhdyy": {
           "type": "image",
-          "texture": "textures/ui/.texture_assets/.bossbar/withereye",
+          "texture": "textures/ui/boss/withereye",
           "layer": 4,
           "size": [
             51,
@@ -163,7 +163,7 @@
   },
   "wither_filled_progress_bar": {
     "type": "image",
-    "texture": "textures/ui/.texture_assets/.bossbar/wither_filled_progress_bar",
+    "texture": "textures/ui/boss/wither_filled_progress_bar",
     "clip_direction": "left",
     "bindings": [
       {
@@ -203,7 +203,7 @@
   },
   "raid_empty_progress_bar": {
     "type": "image",
-    "texture": "textures/ui/.texture_assets/.bossbar/raid_empty_progress_bar",
+    "texture": "textures/ui/boss/raid_empty_progress_bar",
     "size": [
       237,
       19
@@ -212,7 +212,7 @@
       {
         "rdovr": {
           "type": "image",
-          "texture": "textures/ui/.texture_assets/.bossbar/raidoverlay",
+          "texture": "textures/ui/boss/raidoverlay",
           "layer": 3
         }
       }
@@ -231,7 +231,7 @@
   },
   "raid_filled_progress_bar": {
     "type": "image",
-    "texture": "textures/ui/.texture_assets/.bossbar/raid_filled_progress_bar",
+    "texture": "textures/ui/boss/raid_filled_progress_bar",
     "clip_direction": "left",
     "bindings": [
       {
