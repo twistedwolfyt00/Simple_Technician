@@ -8,6 +8,8 @@
 │   └── glyph_F5.png
 ├── manifest.json
 ├── pack_icon.png
+├── scripts
+│   └── merge_mobs.py
 ├── subpacks
 │   ├── aventura
 │   │   ├── biomes_client.json
@@ -58,7 +60,8 @@
 │   │   ├── animations
 │   │   │   └── .gitkeep
 │   │   ├── entity
-│   │   │   └── .gitkeep
+│   │   │   ├── .gitkeep
+│   │   │   └── armor_stand.entity.json
 │   │   ├── fogs
 │   │   │   └── .gitkeep
 │   │   ├── models
@@ -303,7 +306,6 @@
 │       │   ├── hud_tip_text_background_f1.png
 │       │   ├── ivh.png
 │       │   ├── md_ic.png
-│       │   ├── orviz_ic.png
 │       │   ├── plic.png
 │       │   ├── rtcic_d.png
 │       │   ├── rtcic_u.png
@@ -349,7 +351,6 @@
     │   ├── invent_hud.json
     │   ├── item_name.json
     │   ├── menu.json
-    │   ├── ore_viz.json
     │   ├── playerlist.json
     │   ├── rgb_xp_bar.json
     │   └── xp_counter.json
@@ -372,4 +373,4 @@
     ├── ui_common.json
     └── ui_template_tabs.json
 
-67 directories, 306 files
+68 directories, 306 files
