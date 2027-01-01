@@ -51,21 +51,20 @@ for root_dir, _, files in os.walk(ROOT):
                 with open(path, "w", encoding="utf-8") as file:
                     file.write(updated)
                 fixed_count += 1
-
 UI_SCREENS_CONTENT = {
     "brewing_stand_screen.json": {
         "namespace": "brewing_stand",
         "st_brewing_bg": {
             "type": "image",
             "texture": "textures/ui/containers/panel/brewing_stand",
-            "size":,
+            "size": (176, 166),
             "layer": 1
         },
         "brewing_stand_panel": {
             "$show_close_button": False,
             "type": "stack_panel",
             "orientation": "horizontal",
-            "size": ["default", 166],
+            "size": ("default", 166),
             "modifications": [
                 {"control_name": "container_gamepad_helpers", "operation": "remove"},
                 {"control_name": "selected_item_details_factory", "operation": "remove"},
@@ -114,7 +113,7 @@ UI_SCREENS_CONTENT = {
         "st_smithing_bg": {
             "type": "image",
             "texture": "textures/ui/containers/panel/smithing_table",
-            "size":,
+            "size": (176, 166),
             "layer": 1
         },
         "smithing_table_panel": {
@@ -136,7 +135,7 @@ UI_SCREENS_CONTENT = {
             "modifications": [{"control_name": "help_button", "operation": "remove"}]
         },
         "pocket_tab_close_and_help_button": {
-            "size": ["100%", 34],
+            "size": ("100%", 34),
             "modifications": [{"control_name": "help_button", "operation": "remove"}]
         },
         "tab_close_and_help_button": {
