@@ -5,6 +5,7 @@ import json
 ROOT = "Simple_Technician"
 
 REPLACEMENTS = {
+    "textures/ui/.texture_assets/.bossbar/": "textures/ui/boss/",
     "textures/ui/.texture_assets/.hud_images/": "textures/ui/hud_images/",
     "textures/ui/.texture_assets/.custom_hotbars/": "textures/ui/custom_hotbars/",
     "textures/ui/.texture_assets/.custom_selected_hotbar/": "textures/ui/custom_selected_hotbar/",
@@ -50,5 +51,11 @@ for root_dir, _, files in os.walk(ROOT):
                 with open(path, "w", encoding="utf-8") as file:
                     file.write(updated)
                 fixed_count += 1
+
+desactivado_lang = os.path.join(ROOT, "subpacks", "desactivado", "texts", "en_US.lang")
+os.makedirs(os.path.dirname(desactivado_lang), exist_ok=True)
+if not os.path.exists(desactivado_lang) or os.path.getsize(desactivado_lang) == 0:
+    with open(desactivado_lang, "w", encoding="utf-8") as dl:
+        dl.write("pack.name=Simple Technician (Desactivado)\n")
 
 print(f"Rutas y sintaxis JSON reparadas en {fixed_count} archivos.")

@@ -52,6 +52,14 @@ for item in os.listdir(ROOT):
             shutil.rmtree(dst_trash) if os.path.isdir(dst_trash) else os.remove(dst_trash)
         shutil.move(src, dst_trash)
 
+for sp in ["aventura", "modo_tecnico", "personalizado"]:
+    sp_dir = os.path.join(ROOT, "subpacks", sp)
+    for asset_folder in SHARED_ASSETS:
+        sp_asset = os.path.join(sp_dir, asset_folder)
+        if os.path.exists(sp_asset):
+            shutil.copytree(sp_asset, os.path.join(ROOT, asset_folder), dirs_exist_ok=True)
+            shutil.rmtree(sp_asset)
+
 BASE_FLIPBOOK = [
     {"flipbook_texture": "textures/blocks/fire_0", "atlas_tile": "fire_0", "ticks_per_frame": 2},
     {"flipbook_texture": "textures/blocks/fire_1", "atlas_tile": "fire_1", "ticks_per_frame": 2},
