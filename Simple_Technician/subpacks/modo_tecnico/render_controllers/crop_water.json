@@ -3,10 +3,16 @@
   "render_controllers": {
     "controller.render.crop_water": {
       "geometry": "Geometry.crop_water",
-      "materials": [ { "*": "Material.be_tech_rp" } ],
-      "textures": [ "Texture.crop_water" ],
-      "ignore_lighting":true,
-      "light_color_multiplier":1.5
+      "materials": [
+        {
+          "*": "Material.be_tech_rp"
+        }
+      ],
+      "textures": [
+        "Texture.crop_water"
+      ],
+      "ignore_lighting": true,
+      "light_color_multiplier": 1.5
     }
   }
 }

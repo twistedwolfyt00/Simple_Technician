@@ -1,12 +1,5 @@
-// ==================================================================
-// TOTAL UTILITY PE  |  Durabilidad: textos
-// Qué hace: Textos de durabilidad del tooltip y de la armadura.
-// Origen:   CraftStudio, traducido
-// ==================================================================
 {
   "namespace": "dd_common",
-
-  // Texto del objeto seleccionado
   "item_text_label@dd_config.settings": {
     "type": "stack_panel",
     "size": [
@@ -210,8 +203,6 @@
       }
     ]
   },
-
-  // Texto del tooltip
   "hover_text@dd_config.settings": {
     "$hover_text_max_width|default": 0,
     "$hover_text_binding_name|default": "#hover_text",
@@ -397,8 +388,6 @@
     "property_bag": "$dura_hover_property",
     "bindings": "$dura_hover_binding"
   },
-
-  // Una pieza de armadura
   "armor_durability_item@dd_config.settings": {
     "type": "panel",
     "size": [
@@ -647,8 +636,6 @@
       }
     ]
   },
-
-  // Panel con toda la armadura
   "armor_durability_panel@dd_config.settings": {
     "type": "panel",
     "size": [

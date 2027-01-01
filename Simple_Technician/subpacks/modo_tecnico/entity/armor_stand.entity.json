@@ -78,12 +78,24 @@
         "animate": [
           "controller.pose",
           "controller.wiggling",
-          { "guardian_spots": "v.guardian_show" },
-          { "density": "v.density_show" },
-          { "witch_hut": "v.witch_show" },
-          { "buried_treasure": "v.treasure_show" },
-          { "outpost_spots": "v.outpost_show" },
-          { "spawner_radius": "v.spawner_show" },
+          {
+            "guardian_spots": "v.guardian_show"
+          },
+          {
+            "density": "v.density_show"
+          },
+          {
+            "witch_hut": "v.witch_show"
+          },
+          {
+            "buried_treasure": "v.treasure_show"
+          },
+          {
+            "outpost_spots": "v.outpost_show"
+          },
+          {
+            "spawner_radius": "v.spawner_show"
+          },
           "scale",
           "sim_control_armr",
           "spawn_control_armr",
@@ -122,22 +134,54 @@
       },
       "render_controllers": [
         "controller.render.armor_stand",
-        { "controller.render.density": "v.density_show" },
-        { "controller.render.guardian_spots": "v.guardian_show" },
-        { "controller.render.egg_aggro": "v.egg_show" },
-        { "controller.render.snowman_aggro": "v.snowman_show" },
-        { "controller.render.witch_hut": "v.witch_show" },
-        { "controller.render.torch_light": "v.torch_show" },
-        { "controller.render.buried_treasure": "v.treasure_show" },
-        { "controller.render.scare_radius": "v.scare_show" },
-        { "controller.render.spawner_radius": "v.spawner_show" },
-        { "controller.render.enderman_aggro": "v.enderman_show" },
-        { "controller.render.golem_spawn": "v.golem_show" },
-        { "controller.render.outpost_spots": "v.outpost_show" },
-        { "controller.render.pillager_target": "v.pillager_show" },
-        { "controller.render.sugarcane": "v.sugarcane_show" },
-        { "controller.render.crop_water": "v.crop_show" },
-        { "controller.render.spider_blocking": "v.spider_show" },
+        {
+          "controller.render.density": "v.density_show"
+        },
+        {
+          "controller.render.guardian_spots": "v.guardian_show"
+        },
+        {
+          "controller.render.egg_aggro": "v.egg_show"
+        },
+        {
+          "controller.render.snowman_aggro": "v.snowman_show"
+        },
+        {
+          "controller.render.witch_hut": "v.witch_show"
+        },
+        {
+          "controller.render.torch_light": "v.torch_show"
+        },
+        {
+          "controller.render.buried_treasure": "v.treasure_show"
+        },
+        {
+          "controller.render.scare_radius": "v.scare_show"
+        },
+        {
+          "controller.render.spawner_radius": "v.spawner_show"
+        },
+        {
+          "controller.render.enderman_aggro": "v.enderman_show"
+        },
+        {
+          "controller.render.golem_spawn": "v.golem_show"
+        },
+        {
+          "controller.render.outpost_spots": "v.outpost_show"
+        },
+        {
+          "controller.render.pillager_target": "v.pillager_show"
+        },
+        {
+          "controller.render.sugarcane": "v.sugarcane_show"
+        },
+        {
+          "controller.render.crop_water": "v.crop_show"
+        },
+        {
+          "controller.render.spider_blocking": "v.spider_show"
+        },
         "controller.render.armor_stand.ghost_blocks"
       ]
     }

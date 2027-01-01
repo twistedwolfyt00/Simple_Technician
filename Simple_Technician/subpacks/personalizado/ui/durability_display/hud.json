@@ -1,12 +1,5 @@
-// ==================================================================
-// TOTAL UTILITY PE  |  Durabilidad: HUD
-// Qué hace: Durabilidad del objeto en la mano, en la pantalla de juego.
-// Origen:   CraftStudio
-// ==================================================================
 {
   "namespace": "dd_hud",
-
-  // Parpadeo del aviso [!] de poca durabilidad
   "low_dura_alpha_end": {
     "anim_type": "alpha",
     "easing": "linear",
@@ -28,8 +21,6 @@
     "duration": 0.75,
     "next": "@dd_hud.low_dura_alpha_wait"
   },
-
-  // Icono del objeto
   "item_rend_panel": {
     "type": "panel",
     "size": [
@@ -51,8 +42,6 @@
       }
     ]
   },
-
-  // Texto actual/total
   "dura_text_panel@dd_config.settings": {
     "type": "panel",
     "size": [
@@ -255,8 +244,6 @@
       }
     ]
   },
-
-  // Una entrada: texto + icono
   "dura_panel_item": {
     "type": "panel",
     "size": [
@@ -310,8 +297,6 @@
       }
     ]
   },
-
-  // Panel completo y su posición
   "dd_content": {
     "type": "panel",
     "size": [

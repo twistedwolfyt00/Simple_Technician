@@ -97,7 +97,7 @@
       {
         "left": {
           "type": "image",
-          "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_start)",
+          "texture": "('textures/ui/custom_hotbars/'+$section+'/'+hotbar_start)",
           "size": [
             22,
             22
@@ -125,7 +125,7 @@
       {
         "right": {
           "type": "image",
-          "texture": "('textures/ui/.texture_assets/.custom_hotbars/'+$section+'/'+hotbar_end)",
+          "texture": "('textures/ui/custom_hotbars/'+$section+'/'+hotbar_end)",
           "size": [
             22,
             22

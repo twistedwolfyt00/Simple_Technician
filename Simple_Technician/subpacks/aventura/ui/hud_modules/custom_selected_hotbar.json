@@ -25,7 +25,7 @@
             {
               "texture": {
                 "type": "image",
-                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)",
+                "texture": "('textures/ui/custom_selected_hotbar/'+$hs)",
                 "size": "$slhb_size"
               }
             }
@@ -48,7 +48,7 @@
             {
               "texture": {
                 "type": "image",
-                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)",
+                "texture": "('textures/ui/custom_selected_hotbar/'+$hs)",
                 "size": "$slhb_size"
               }
             }
@@ -71,7 +71,7 @@
             {
               "texture": {
                 "type": "image",
-                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)",
+                "texture": "('textures/ui/custom_selected_hotbar/'+$hs)",
                 "size": "$slhb_size"
               }
             }
@@ -94,7 +94,7 @@
             {
               "texture": {
                 "type": "image",
-                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)",
+                "texture": "('textures/ui/custom_selected_hotbar/'+$hs)",
                 "size": "$slhb_size"
               }
             }
@@ -117,7 +117,7 @@
             {
               "texture": {
                 "type": "image",
-                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)",
+                "texture": "('textures/ui/custom_selected_hotbar/'+$hs)",
                 "size": "$slhb_size"
               }
             }
@@ -140,7 +140,7 @@
             {
               "texture": {
                 "type": "image",
-                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)",
+                "texture": "('textures/ui/custom_selected_hotbar/'+$hs)",
                 "size": "$slhb_size"
               }
             }
@@ -163,7 +163,7 @@
             {
               "texture": {
                 "type": "image",
-                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)",
+                "texture": "('textures/ui/custom_selected_hotbar/'+$hs)",
                 "size": "$slhb_size"
               }
             }
@@ -187,7 +187,7 @@
               "texture": {
                 "type": "image",
                 "size": "$slhb_size",
-                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+                "texture": "('textures/ui/custom_selected_hotbar/'+$hs)"
               }
             }
           ],
@@ -210,7 +210,7 @@
               "texture": {
                 "type": "image",
                 "size": "$slhb_size",
-                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+                "texture": "('textures/ui/custom_selected_hotbar/'+$hs)"
               }
             }
           ],
@@ -233,7 +233,7 @@
               "texture": {
                 "type": "image",
                 "size": "$slhb_size",
-                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+                "texture": "('textures/ui/custom_selected_hotbar/'+$hs)"
               }
             }
           ],
@@ -256,7 +256,7 @@
               "texture": {
                 "type": "image",
                 "size": "$slhb_size",
-                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+                "texture": "('textures/ui/custom_selected_hotbar/'+$hs)"
               }
             }
           ],
@@ -279,7 +279,7 @@
               "texture": {
                 "type": "image",
                 "size": "$slhb_size",
-                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+                "texture": "('textures/ui/custom_selected_hotbar/'+$hs)"
               }
             }
           ],
@@ -302,7 +302,7 @@
               "texture": {
                 "type": "image",
                 "size": "$slhb_size",
-                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+                "texture": "('textures/ui/custom_selected_hotbar/'+$hs)"
               }
             }
           ],
@@ -325,7 +325,7 @@
               "texture": {
                 "type": "image",
                 "size": "$slhb_size",
-                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+                "texture": "('textures/ui/custom_selected_hotbar/'+$hs)"
               }
             }
           ],
@@ -348,7 +348,7 @@
               "texture": {
                 "type": "image",
                 "size": "$slhb_size",
-                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+                "texture": "('textures/ui/custom_selected_hotbar/'+$hs)"
               }
             }
           ],
@@ -371,7 +371,7 @@
               "texture": {
                 "type": "image",
                 "size": "$slhb_size",
-                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+                "texture": "('textures/ui/custom_selected_hotbar/'+$hs)"
               }
             }
           ],
@@ -394,7 +394,7 @@
               "texture": {
                 "type": "image",
                 "size": "$slhb_size",
-                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+                "texture": "('textures/ui/custom_selected_hotbar/'+$hs)"
               }
             }
           ],
@@ -417,7 +417,7 @@
               "texture": {
                 "type": "image",
                 "size": "$slhb_size",
-                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+                "texture": "('textures/ui/custom_selected_hotbar/'+$hs)"
               }
             }
           ],
@@ -440,7 +440,7 @@
               "texture": {
                 "type": "image",
                 "size": "$slhb_size",
-                "texture": "('textures/ui/.texture_assets/.custom_selected_hotbar/'+$hs)"
+                "texture": "('textures/ui/custom_selected_hotbar/'+$hs)"
               }
             }
           ],

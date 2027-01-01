@@ -1,12 +1,5 @@
-// ==================================================================
-// TOTAL UTILITY PE  |  Botones rápidos (bolsillo)
-// Qué hace: Los 4 botones de movimiento rápido, en 3 formas según el hueco de cada pantalla.
-// Origen:   Total Utility PE, con los botones de Quick Move (Arrow Studios)
-// ==================================================================
 {
   "namespace": "totalutility:quick_pocket",
-
-  // Columna: encantar, piedra de afilar, faro
   "column": {
     "type": "stack_panel",
     "orientation": "vertical",
@@ -68,8 +61,6 @@
       0
     ]
   },
-
-  // Fila: cofres, tolvas, dispensadores, fabricador
   "row": {
     "type": "stack_panel",
     "orientation": "horizontal",
@@ -131,8 +122,6 @@
       4
     ]
   },
-
-  // Cuadrícula 2x2: inventario, horno, telar, herrería, aldeanos...
   "grid": {
     "type": "stack_panel",
     "orientation": "vertical",

@@ -1,12 +1,5 @@
-// ==================================================================
-// TOTAL UTILITY PE  |  Guía de pociones
-// Qué hace: 4 pestañas: pociones, dañinas, mejorar y cómo empezar. Las alturas van en píxeles fijos: si cambias un texto y ocupa más líneas (10 px cada una), sube también $panel_size y $body_size.
-// Origen:   Total Utility PE, con el panel base de ItzRiyo157
-// ==================================================================
 {
   "namespace": "totalutility:brewing_guide",
-
-  // Casilla con icono y ayuda
   "slot": {
     "type": "panel",
     "size": [
@@ -14,7 +7,7 @@
       18
     ],
     "layer": 4,
-    "$tex|default": "textures/ui/brewing_guide/ii",
+    "$tex|default": "textures/items/potion_bottle_drinkable",
     "$tip|default": "",
     "controls": [
       {
@@ -61,8 +54,6 @@
       }
     ]
   },
-
-  // Receta: base + ingrediente = resultado
   "recipe_row": {
     "type": "panel",
     "size": [
@@ -130,8 +121,6 @@
       }
     ]
   },
-
-  // Desplegable de una poción
   "potion": {
     "type": "stack_panel",
     "orientation": "vertical",
@@ -186,8 +175,6 @@
       }
     ]
   },
-
-  // Botón del desplegable: icono, nombre y +/-
   "potion_toggle_content": {
     "type": "panel",
     "size": [
@@ -286,8 +273,6 @@
       }
     ]
   },
-
-  // PESTAÑA 1: pociones útiles (datos)
   "good_content": {
     "type": "stack_panel",
     "orientation": "vertical",
@@ -2299,8 +2284,6 @@
       }
     ]
   },
-
-  // PESTAÑA 2: pociones dañinas (datos)
   "bad_content": {
     "type": "stack_panel",
     "orientation": "vertical",
@@ -3518,8 +3501,6 @@
       }
     ]
   },
-
-  // PESTAÑA 3: cómo mejorar una poción
   "mods_content": {
     "type": "stack_panel",
     "orientation": "vertical",
@@ -4051,8 +4032,6 @@
       }
     ]
   },
-
-  // PESTAÑA 4: pasos para empezar
   "how_content": {
     "type": "stack_panel",
     "orientation": "vertical",
@@ -4584,8 +4563,6 @@
       }
     ]
   },
-
-  // Une cada pestaña con su contenido
   "scrolling_content": {
     "type": "panel",
     "controls": [
@@ -4615,8 +4592,6 @@
       }
     ]
   },
-
-  // Icono de las pestañas
   "tab_icon": {
     "type": "panel",
     "size": [
@@ -4636,8 +4611,6 @@
       }
     ]
   },
-
-  // Panel final: títulos y botones de pestaña
   "brewing_guide_panel@ryCGE:common.container_guide_panel": {
     "$scrolling_content_control": "totalutility:brewing_guide.scrolling_content",
     "$container_guide_title_panel_controls": [

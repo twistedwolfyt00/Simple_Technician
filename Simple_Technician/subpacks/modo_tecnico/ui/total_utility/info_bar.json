@@ -1,8 +1,3 @@
-// ==================================================================
-// TOTAL UTILITY PE  |  Barra de información
-// Qué hace: Coordenadas de colores, brújulas, reloj y días jugados sobre la barra rápida.
-// Origen:   Total Utility PE (código propio)
-// ==================================================================
 {
   "namespace": "tu_info",
   "linea": {

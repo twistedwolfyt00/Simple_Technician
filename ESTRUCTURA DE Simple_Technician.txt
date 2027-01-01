@@ -1,0 +1,1837 @@
+.
+├── ARCHIVOS_PENDIENTES.txt
+├── ESTRUCTURA DE Simple_Technician.txt
+├── REPORTE_RESIDUOS.txt
+├── Simple_Technician
+│   ├── manifest.json
+│   ├── pack_icon.png
+│   ├── subpacks
+│   │   ├── aventura
+│   │   │   ├── biomes_client.json
+│   │   │   ├── font
+│   │   │   │   ├── glyph_F1.png
+│   │   │   │   └── glyph_F5.png
+│   │   │   ├── particles
+│   │   │   ├── textures
+│   │   │   │   ├── blocks
+│   │   │   │   │   ├── fire_0.png
+│   │   │   │   │   ├── fire_1.png
+│   │   │   │   │   ├── soul_fire_0.png
+│   │   │   │   │   └── soul_fire_1.png
+│   │   │   │   ├── crosshair
+│   │   │   │   │   ├── Iarrow.png
+│   │   │   │   │   ├── Iarrow_dot.png
+│   │   │   │   │   ├── Oarrow.png
+│   │   │   │   │   ├── Oarrow_dot.png
+│   │   │   │   │   ├── balance.png
+│   │   │   │   │   ├── balance_Ssquare.png
+│   │   │   │   │   ├── balance_circle.png
+│   │   │   │   │   ├── balance_circle_dot.png
+│   │   │   │   │   ├── balance_corner.png
+│   │   │   │   │   ├── balance_corner_dot.png
+│   │   │   │   │   ├── balance_dot.png
+│   │   │   │   │   ├── balance_dothalf.png
+│   │   │   │   │   ├── balancehalf.png
+│   │   │   │   │   ├── circle.png
+│   │   │   │   │   ├── circle_dot.png
+│   │   │   │   │   ├── corner.png
+│   │   │   │   │   ├── cornerI.png
+│   │   │   │   │   ├── corner_dot.png
+│   │   │   │   │   ├── cross.png
+│   │   │   │   │   ├── cross_dot.png
+│   │   │   │   │   ├── crosshalf.png
+│   │   │   │   │   ├── default.png
+│   │   │   │   │   ├── default_circle.png
+│   │   │   │   │   ├── default_corner.png
+│   │   │   │   │   ├── default_s.png
+│   │   │   │   │   ├── dot.png
+│   │   │   │   │   ├── heart.png
+│   │   │   │   │   ├── heartr.png
+│   │   │   │   │   ├── horiz.png
+│   │   │   │   │   ├── horiz_Ssquare.png
+│   │   │   │   │   ├── horiz_circle.png
+│   │   │   │   │   ├── horiz_circle_dot.png
+│   │   │   │   │   ├── horiz_dot.png
+│   │   │   │   │   ├── horiz_small.png
+│   │   │   │   │   ├── square.png
+│   │   │   │   │   └── square_dot.png
+│   │   │   │   ├── environment
+│   │   │   │   ├── flipbook_textures.json
+│   │   │   │   ├── gui
+│   │   │   │   │   └── hud
+│   │   │   │   │       └── xp_bar
+│   │   │   │   │           └── rgb
+│   │   │   │   │               ├── empty_xp_bar.png
+│   │   │   │   │               └── full_xp_bar.png
+│   │   │   │   ├── items
+│   │   │   │   ├── misc
+│   │   │   │   │   └── pumpkinblur.png
+│   │   │   │   └── ui
+│   │   │   │       ├── boss
+│   │   │   │       │   ├── dragonhead.png
+│   │   │   │       │   ├── ender_dragon_empty_progress_bar.png
+│   │   │   │       │   ├── ender_dragon_filled_progress_bar.png
+│   │   │   │       │   ├── raid_empty_progress_bar.png
+│   │   │   │       │   ├── raid_filled_progress_bar.png
+│   │   │   │       │   ├── raidoverlay.png
+│   │   │   │       │   ├── wither_empty_progress_bar.png
+│   │   │   │       │   ├── wither_filled_progress_bar.png
+│   │   │   │       │   ├── withereye.png
+│   │   │   │       │   ├── witherhead.png
+│   │   │   │       │   └── witheroverlay.png
+│   │   │   │       ├── containers
+│   │   │   │       │   ├── animations
+│   │   │   │       │   │   ├── anvil_hammer.png
+│   │   │   │       │   │   ├── armors_and_tools_slot_overlay.png
+│   │   │   │       │   │   ├── armors_slot_overlay.png
+│   │   │   │       │   │   ├── bee.png
+│   │   │   │       │   │   ├── brewing_bottle.png
+│   │   │   │       │   │   ├── compass.png
+│   │   │   │       │   │   ├── dye.png
+│   │   │   │       │   │   ├── ender_eye.png
+│   │   │   │       │   │   ├── fox.png
+│   │   │   │       │   │   ├── ingot.png
+│   │   │   │       │   │   ├── magma.png
+│   │   │   │       │   │   ├── map.png
+│   │   │   │       │   │   ├── obsidian.png
+│   │   │   │       │   │   ├── pattern.png
+│   │   │   │       │   │   ├── piston_1.png
+│   │   │   │       │   │   ├── piston_2.png
+│   │   │   │       │   │   ├── pocket_portal.png
+│   │   │   │       │   │   ├── pocket_smithing_armors_and_tools_slot_overlay.png
+│   │   │   │       │   │   ├── pocket_smithing_armors_slot_overlay.png
+│   │   │   │       │   │   ├── pocket_smithing_material_slot_overlay.png
+│   │   │   │       │   │   ├── pocket_smithing_templates_slot_overlay.png
+│   │   │   │       │   │   ├── portal.png
+│   │   │   │       │   │   ├── smithing_hammer.png
+│   │   │   │       │   │   ├── smithing_material_slot_overlay.png
+│   │   │   │       │   │   ├── smithing_templates_slot_overlay.png
+│   │   │   │       │   │   ├── snow_fox.png
+│   │   │   │       │   │   └── stonecutter.png
+│   │   │   │       │   ├── buttons
+│   │   │   │       │   │   ├── armor_stand.png
+│   │   │   │       │   │   ├── armor_stand_hover.png
+│   │   │   │       │   │   ├── armor_stand_pressed.png
+│   │   │   │       │   │   ├── arrow.png
+│   │   │   │       │   │   ├── arrow_active_furnace.png
+│   │   │   │       │   │   ├── arrow_inactive_furnace.png
+│   │   │   │       │   │   ├── arrow_large.png
+│   │   │   │       │   │   ├── banner.png
+│   │   │   │       │   │   ├── banner_outline.png
+│   │   │   │       │   │   ├── beacon_button_default.png
+│   │   │   │       │   │   ├── beacon_button_hover.png
+│   │   │   │       │   │   ├── beacon_button_locked.png
+│   │   │   │       │   │   ├── beacon_button_locked_hover.png
+│   │   │   │       │   │   ├── beacon_button_pressed.png
+│   │   │   │       │   │   ├── beacon_button_pressed_hover.png
+│   │   │   │       │   │   ├── blast_furnace_output_cell_overlay.png
+│   │   │   │       │   │   ├── brewing_arrow_empty.png
+│   │   │   │       │   │   ├── brewing_arrow_full.png
+│   │   │   │       │   │   ├── brewing_fuel.png
+│   │   │   │       │   │   ├── brewing_fuel_bar_empty.png
+│   │   │   │       │   │   ├── brewing_fuel_bar_full.png
+│   │   │   │       │   │   ├── brewing_fuel_empty_pocket.png
+│   │   │   │       │   │   ├── cartography_edit_box_indent.png
+│   │   │   │       │   │   ├── cartography_edit_box_indent_hover.png
+│   │   │   │       │   │   ├── cartography_plus.png
+│   │   │   │       │   │   ├── clear_craft.png
+│   │   │   │       │   │   ├── crafting_toolbar_background.png
+│   │   │   │       │   │   ├── flame_empty_image.png
+│   │   │   │       │   │   ├── flame_full_image.png
+│   │   │   │       │   │   ├── furnace_output_cell_overlay.png
+│   │   │   │       │   │   ├── ingot_image.png
+│   │   │   │       │   │   ├── loom_pattern_book_bg.png
+│   │   │   │       │   │   ├── minecoin.png
+│   │   │   │       │   │   ├── name_tag.png
+│   │   │   │       │   │   ├── name_tag_hover.png
+│   │   │   │       │   │   ├── name_tag_pressed.png
+│   │   │   │       │   │   ├── out_of_stock.png
+│   │   │   │       │   │   ├── plus.png
+│   │   │   │       │   │   ├── pocket_enchanting_default.png
+│   │   │   │       │   │   ├── pocket_enchanting_hover.png
+│   │   │   │       │   │   ├── pocket_enchanting_pressed.png
+│   │   │   │       │   │   ├── pocket_smithing_ingot_image.png
+│   │   │   │       │   │   ├── quick_craft.png
+│   │   │   │       │   │   ├── quick_craft_1.png
+│   │   │   │       │   │   ├── quick_craft_button.png
+│   │   │   │       │   │   ├── quick_craft_button_hover.png
+│   │   │   │       │   │   ├── quick_craft_button_pressed.png
+│   │   │   │       │   │   ├── rope.png
+│   │   │   │       │   │   ├── smithing_edit_box_indent.png
+│   │   │   │       │   │   ├── smithing_edit_box_indent_hover.png
+│   │   │   │       │   │   ├── smithing_guide_middle.png
+│   │   │   │       │   │   ├── smithing_guide_top.png
+│   │   │   │       │   │   ├── smithing_slider_background.png
+│   │   │   │       │   │   ├── smithing_slider_background_hover.png
+│   │   │   │       │   │   ├── smithing_slider_border.png
+│   │   │   │       │   │   ├── smithing_slider_progress.png
+│   │   │   │       │   │   ├── smithing_slider_progress_hover.png
+│   │   │   │       │   │   ├── smoker_output_cell_overlay.png
+│   │   │   │       │   │   ├── stonecutter_quick_craft.png
+│   │   │   │       │   │   ├── trade.png
+│   │   │   │       │   │   ├── trade_arrow.png
+│   │   │   │       │   │   ├── trade_arrow_pressed.png
+│   │   │   │       │   │   ├── trade_progress.png
+│   │   │   │       │   │   ├── trade_progress_empty.png
+│   │   │   │       │   │   ├── trade_progress_possible.png
+│   │   │   │       │   │   └── trade_scroll_bg.png
+│   │   │   │       │   ├── panel
+│   │   │   │       │   │   ├── anvil.png
+│   │   │   │       │   │   ├── barrel.png
+│   │   │   │       │   │   ├── beacon.png
+│   │   │   │       │   │   ├── blast_furnace.png
+│   │   │   │       │   │   ├── brewing_stand.png
+│   │   │   │       │   │   ├── cartography_table.png
+│   │   │   │       │   │   ├── crafter.png
+│   │   │   │       │   │   ├── crafting_inventory.png
+│   │   │   │       │   │   ├── dispenser.png
+│   │   │   │       │   │   ├── dropper.png
+│   │   │   │       │   │   ├── enchanting_table.png
+│   │   │   │       │   │   ├── ender_chest.png
+│   │   │   │       │   │   ├── furnace.png
+│   │   │   │       │   │   ├── grindstone.png
+│   │   │   │       │   │   ├── hopper.png
+│   │   │   │       │   │   ├── horse.png
+│   │   │   │       │   │   ├── large_chest.png
+│   │   │   │       │   │   ├── large_copper_chest.png
+│   │   │   │       │   │   ├── loom.png
+│   │   │   │       │   │   ├── minecart_chest.png
+│   │   │   │       │   │   ├── player_inventory.png
+│   │   │   │       │   │   ├── shulker.png
+│   │   │   │       │   │   ├── small_chest.png
+│   │   │   │       │   │   ├── small_copper_chest.png
+│   │   │   │       │   │   ├── smithing_table.png
+│   │   │   │       │   │   ├── smoker.png
+│   │   │   │       │   │   ├── stonecutter.png
+│   │   │   │       │   │   └── trade.png
+│   │   │   │       │   └── quick_loot
+│   │   │   │       │       ├── auto_place_all.png
+│   │   │   │       │       ├── auto_place_one.png
+│   │   │   │       │       ├── chest.png
+│   │   │   │       │       ├── default.png
+│   │   │   │       │       ├── destroy.png
+│   │   │   │       │       ├── drop_all.png
+│   │   │   │       │       ├── drop_one.png
+│   │   │   │       │       ├── hotbar.png
+│   │   │   │       │       └── inventory.png
+│   │   │   │       ├── custom_hotbars
+│   │   │   │       │   ├── 0
+│   │   │   │       │   │   ├── hotbar_end.png
+│   │   │   │       │   │   ├── hotbar_mid.png
+│   │   │   │       │   │   └── hotbar_start.png
+│   │   │   │       │   ├── 1
+│   │   │   │       │   │   ├── hotbar_end.png
+│   │   │   │       │   │   ├── hotbar_inv.png
+│   │   │   │       │   │   ├── hotbar_mid.png
+│   │   │   │       │   │   └── hotbar_start.png
+│   │   │   │       │   ├── 10
+│   │   │   │       │   │   ├── hotbar_end.png
+│   │   │   │       │   │   ├── hotbar_inv.png
+│   │   │   │       │   │   ├── hotbar_mid.png
+│   │   │   │       │   │   └── hotbar_start.png
+│   │   │   │       │   ├── 11
+│   │   │   │       │   │   ├── hotbar_end.png
+│   │   │   │       │   │   ├── hotbar_inv.png
+│   │   │   │       │   │   ├── hotbar_mid.png
+│   │   │   │       │   │   └── hotbar_start.png
+│   │   │   │       │   ├── 2
+│   │   │   │       │   │   ├── hotbar_end.png
+│   │   │   │       │   │   ├── hotbar_inv.png
+│   │   │   │       │   │   ├── hotbar_mid.png
+│   │   │   │       │   │   └── hotbar_start.png
+│   │   │   │       │   ├── 3
+│   │   │   │       │   │   ├── hotbar_end.png
+│   │   │   │       │   │   ├── hotbar_inv.png
+│   │   │   │       │   │   ├── hotbar_mid.png
+│   │   │   │       │   │   └── hotbar_start.png
+│   │   │   │       │   ├── 4
+│   │   │   │       │   │   ├── hotbar_end.png
+│   │   │   │       │   │   ├── hotbar_inv.png
+│   │   │   │       │   │   ├── hotbar_mid.png
+│   │   │   │       │   │   └── hotbar_start.png
+│   │   │   │       │   ├── 5
+│   │   │   │       │   │   ├── hotbar_end.png
+│   │   │   │       │   │   ├── hotbar_inv.png
+│   │   │   │       │   │   ├── hotbar_mid.png
+│   │   │   │       │   │   └── hotbar_start.png
+│   │   │   │       │   ├── 6
+│   │   │   │       │   │   ├── hotbar_end.png
+│   │   │   │       │   │   ├── hotbar_inv.png
+│   │   │   │       │   │   ├── hotbar_mid.png
+│   │   │   │       │   │   └── hotbar_start.png
+│   │   │   │       │   ├── 7
+│   │   │   │       │   │   ├── hotbar_end.png
+│   │   │   │       │   │   ├── hotbar_inv.png
+│   │   │   │       │   │   ├── hotbar_mid.png
+│   │   │   │       │   │   └── hotbar_start.png
+│   │   │   │       │   ├── 8
+│   │   │   │       │   │   ├── hotbar_end.png
+│   │   │   │       │   │   ├── hotbar_inv.png
+│   │   │   │       │   │   ├── hotbar_mid.png
+│   │   │   │       │   │   └── hotbar_start.png
+│   │   │   │       │   └── 9
+│   │   │   │       │       ├── hotbar_end.png
+│   │   │   │       │       ├── hotbar_inv.png
+│   │   │   │       │       ├── hotbar_mid.png
+│   │   │   │       │       └── hotbar_start.png
+│   │   │   │       ├── custom_selected_hotbar
+│   │   │   │       │   ├── 1.png
+│   │   │   │       │   ├── 10.png
+│   │   │   │       │   ├── 11.png
+│   │   │   │       │   ├── 12.png
+│   │   │   │       │   ├── 13.png
+│   │   │   │       │   ├── 14.png
+│   │   │   │       │   ├── 15.png
+│   │   │   │       │   ├── 16.png
+│   │   │   │       │   ├── 17.png
+│   │   │   │       │   ├── 18.png
+│   │   │   │       │   ├── 19.png
+│   │   │   │       │   ├── 2.png
+│   │   │   │       │   ├── 3.png
+│   │   │   │       │   ├── 4.png
+│   │   │   │       │   ├── 5.png
+│   │   │   │       │   ├── 6.png
+│   │   │   │       │   ├── 7.png
+│   │   │   │       │   ├── 8.png
+│   │   │   │       │   └── 9.png
+│   │   │   │       ├── hud_images
+│   │   │   │       │   ├── ch_ic_s.png
+│   │   │   │       │   ├── ch_prev.jpeg
+│   │   │   │       │   ├── db_off.png
+│   │   │   │       │   ├── db_on.png
+│   │   │   │       │   ├── f1_button.png
+│   │   │   │       │   ├── gamma_on.png
+│   │   │   │       │   ├── gamma_overlay.png
+│   │   │   │       │   ├── gm_prev.jpg
+│   │   │   │       │   ├── goldenBorder.json
+│   │   │   │       │   ├── goldenBorder.png
+│   │   │   │       │   ├── hb_prev.jpg
+│   │   │   │       │   ├── hbs.png
+│   │   │   │       │   ├── hotbar_double.png
+│   │   │   │       │   ├── hud_tip_text_background_f1.json
+│   │   │   │       │   ├── hud_tip_text_background_f1.png
+│   │   │   │       │   ├── ivh.png
+│   │   │   │       │   ├── md_ic.png
+│   │   │   │       │   ├── plic.png
+│   │   │   │       │   ├── rtcic_d.png
+│   │   │   │       │   ├── rtcic_u.png
+│   │   │   │       │   ├── rxic.png
+│   │   │   │       │   ├── sd_nether.png
+│   │   │   │       │   └── sd_overworld.png
+│   │   │   │       └── riyo_modules
+│   │   │   │           └── container_guide
+│   │   │   │               ├── best_item_enchantment_icon.png
+│   │   │   │               ├── best_item_enchantment_order_icon.png
+│   │   │   │               ├── border.json
+│   │   │   │               ├── border.png
+│   │   │   │               ├── color_codes_icon.png
+│   │   │   │               ├── experience_orb.png
+│   │   │   │               ├── formatting_codes_icon.png
+│   │   │   │               ├── nametag_easter_eggs_icon.png
+│   │   │   │               ├── section_sign.png
+│   │   │   │               ├── shield.png
+│   │   │   │               └── xp.png
+│   │   │   └── ui
+│   │   │       ├── _global_variables.json
+│   │   │       ├── _ui_defs.json
+│   │   │       ├── anvil_screen.json
+│   │   │       ├── brewing_stand_screen.json
+│   │   │       ├── chest_screen.json
+│   │   │       ├── durability_display
+│   │   │       │   ├── common.json
+│   │   │       │   ├── config.json
+│   │   │       │   ├── container_data.json
+│   │   │       │   └── hud.json
+│   │   │       ├── hud_modules
+│   │   │       │   ├── boss_percent.json
+│   │   │       │   ├── bossbar.json
+│   │   │       │   ├── coord_and_day.json
+│   │   │       │   ├── custom_crosshair.json
+│   │   │       │   ├── custom_hotbar.json
+│   │   │       │   ├── custom_selected_hotbar.json
+│   │   │       │   ├── debug.json
+│   │   │       │   ├── durability.json
+│   │   │       │   ├── essentials.json
+│   │   │       │   ├── gamma.json
+│   │   │       │   ├── hotbar_selector.json
+│   │   │       │   ├── invent_hud.json
+│   │   │       │   ├── item_name.json
+│   │   │       │   ├── menu.json
+│   │   │       │   ├── playerlist.json
+│   │   │       │   ├── rgb_xp_bar.json
+│   │   │       │   └── xp_counter.json
+│   │   │       ├── hud_screen.json
+│   │   │       ├── inventory_screen.json
+│   │   │       ├── mouse_wheel_tweaks
+│   │   │       │   ├── _defs.json
+│   │   │       │   └── main.json
+│   │   │       ├── pack_settings_screen.json
+│   │   │       ├── rainbow.json
+│   │   │       ├── smithing_table_2_screen.json
+│   │   │       ├── st_common.json
+│   │   │       ├── total_utility
+│   │   │       │   ├── brewing_guide.json
+│   │   │       │   ├── info_bar.json
+│   │   │       │   ├── item_rarity.json
+│   │   │       │   └── quick_buttons_pocket.json
+│   │   │       ├── trade_2_screen.json
+│   │   │       ├── trade_2_screen_pocket.json
+│   │   │       ├── ui_common.json
+│   │   │       └── ui_template_tabs.json
+│   │   ├── desactivado
+│   │   │   └── texts
+│   │   │       └── en_US.lang
+│   │   ├── modo_pvp
+│   │   │   ├── animation_controllers
+│   │   │   │   └── baku_hitbox.animation_controllers.json
+│   │   │   ├── animations
+│   │   │   │   ├── baku_hitbox.animation.json
+│   │   │   │   ├── baku_hostile_baby_scale.animation.json
+│   │   │   │   ├── baku_passive_baby_scale.animation.json
+│   │   │   │   └── gurjar_ts.animation.json
+│   │   │   ├── attachables
+│   │   │   │   └── shield.entity.json
+│   │   │   ├── entity
+│   │   │   ├── fogs
+│   │   │   │   ├── bamboo_jungle_fog_setting.json
+│   │   │   │   ├── bamboo_jungle_hills_fog_setting.json
+│   │   │   │   ├── basalt_deltas_fog_setting.json
+│   │   │   │   ├── beach_fog_setting.json
+│   │   │   │   ├── birch_forest_fog_setting.json
+│   │   │   │   ├── birch_forest_hills_fog_setting.json
+│   │   │   │   ├── cherry_grove_fog_setting.json
+│   │   │   │   ├── cold_beach_fog_setting.json
+│   │   │   │   ├── cold_ocean_fog_setting.json
+│   │   │   │   ├── cold_taiga_fog_setting.json
+│   │   │   │   ├── cold_taiga_hills_fog_setting.json
+│   │   │   │   ├── cold_taiga_mutated_fog_setting.json
+│   │   │   │   ├── crimson_forest_fog_setting.json
+│   │   │   │   ├── deep_cold_ocean_fog_setting.json
+│   │   │   │   ├── deep_frozen_ocean_fog_setting.json
+│   │   │   │   ├── deep_lukewarm_ocean_fog_setting.json
+│   │   │   │   ├── deep_ocean_fog_setting.json
+│   │   │   │   ├── deep_warm_ocean_fog_setting.json
+│   │   │   │   ├── default_clear_fog.json
+│   │   │   │   ├── default_fog_setting.json
+│   │   │   │   ├── desert_fog_setting.json
+│   │   │   │   ├── desert_hills_fog_setting.json
+│   │   │   │   ├── extreme_hills_edge_fog_setting.json
+│   │   │   │   ├── extreme_hills_fog_setting.json
+│   │   │   │   ├── extreme_hills_mutated_fog_setting.json
+│   │   │   │   ├── extreme_hills_plus_trees_fog_setting.json
+│   │   │   │   ├── extreme_hills_plus_trees_mutated_fog_setting.json
+│   │   │   │   ├── flower_forest_fog_setting.json
+│   │   │   │   ├── forest_fog_setting.json
+│   │   │   │   ├── forest_hills_fog_setting.json
+│   │   │   │   ├── frozen_ocean_fog_setting.json
+│   │   │   │   ├── frozen_river_fog_setting.json
+│   │   │   │   ├── hell_fog_setting.json
+│   │   │   │   ├── ice_mountains_fog_setting.json
+│   │   │   │   ├── ice_plains_fog_setting.json
+│   │   │   │   ├── ice_plains_spikes_fog_setting.json
+│   │   │   │   ├── jungle_edge_fog_setting.json
+│   │   │   │   ├── jungle_fog_setting.json
+│   │   │   │   ├── jungle_hills_fog_setting.json
+│   │   │   │   ├── jungle_mutated_fog_setting.json
+│   │   │   │   ├── lukewarm_ocean_fog_setting.json
+│   │   │   │   ├── mangrove_swamp_fog_setting.json
+│   │   │   │   ├── mega_spruce_taiga_fog_setting.json
+│   │   │   │   ├── mega_spruce_taiga_mutated_fog_setting.json
+│   │   │   │   ├── mega_taiga_fog_setting.json
+│   │   │   │   ├── mega_taiga_hills_fog_setting.json
+│   │   │   │   ├── mega_taiga_mutated_fog_setting.json
+│   │   │   │   ├── mesa_bryce_fog_setting.json
+│   │   │   │   ├── mesa_fog_setting.json
+│   │   │   │   ├── mesa_mutated_fog_setting.json
+│   │   │   │   ├── mesa_plateau_fog_setting.json
+│   │   │   │   ├── mesa_plateau_stone_fog_setting.json
+│   │   │   │   ├── mushroom_island_fog_setting.json
+│   │   │   │   ├── mushroom_island_shore_fog_setting.json
+│   │   │   │   ├── ocean_fog_setting.json
+│   │   │   │   ├── pale_garden_fog_setting.json
+│   │   │   │   ├── plains_fog_setting.json
+│   │   │   │   ├── river_fog_setting.json
+│   │   │   │   ├── roofed_forest_fog_setting.json
+│   │   │   │   ├── savanna_fog_setting.json
+│   │   │   │   ├── savanna_mutated_fog_setting.json
+│   │   │   │   ├── savanna_plateau_fog_setting.json
+│   │   │   │   ├── soulsand_valley_fog_setting.json
+│   │   │   │   ├── stone_beach_fog_setting.json
+│   │   │   │   ├── sunflower_plains_fog_setting.json
+│   │   │   │   ├── swampland_fog_setting.json
+│   │   │   │   ├── swampland_mutated_fog_setting.json
+│   │   │   │   ├── taiga_fog_setting.json
+│   │   │   │   ├── taiga_hills_fog_setting.json
+│   │   │   │   ├── taiga_mutated_fog_setting.json
+│   │   │   │   ├── the_end_fog_setting.json
+│   │   │   │   ├── warm_ocean_fog_setting.json
+│   │   │   │   └── warped_forest_fog_setting.json
+│   │   │   ├── models
+│   │   │   │   └── entity
+│   │   │   │       ├── baku_hitbox.geo.json
+│   │   │   │       ├── baku_hostile_box_blaze.geo.json
+│   │   │   │       ├── baku_hostile_box_bogged.geo.json
+│   │   │   │       ├── baku_hostile_box_breeze.geo.json
+│   │   │   │       ├── baku_hostile_box_cave_spider.geo.json
+│   │   │   │       ├── baku_hostile_box_creaking.geo.json
+│   │   │   │       ├── baku_hostile_box_creeper.geo.json
+│   │   │   │       ├── baku_hostile_box_drowned.geo.json
+│   │   │   │       ├── baku_hostile_box_elder_guardian.geo.json
+│   │   │   │       ├── baku_hostile_box_enderman.geo.json
+│   │   │   │       ├── baku_hostile_box_endermite.geo.json
+│   │   │   │       ├── baku_hostile_box_evocation_illager.geo.json
+│   │   │   │       ├── baku_hostile_box_ghast.geo.json
+│   │   │   │       ├── baku_hostile_box_guardian.geo.json
+│   │   │   │       ├── baku_hostile_box_hoglin.geo.json
+│   │   │   │       ├── baku_hostile_box_husk.geo.json
+│   │   │   │       ├── baku_hostile_box_magma_cube.geo.json
+│   │   │   │       ├── baku_hostile_box_parched.geo.json
+│   │   │   │       ├── baku_hostile_box_phantom.geo.json
+│   │   │   │       ├── baku_hostile_box_piglin.geo.json
+│   │   │   │       ├── baku_hostile_box_piglin_brute.geo.json
+│   │   │   │       ├── baku_hostile_box_pillager.geo.json
+│   │   │   │       ├── baku_hostile_box_ravager.geo.json
+│   │   │   │       ├── baku_hostile_box_shulker.geo.json
+│   │   │   │       ├── baku_hostile_box_silverfish.geo.json
+│   │   │   │       ├── baku_hostile_box_skeleton.geo.json
+│   │   │   │       ├── baku_hostile_box_slime.geo.json
+│   │   │   │       ├── baku_hostile_box_spider.geo.json
+│   │   │   │       ├── baku_hostile_box_stray.geo.json
+│   │   │   │       ├── baku_hostile_box_vex.geo.json
+│   │   │   │       ├── baku_hostile_box_vindicator.geo.json
+│   │   │   │       ├── baku_hostile_box_warden.geo.json
+│   │   │   │       ├── baku_hostile_box_witch.geo.json
+│   │   │   │       ├── baku_hostile_box_wither.geo.json
+│   │   │   │       ├── baku_hostile_box_wither_skeleton.geo.json
+│   │   │   │       ├── baku_hostile_box_zoglin.geo.json
+│   │   │   │       ├── baku_hostile_box_zombie.geo.json
+│   │   │   │       ├── baku_hostile_box_zombie_nautilus.geo.json
+│   │   │   │       ├── baku_hostile_box_zombie_pigman.geo.json
+│   │   │   │       ├── baku_hostile_box_zombie_villager_v2.geo.json
+│   │   │   │       ├── baku_passive_box_chicken.geo.json
+│   │   │   │       ├── baku_passive_box_cow.geo.json
+│   │   │   │       ├── baku_passive_box_horse.geo.json
+│   │   │   │       ├── baku_passive_box_pig.geo.json
+│   │   │   │       ├── baku_passive_box_sheep.geo.json
+│   │   │   │       └── baku_player_visibility.geo.json
+│   │   │   ├── render_controllers
+│   │   │   │   ├── baku_hitbox.render_controllers.json
+│   │   │   │   ├── baku_player_visibility.render_controllers.json
+│   │   │   │   └── gurjar_ts.render_controllers.json
+│   │   │   ├── subpacks
+│   │   │   │   ├── classic
+│   │   │   │   │   └── textures
+│   │   │   │   │       └── entity
+│   │   │   │   │           └── gurjar_ts
+│   │   │   │   │               └── ash.png
+│   │   │   │   ├── clear
+│   │   │   │   │   └── textures
+│   │   │   │   │       └── entity
+│   │   │   │   │           └── gurjar_ts
+│   │   │   │   │               └── ash.png
+│   │   │   │   ├── light
+│   │   │   │   │   └── textures
+│   │   │   │   │       └── entity
+│   │   │   │   │           └── gurjar_ts
+│   │   │   │   │               └── ash.png
+│   │   │   │   ├── soft
+│   │   │   │   │   └── textures
+│   │   │   │   │       └── entity
+│   │   │   │   │           └── gurjar_ts
+│   │   │   │   │               └── ash.png
+│   │   │   │   ├── solid
+│   │   │   │   │   └── textures
+│   │   │   │   │       └── entity
+│   │   │   │   │           └── gurjar_ts
+│   │   │   │   │               └── ash.png
+│   │   │   │   └── ultra
+│   │   │   │       └── textures
+│   │   │   │           └── entity
+│   │   │   │               └── gurjar_ts
+│   │   │   │                   └── ash.png
+│   │   │   ├── textures
+│   │   │   │   ├── blocks
+│   │   │   │   │   ├── fire_0.png
+│   │   │   │   │   ├── fire_1.png
+│   │   │   │   │   ├── soul_fire_0.png
+│   │   │   │   │   └── soul_fire_1.png
+│   │   │   │   ├── entity
+│   │   │   │   │   └── baku_hitbox
+│   │   │   │   │       ├── hitbox.png
+│   │   │   │   │       ├── mob_hitbox.png
+│   │   │   │   │       └── player_visibility.png
+│   │   │   │   ├── hpi
+│   │   │   │   ├── items
+│   │   │   │   │   ├── apple_golden.png
+│   │   │   │   │   ├── arrow.png
+│   │   │   │   │   ├── bow_pulling_0.png
+│   │   │   │   │   ├── bow_pulling_1.png
+│   │   │   │   │   ├── bow_pulling_2.png
+│   │   │   │   │   ├── copper_axe.png
+│   │   │   │   │   ├── copper_sword.png
+│   │   │   │   │   ├── crossbow_arrow.png
+│   │   │   │   │   ├── crossbow_firework.png
+│   │   │   │   │   ├── crossbow_pulling_0.png
+│   │   │   │   │   ├── crossbow_pulling_1.png
+│   │   │   │   │   ├── crossbow_pulling_2.png
+│   │   │   │   │   ├── crossbow_standby.png
+│   │   │   │   │   ├── diamond_axe.png
+│   │   │   │   │   ├── diamond_sword.png
+│   │   │   │   │   ├── ender_pearl.png
+│   │   │   │   │   ├── gold_axe.png
+│   │   │   │   │   ├── gold_sword.png
+│   │   │   │   │   ├── iron_axe.png
+│   │   │   │   │   ├── iron_sword.png
+│   │   │   │   │   ├── mace.png
+│   │   │   │   │   ├── netherite_axe.png
+│   │   │   │   │   ├── netherite_sword.png
+│   │   │   │   │   ├── spear
+│   │   │   │   │   │   ├── copper_spear.png
+│   │   │   │   │   │   ├── diamond_spear.png
+│   │   │   │   │   │   ├── gold_spear.png
+│   │   │   │   │   │   ├── iron_spear.png
+│   │   │   │   │   │   ├── netherite_spear.png
+│   │   │   │   │   │   ├── stone_spear.png
+│   │   │   │   │   │   └── wood_spear.png
+│   │   │   │   │   ├── stone_axe.png
+│   │   │   │   │   ├── stone_sword.png
+│   │   │   │   │   ├── totem.png
+│   │   │   │   │   ├── trident.png
+│   │   │   │   │   ├── wind_charge.png
+│   │   │   │   │   ├── wood_axe.png
+│   │   │   │   │   └── wood_sword.png
+│   │   │   │   └── ui
+│   │   │   │       ├── background_panel.png
+│   │   │   │       ├── button_border.png
+│   │   │   │       ├── button_border_hover.png
+│   │   │   │       ├── button_border_pressed.png
+│   │   │   │       ├── cell_image.png
+│   │   │   │       ├── cell_image_invert.png
+│   │   │   │       ├── crafting_grid_background.png
+│   │   │   │       ├── crafting_grid_background_opaque.png
+│   │   │   │       ├── dark_bg.png
+│   │   │   │       ├── dialog_background.png
+│   │   │   │       ├── dialog_background_opaque.png
+│   │   │   │       ├── header_bar.png
+│   │   │   │       ├── hotbar_slot.png
+│   │   │   │       ├── inventory_background.png
+│   │   │   │       ├── inventory_slot.png
+│   │   │   │       ├── panel_outline.png
+│   │   │   │       ├── recipe_back_panel.png
+│   │   │   │       ├── recipe_book_dark_button.png
+│   │   │   │       ├── recipe_book_dark_button_pressed.png
+│   │   │   │       ├── recipe_book_light_button.png
+│   │   │   │       ├── recipe_book_light_button_pressed.png
+│   │   │   │       ├── scroller_left_track.png
+│   │   │   │       ├── scroller_right_track.png
+│   │   │   │       ├── scroller_track.png
+│   │   │   │       ├── scroller_track_inventory.png
+│   │   │   │       ├── scroller_track_recipe.png
+│   │   │   │       ├── slots_bg.png
+│   │   │   │       ├── spyglass_scope.png
+│   │   │   │       └── toolbar_background.png
+│   │   │   └── ui
+│   │   │       ├── _global_variables.json
+│   │   │       ├── _ui_defs.json
+│   │   │       ├── anvil_screen.json
+│   │   │       ├── anvil_screen_pocket.json
+│   │   │       ├── blast_furnace_screen.json
+│   │   │       ├── brewing_stand_screen.json
+│   │   │       ├── brewing_stand_screen_pocket.json
+│   │   │       ├── chest_screen.json
+│   │   │       ├── enchanting_screen.json
+│   │   │       ├── enchanting_screen_pocket.json
+│   │   │       ├── furnace_screen.json
+│   │   │       ├── grindstone_screen.json
+│   │   │       ├── grindstone_screen_pocket.json
+│   │   │       ├── hud_screen.json
+│   │   │       ├── inventory_screen.json
+│   │   │       ├── inventory_screen_pocket.json
+│   │   │       ├── pocket_containers.json
+│   │   │       ├── smithing_table_2_screen.json
+│   │   │       ├── smithing_table_2_screen_pocket.json
+│   │   │       ├── ui_common.json
+│   │   │       └── zx_durability
+│   │   │           ├── common.json
+│   │   │           ├── config.json
+│   │   │           ├── container_data.json
+│   │   │           └── hud.json
+│   │   ├── modo_tecnico
+│   │   │   ├── animation_controllers
+│   │   │   │   ├── baku_hitbox.animation_controllers.json
+│   │   │   │   ├── beacon.json
+│   │   │   │   ├── chunk.json
+│   │   │   │   ├── sim.json
+│   │   │   │   ├── slime.json
+│   │   │   │   └── spawn.json
+│   │   │   ├── animations
+│   │   │   │   ├── BE_tech_RP.json
+│   │   │   │   ├── baku_hitbox.animation.json
+│   │   │   │   ├── baku_hostile_baby_scale.animation.json
+│   │   │   │   ├── baku_passive_baby_scale.animation.json
+│   │   │   │   ├── beacon.json
+│   │   │   │   ├── chunk.json
+│   │   │   │   ├── sim.json
+│   │   │   │   ├── slime.json
+│   │   │   │   └── spawn.json
+│   │   │   ├── blocks.json
+│   │   │   ├── entity
+│   │   │   │   └── armor_stand.entity.json
+│   │   │   ├── fogs
+│   │   │   │   ├── bamboo_jungle_fog_setting.json
+│   │   │   │   ├── bamboo_jungle_hills_fog_setting.json
+│   │   │   │   ├── basalt_deltas_fog_setting.json
+│   │   │   │   ├── beach_fog_setting.json
+│   │   │   │   ├── birch_forest_fog_setting.json
+│   │   │   │   ├── birch_forest_hills_fog_setting.json
+│   │   │   │   ├── cherry_grove_fog_setting.json
+│   │   │   │   ├── cold_beach_fog_setting.json
+│   │   │   │   ├── cold_ocean_fog_setting.json
+│   │   │   │   ├── cold_taiga_fog_setting.json
+│   │   │   │   ├── cold_taiga_hills_fog_setting.json
+│   │   │   │   ├── cold_taiga_mutated_fog_setting.json
+│   │   │   │   ├── crimson_forest_fog_setting.json
+│   │   │   │   ├── deep_cold_ocean_fog_setting.json
+│   │   │   │   ├── deep_frozen_ocean_fog_setting.json
+│   │   │   │   ├── deep_lukewarm_ocean_fog_setting.json
+│   │   │   │   ├── deep_ocean_fog_setting.json
+│   │   │   │   ├── deep_warm_ocean_fog_setting.json
+│   │   │   │   ├── default_clear_fog.json
+│   │   │   │   ├── default_fog_setting.json
+│   │   │   │   ├── desert_fog_setting.json
+│   │   │   │   ├── desert_hills_fog_setting.json
+│   │   │   │   ├── extreme_hills_edge_fog_setting.json
+│   │   │   │   ├── extreme_hills_fog_setting.json
+│   │   │   │   ├── extreme_hills_mutated_fog_setting.json
+│   │   │   │   ├── extreme_hills_plus_trees_fog_setting.json
+│   │   │   │   ├── extreme_hills_plus_trees_mutated_fog_setting.json
+│   │   │   │   ├── flower_forest_fog_setting.json
+│   │   │   │   ├── forest_fog_setting.json
+│   │   │   │   ├── forest_hills_fog_setting.json
+│   │   │   │   ├── frozen_ocean_fog_setting.json
+│   │   │   │   ├── frozen_river_fog_setting.json
+│   │   │   │   ├── hell_fog_setting.json
+│   │   │   │   ├── ice_mountains_fog_setting.json
+│   │   │   │   ├── ice_plains_fog_setting.json
+│   │   │   │   ├── ice_plains_spikes_fog_setting.json
+│   │   │   │   ├── jungle_edge_fog_setting.json
+│   │   │   │   ├── jungle_fog_setting.json
+│   │   │   │   ├── jungle_hills_fog_setting.json
+│   │   │   │   ├── jungle_mutated_fog_setting.json
+│   │   │   │   ├── lukewarm_ocean_fog_setting.json
+│   │   │   │   ├── mangrove_swamp_fog_setting.json
+│   │   │   │   ├── mega_spruce_taiga_fog_setting.json
+│   │   │   │   ├── mega_spruce_taiga_mutated_fog_setting.json
+│   │   │   │   ├── mega_taiga_fog_setting.json
+│   │   │   │   ├── mega_taiga_hills_fog_setting.json
+│   │   │   │   ├── mega_taiga_mutated_fog_setting.json
+│   │   │   │   ├── mesa_bryce_fog_setting.json
+│   │   │   │   ├── mesa_fog_setting.json
+│   │   │   │   ├── mesa_mutated_fog_setting.json
+│   │   │   │   ├── mesa_plateau_fog_setting.json
+│   │   │   │   ├── mesa_plateau_stone_fog_setting.json
+│   │   │   │   ├── mushroom_island_fog_setting.json
+│   │   │   │   ├── mushroom_island_shore_fog_setting.json
+│   │   │   │   ├── ocean_fog_setting.json
+│   │   │   │   ├── pale_garden_fog_setting.json
+│   │   │   │   ├── plains_fog_setting.json
+│   │   │   │   ├── river_fog_setting.json
+│   │   │   │   ├── roofed_forest_fog_setting.json
+│   │   │   │   ├── savanna_fog_setting.json
+│   │   │   │   ├── savanna_mutated_fog_setting.json
+│   │   │   │   ├── savanna_plateau_fog_setting.json
+│   │   │   │   ├── soulsand_valley_fog_setting.json
+│   │   │   │   ├── stone_beach_fog_setting.json
+│   │   │   │   ├── sunflower_plains_fog_setting.json
+│   │   │   │   ├── swampland_fog_setting.json
+│   │   │   │   ├── swampland_mutated_fog_setting.json
+│   │   │   │   ├── taiga_fog_setting.json
+│   │   │   │   ├── taiga_hills_fog_setting.json
+│   │   │   │   ├── taiga_mutated_fog_setting.json
+│   │   │   │   ├── the_end_fog_setting.json
+│   │   │   │   ├── warm_ocean_fog_setting.json
+│   │   │   │   └── warped_forest_fog_setting.json
+│   │   │   ├── font
+│   │   │   │   ├── glyph_F1.png
+│   │   │   │   └── glyph_F5.png
+│   │   │   ├── models
+│   │   │   │   └── entity
+│   │   │   │       ├── armor_stand.larger_render.geo.json
+│   │   │   │       ├── baku_hitbox.geo.json
+│   │   │   │       ├── baku_hostile_box_blaze.geo.json
+│   │   │   │       ├── baku_hostile_box_bogged.geo.json
+│   │   │   │       ├── baku_hostile_box_breeze.geo.json
+│   │   │   │       ├── baku_hostile_box_cave_spider.geo.json
+│   │   │   │       ├── baku_hostile_box_creaking.geo.json
+│   │   │   │       ├── baku_hostile_box_creeper.geo.json
+│   │   │   │       ├── baku_hostile_box_drowned.geo.json
+│   │   │   │       ├── baku_hostile_box_elder_guardian.geo.json
+│   │   │   │       ├── baku_hostile_box_enderman.geo.json
+│   │   │   │       ├── baku_hostile_box_endermite.geo.json
+│   │   │   │       ├── baku_hostile_box_evocation_illager.geo.json
+│   │   │   │       ├── baku_hostile_box_ghast.geo.json
+│   │   │   │       ├── baku_hostile_box_guardian.geo.json
+│   │   │   │       ├── baku_hostile_box_hoglin.geo.json
+│   │   │   │       ├── baku_hostile_box_husk.geo.json
+│   │   │   │       ├── baku_hostile_box_magma_cube.geo.json
+│   │   │   │       ├── baku_hostile_box_parched.geo.json
+│   │   │   │       ├── baku_hostile_box_phantom.geo.json
+│   │   │   │       ├── baku_hostile_box_piglin.geo.json
+│   │   │   │       ├── baku_hostile_box_piglin_brute.geo.json
+│   │   │   │       ├── baku_hostile_box_pillager.geo.json
+│   │   │   │       ├── baku_hostile_box_ravager.geo.json
+│   │   │   │       ├── baku_hostile_box_shulker.geo.json
+│   │   │   │       ├── baku_hostile_box_silverfish.geo.json
+│   │   │   │       ├── baku_hostile_box_skeleton.geo.json
+│   │   │   │       ├── baku_hostile_box_slime.geo.json
+│   │   │   │       ├── baku_hostile_box_spider.geo.json
+│   │   │   │       ├── baku_hostile_box_stray.geo.json
+│   │   │   │       ├── baku_hostile_box_vex.geo.json
+│   │   │   │       ├── baku_hostile_box_vindicator.geo.json
+│   │   │   │       ├── baku_hostile_box_warden.geo.json
+│   │   │   │       ├── baku_hostile_box_witch.geo.json
+│   │   │   │       ├── baku_hostile_box_wither.geo.json
+│   │   │   │       ├── baku_hostile_box_wither_skeleton.geo.json
+│   │   │   │       ├── baku_hostile_box_zoglin.geo.json
+│   │   │   │       ├── baku_hostile_box_zombie.geo.json
+│   │   │   │       ├── baku_hostile_box_zombie_nautilus.geo.json
+│   │   │   │       ├── baku_hostile_box_zombie_pigman.geo.json
+│   │   │   │       ├── baku_hostile_box_zombie_villager_v2.geo.json
+│   │   │   │       ├── baku_passive_box_chicken.geo.json
+│   │   │   │       ├── baku_passive_box_cow.geo.json
+│   │   │   │       ├── baku_passive_box_horse.geo.json
+│   │   │   │       ├── baku_passive_box_pig.geo.json
+│   │   │   │       ├── baku_passive_box_sheep.geo.json
+│   │   │   │       ├── baku_player_visibility.geo.json
+│   │   │   │       ├── buried_treasure.json
+│   │   │   │       ├── crop_water.json
+│   │   │   │       ├── density.json
+│   │   │   │       ├── egg_aggro.json
+│   │   │   │       ├── enderman_aggro.json
+│   │   │   │       ├── golem_spawn.json
+│   │   │   │       ├── guardian_spots.json
+│   │   │   │       ├── outpost_spots.json
+│   │   │   │       ├── pillager_target.json
+│   │   │   │       ├── scare_radius.json
+│   │   │   │       ├── snowman_aggro.json
+│   │   │   │       ├── spawner_radius.json
+│   │   │   │       ├── spider_blocking.json
+│   │   │   │       ├── sugarcane.json
+│   │   │   │       ├── torch_light.json
+│   │   │   │       └── witch_hut.json
+│   │   │   ├── particles
+│   │   │   │   ├── beacon_in.json
+│   │   │   │   ├── beacon_out.json
+│   │   │   │   ├── big_spawn.json
+│   │   │   │   ├── chunk.json
+│   │   │   │   ├── flat_light_level.json
+│   │   │   │   ├── flat_sky_light_level.json
+│   │   │   │   ├── light_level.json
+│   │   │   │   ├── light_sky_level.json
+│   │   │   │   ├── sim.json
+│   │   │   │   ├── slime
+│   │   │   │   │   ├── slime_1.json
+│   │   │   │   │   ├── slime_10.json
+│   │   │   │   │   ├── slime_11.json
+│   │   │   │   │   ├── slime_12.json
+│   │   │   │   │   ├── slime_13.json
+│   │   │   │   │   ├── slime_14.json
+│   │   │   │   │   ├── slime_15.json
+│   │   │   │   │   ├── slime_16.json
+│   │   │   │   │   ├── slime_17.json
+│   │   │   │   │   ├── slime_18.json
+│   │   │   │   │   ├── slime_19.json
+│   │   │   │   │   ├── slime_2.json
+│   │   │   │   │   ├── slime_20.json
+│   │   │   │   │   ├── slime_21.json
+│   │   │   │   │   ├── slime_22.json
+│   │   │   │   │   ├── slime_23.json
+│   │   │   │   │   ├── slime_24.json
+│   │   │   │   │   ├── slime_25.json
+│   │   │   │   │   ├── slime_3.json
+│   │   │   │   │   ├── slime_4.json
+│   │   │   │   │   ├── slime_5.json
+│   │   │   │   │   ├── slime_6.json
+│   │   │   │   │   ├── slime_7.json
+│   │   │   │   │   ├── slime_8.json
+│   │   │   │   │   └── slime_9.json
+│   │   │   │   ├── spawn4_xz.json
+│   │   │   │   ├── spawn4_y.json
+│   │   │   │   ├── spawn_128.json
+│   │   │   │   └── spawn_marker.json
+│   │   │   ├── render_controllers
+│   │   │   │   ├── baku_hitbox.render_controllers.json
+│   │   │   │   ├── baku_player_visibility.render_controllers.json
+│   │   │   │   ├── buried_treasure.json
+│   │   │   │   ├── crop_water.json
+│   │   │   │   ├── density.json
+│   │   │   │   ├── egg_aggro.json
+│   │   │   │   ├── enderman_aggro.json
+│   │   │   │   ├── golem_spawn.json
+│   │   │   │   ├── guardian_spots.json
+│   │   │   │   ├── outpost_spots.json
+│   │   │   │   ├── pillager_target.json
+│   │   │   │   ├── scare.json
+│   │   │   │   ├── snowman_aggro.json
+│   │   │   │   ├── spawner_radius.json
+│   │   │   │   ├── spider_blocking.json
+│   │   │   │   ├── sugarcane.json
+│   │   │   │   ├── torch_light.json
+│   │   │   │   └── witch_hut.json
+│   │   │   ├── textures
+│   │   │   │   ├── beacon.png
+│   │   │   │   ├── big_spawn.png
+│   │   │   │   ├── blocks
+│   │   │   │   │   ├── fire_0.png
+│   │   │   │   │   ├── fire_1.png
+│   │   │   │   │   ├── hopper_outside
+│   │   │   │   │   │   ├── hopper_outside_left.png
+│   │   │   │   │   │   ├── hopper_outside_left_powered.png
+│   │   │   │   │   │   ├── hopper_outside_right.png
+│   │   │   │   │   │   └── hopper_outside_right_powered.png
+│   │   │   │   │   ├── hopper_top
+│   │   │   │   │   │   ├── hopper_top_down.png
+│   │   │   │   │   │   ├── hopper_top_down_powered.png
+│   │   │   │   │   │   ├── hopper_top_east.png
+│   │   │   │   │   │   ├── hopper_top_east_powered.png
+│   │   │   │   │   │   ├── hopper_top_north.png
+│   │   │   │   │   │   ├── hopper_top_north_powered.png
+│   │   │   │   │   │   ├── hopper_top_south.png
+│   │   │   │   │   │   ├── hopper_top_south_powered.png
+│   │   │   │   │   │   ├── hopper_top_unused.png
+│   │   │   │   │   │   ├── hopper_top_up.png
+│   │   │   │   │   │   ├── hopper_top_up_powered.png
+│   │   │   │   │   │   ├── hopper_top_west.png
+│   │   │   │   │   │   └── hopper_top_west_powered.png
+│   │   │   │   │   ├── observer_back.png
+│   │   │   │   │   ├── observer_back_lit.png
+│   │   │   │   │   ├── observer_front_lit.png
+│   │   │   │   │   ├── observer_side.png
+│   │   │   │   │   ├── observer_side_lit.png
+│   │   │   │   │   ├── observer_top.png
+│   │   │   │   │   ├── observer_top_lit.png
+│   │   │   │   │   ├── piston_side_sticky.png
+│   │   │   │   │   ├── piston_top_sticky.png
+│   │   │   │   │   ├── soul_fire_0.png
+│   │   │   │   │   └── soul_fire_1.png
+│   │   │   │   ├── buried_treasure.png
+│   │   │   │   ├── chunk.png
+│   │   │   │   ├── crop_water.png
+│   │   │   │   ├── crosshair
+│   │   │   │   │   ├── Iarrow.png
+│   │   │   │   │   ├── Iarrow_dot.png
+│   │   │   │   │   ├── Oarrow.png
+│   │   │   │   │   ├── Oarrow_dot.png
+│   │   │   │   │   ├── balance.png
+│   │   │   │   │   ├── balance_Ssquare.png
+│   │   │   │   │   ├── balance_circle.png
+│   │   │   │   │   ├── balance_circle_dot.png
+│   │   │   │   │   ├── balance_corner.png
+│   │   │   │   │   ├── balance_corner_dot.png
+│   │   │   │   │   ├── balance_dot.png
+│   │   │   │   │   ├── balance_dothalf.png
+│   │   │   │   │   ├── balancehalf.png
+│   │   │   │   │   ├── circle.png
+│   │   │   │   │   ├── circle_dot.png
+│   │   │   │   │   ├── corner.png
+│   │   │   │   │   ├── cornerI.png
+│   │   │   │   │   ├── corner_dot.png
+│   │   │   │   │   ├── cross.png
+│   │   │   │   │   ├── cross_dot.png
+│   │   │   │   │   ├── crosshalf.png
+│   │   │   │   │   ├── default.png
+│   │   │   │   │   ├── default_circle.png
+│   │   │   │   │   ├── default_corner.png
+│   │   │   │   │   ├── default_s.png
+│   │   │   │   │   ├── dot.png
+│   │   │   │   │   ├── heart.png
+│   │   │   │   │   ├── heartr.png
+│   │   │   │   │   ├── horiz.png
+│   │   │   │   │   ├── horiz_Ssquare.png
+│   │   │   │   │   ├── horiz_circle.png
+│   │   │   │   │   ├── horiz_circle_dot.png
+│   │   │   │   │   ├── horiz_dot.png
+│   │   │   │   │   ├── horiz_small.png
+│   │   │   │   │   ├── square.png
+│   │   │   │   │   └── square_dot.png
+│   │   │   │   ├── density.png
+│   │   │   │   ├── egg_aggro.png
+│   │   │   │   ├── enderman_aggro.png
+│   │   │   │   ├── entity
+│   │   │   │   │   └── baku_hitbox
+│   │   │   │   │       ├── hitbox.png
+│   │   │   │   │       ├── mob_hitbox.png
+│   │   │   │   │       └── player_visibility.png
+│   │   │   │   ├── flipbook_textures.json
+│   │   │   │   ├── golem_spawn.png
+│   │   │   │   ├── guardian_spots.png
+│   │   │   │   ├── gui
+│   │   │   │   │   └── hud
+│   │   │   │   │       └── xp_bar
+│   │   │   │   │           └── rgb
+│   │   │   │   │               ├── empty_xp_bar.png
+│   │   │   │   │               └── full_xp_bar.png
+│   │   │   │   ├── hpi
+│   │   │   │   ├── items
+│   │   │   │   ├── misc
+│   │   │   │   │   └── pumpkinblur.png
+│   │   │   │   ├── outpost
+│   │   │   │   │   ├── outpost_spots_east.png
+│   │   │   │   │   ├── outpost_spots_north.png
+│   │   │   │   │   ├── outpost_spots_south.png
+│   │   │   │   │   └── outpost_spots_west.png
+│   │   │   │   ├── particles
+│   │   │   │   │   ├── light_level_indicator.png
+│   │   │   │   │   └── sky_light_level_indicator.png
+│   │   │   │   ├── pillager_target.png
+│   │   │   │   ├── scare_radius.png
+│   │   │   │   ├── sim_distance.png
+│   │   │   │   ├── slime
+│   │   │   │   │   ├── (1) -640,-640 to -384,-384.png
+│   │   │   │   │   ├── (10) -384,384 to -128,640.png
+│   │   │   │   │   ├── (11) -128,-640 to 128,-384.png
+│   │   │   │   │   ├── (12) -128,-384 to 128,-128.png
+│   │   │   │   │   ├── (13) -128,-128 to 128,128.png
+│   │   │   │   │   ├── (14) -128,128 to 128,384.png
+│   │   │   │   │   ├── (15) -128,384 to 128,640.png
+│   │   │   │   │   ├── (16) 128,-640 to 384,-384.png
+│   │   │   │   │   ├── (17) 128,-384 to 384,-128.png
+│   │   │   │   │   ├── (18) 128,-128 to 384,128.png
+│   │   │   │   │   ├── (19) 128,128 to 384,384.png
+│   │   │   │   │   ├── (2) -640,-384 to -384,-128.png
+│   │   │   │   │   ├── (20) 128,384 to 384,640.png
+│   │   │   │   │   ├── (21) 384,-640 to 640,-384.png
+│   │   │   │   │   ├── (22) 384,-384 to 640,-128.png
+│   │   │   │   │   ├── (23) 384,-128 to 640,128.png
+│   │   │   │   │   ├── (24) 384,128 to 640,384.png
+│   │   │   │   │   ├── (25) 384,384 to 640,640.png
+│   │   │   │   │   ├── (3) -640,-128 to -384,128.png
+│   │   │   │   │   ├── (4) -640,128 to -384,384.png
+│   │   │   │   │   ├── (5) -640,384 to -384,640.png
+│   │   │   │   │   ├── (6) -384,-640 to -128,-384.png
+│   │   │   │   │   ├── (7) -384,-384 to -128,-128.png
+│   │   │   │   │   ├── (8) -384,-128 to -128,128.png
+│   │   │   │   │   └── (9) -384,128 to -128,384.png
+│   │   │   │   ├── snowman_aggro.png
+│   │   │   │   ├── spawn_128.png
+│   │   │   │   ├── spawn_distance.png
+│   │   │   │   ├── spawn_marker.png
+│   │   │   │   ├── spawner_radius.png
+│   │   │   │   ├── spider_blocking.png
+│   │   │   │   ├── sugarcane.png
+│   │   │   │   ├── tech
+│   │   │   │   ├── terrain_texture.json
+│   │   │   │   ├── torch_light.png
+│   │   │   │   ├── ui
+│   │   │   │   │   ├── boss
+│   │   │   │   │   │   ├── dragonhead.png
+│   │   │   │   │   │   ├── ender_dragon_empty_progress_bar.png
+│   │   │   │   │   │   ├── ender_dragon_filled_progress_bar.png
+│   │   │   │   │   │   ├── raid_empty_progress_bar.png
+│   │   │   │   │   │   ├── raid_filled_progress_bar.png
+│   │   │   │   │   │   ├── raidoverlay.png
+│   │   │   │   │   │   ├── wither_empty_progress_bar.png
+│   │   │   │   │   │   ├── wither_filled_progress_bar.png
+│   │   │   │   │   │   ├── withereye.png
+│   │   │   │   │   │   ├── witherhead.png
+│   │   │   │   │   │   └── witheroverlay.png
+│   │   │   │   │   ├── containers
+│   │   │   │   │   │   ├── animations
+│   │   │   │   │   │   │   ├── anvil_hammer.png
+│   │   │   │   │   │   │   ├── armors_and_tools_slot_overlay.png
+│   │   │   │   │   │   │   ├── armors_slot_overlay.png
+│   │   │   │   │   │   │   ├── bee.png
+│   │   │   │   │   │   │   ├── brewing_bottle.png
+│   │   │   │   │   │   │   ├── compass.png
+│   │   │   │   │   │   │   ├── dye.png
+│   │   │   │   │   │   │   ├── ender_eye.png
+│   │   │   │   │   │   │   ├── fox.png
+│   │   │   │   │   │   │   ├── ingot.png
+│   │   │   │   │   │   │   ├── magma.png
+│   │   │   │   │   │   │   ├── map.png
+│   │   │   │   │   │   │   ├── obsidian.png
+│   │   │   │   │   │   │   ├── pattern.png
+│   │   │   │   │   │   │   ├── piston_1.png
+│   │   │   │   │   │   │   ├── piston_2.png
+│   │   │   │   │   │   │   ├── pocket_portal.png
+│   │   │   │   │   │   │   ├── pocket_smithing_armors_and_tools_slot_overlay.png
+│   │   │   │   │   │   │   ├── pocket_smithing_armors_slot_overlay.png
+│   │   │   │   │   │   │   ├── pocket_smithing_material_slot_overlay.png
+│   │   │   │   │   │   │   ├── pocket_smithing_templates_slot_overlay.png
+│   │   │   │   │   │   │   ├── portal.png
+│   │   │   │   │   │   │   ├── smithing_hammer.png
+│   │   │   │   │   │   │   ├── smithing_material_slot_overlay.png
+│   │   │   │   │   │   │   ├── smithing_templates_slot_overlay.png
+│   │   │   │   │   │   │   ├── snow_fox.png
+│   │   │   │   │   │   │   └── stonecutter.png
+│   │   │   │   │   │   ├── buttons
+│   │   │   │   │   │   │   ├── armor_stand.png
+│   │   │   │   │   │   │   ├── armor_stand_hover.png
+│   │   │   │   │   │   │   ├── armor_stand_pressed.png
+│   │   │   │   │   │   │   ├── arrow.png
+│   │   │   │   │   │   │   ├── arrow_active_furnace.png
+│   │   │   │   │   │   │   ├── arrow_inactive_furnace.png
+│   │   │   │   │   │   │   ├── arrow_large.png
+│   │   │   │   │   │   │   ├── banner.png
+│   │   │   │   │   │   │   ├── banner_outline.png
+│   │   │   │   │   │   │   ├── beacon_button_default.png
+│   │   │   │   │   │   │   ├── beacon_button_hover.png
+│   │   │   │   │   │   │   ├── beacon_button_locked.png
+│   │   │   │   │   │   │   ├── beacon_button_locked_hover.png
+│   │   │   │   │   │   │   ├── beacon_button_pressed.png
+│   │   │   │   │   │   │   ├── beacon_button_pressed_hover.png
+│   │   │   │   │   │   │   ├── blast_furnace_output_cell_overlay.png
+│   │   │   │   │   │   │   ├── brewing_arrow_empty.png
+│   │   │   │   │   │   │   ├── brewing_arrow_full.png
+│   │   │   │   │   │   │   ├── brewing_fuel.png
+│   │   │   │   │   │   │   ├── brewing_fuel_bar_empty.png
+│   │   │   │   │   │   │   ├── brewing_fuel_bar_full.png
+│   │   │   │   │   │   │   ├── brewing_fuel_empty_pocket.png
+│   │   │   │   │   │   │   ├── cartography_edit_box_indent.png
+│   │   │   │   │   │   │   ├── cartography_edit_box_indent_hover.png
+│   │   │   │   │   │   │   ├── cartography_plus.png
+│   │   │   │   │   │   │   ├── clear_craft.png
+│   │   │   │   │   │   │   ├── crafting_toolbar_background.png
+│   │   │   │   │   │   │   ├── flame_empty_image.png
+│   │   │   │   │   │   │   ├── flame_full_image.png
+│   │   │   │   │   │   │   ├── furnace_output_cell_overlay.png
+│   │   │   │   │   │   │   ├── ingot_image.png
+│   │   │   │   │   │   │   ├── loom_pattern_book_bg.png
+│   │   │   │   │   │   │   ├── minecoin.png
+│   │   │   │   │   │   │   ├── name_tag.png
+│   │   │   │   │   │   │   ├── name_tag_hover.png
+│   │   │   │   │   │   │   ├── name_tag_pressed.png
+│   │   │   │   │   │   │   ├── out_of_stock.png
+│   │   │   │   │   │   │   ├── plus.png
+│   │   │   │   │   │   │   ├── pocket_enchanting_default.png
+│   │   │   │   │   │   │   ├── pocket_enchanting_hover.png
+│   │   │   │   │   │   │   ├── pocket_enchanting_pressed.png
+│   │   │   │   │   │   │   ├── pocket_smithing_ingot_image.png
+│   │   │   │   │   │   │   ├── quick_craft.png
+│   │   │   │   │   │   │   ├── quick_craft_1.png
+│   │   │   │   │   │   │   ├── quick_craft_button.png
+│   │   │   │   │   │   │   ├── quick_craft_button_hover.png
+│   │   │   │   │   │   │   ├── quick_craft_button_pressed.png
+│   │   │   │   │   │   │   ├── rope.png
+│   │   │   │   │   │   │   ├── smithing_edit_box_indent.png
+│   │   │   │   │   │   │   ├── smithing_edit_box_indent_hover.png
+│   │   │   │   │   │   │   ├── smithing_guide_middle.png
+│   │   │   │   │   │   │   ├── smithing_guide_top.png
+│   │   │   │   │   │   │   ├── smithing_slider_background.png
+│   │   │   │   │   │   │   ├── smithing_slider_background_hover.png
+│   │   │   │   │   │   │   ├── smithing_slider_border.png
+│   │   │   │   │   │   │   ├── smithing_slider_progress.png
+│   │   │   │   │   │   │   ├── smithing_slider_progress_hover.png
+│   │   │   │   │   │   │   ├── smoker_output_cell_overlay.png
+│   │   │   │   │   │   │   ├── stonecutter_quick_craft.png
+│   │   │   │   │   │   │   ├── trade.png
+│   │   │   │   │   │   │   ├── trade_arrow.png
+│   │   │   │   │   │   │   ├── trade_arrow_pressed.png
+│   │   │   │   │   │   │   ├── trade_progress.png
+│   │   │   │   │   │   │   ├── trade_progress_empty.png
+│   │   │   │   │   │   │   ├── trade_progress_possible.png
+│   │   │   │   │   │   │   └── trade_scroll_bg.png
+│   │   │   │   │   │   ├── panel
+│   │   │   │   │   │   │   ├── anvil.png
+│   │   │   │   │   │   │   ├── barrel.png
+│   │   │   │   │   │   │   ├── beacon.png
+│   │   │   │   │   │   │   ├── blast_furnace.png
+│   │   │   │   │   │   │   ├── brewing_stand.png
+│   │   │   │   │   │   │   ├── cartography_table.png
+│   │   │   │   │   │   │   ├── crafter.png
+│   │   │   │   │   │   │   ├── crafting_inventory.png
+│   │   │   │   │   │   │   ├── dispenser.png
+│   │   │   │   │   │   │   ├── dropper.png
+│   │   │   │   │   │   │   ├── enchanting_table.png
+│   │   │   │   │   │   │   ├── ender_chest.png
+│   │   │   │   │   │   │   ├── furnace.png
+│   │   │   │   │   │   │   ├── grindstone.png
+│   │   │   │   │   │   │   ├── hopper.png
+│   │   │   │   │   │   │   ├── horse.png
+│   │   │   │   │   │   │   ├── large_chest.png
+│   │   │   │   │   │   │   ├── large_copper_chest.png
+│   │   │   │   │   │   │   ├── loom.png
+│   │   │   │   │   │   │   ├── minecart_chest.png
+│   │   │   │   │   │   │   ├── player_inventory.png
+│   │   │   │   │   │   │   ├── shulker.png
+│   │   │   │   │   │   │   ├── small_chest.png
+│   │   │   │   │   │   │   ├── small_copper_chest.png
+│   │   │   │   │   │   │   ├── smithing_table.png
+│   │   │   │   │   │   │   ├── smoker.png
+│   │   │   │   │   │   │   ├── stonecutter.png
+│   │   │   │   │   │   │   └── trade.png
+│   │   │   │   │   │   └── quick_loot
+│   │   │   │   │   │       ├── auto_place_all.png
+│   │   │   │   │   │       ├── auto_place_one.png
+│   │   │   │   │   │       ├── chest.png
+│   │   │   │   │   │       ├── default.png
+│   │   │   │   │   │       ├── destroy.png
+│   │   │   │   │   │       ├── drop_all.png
+│   │   │   │   │   │       ├── drop_one.png
+│   │   │   │   │   │       ├── hotbar.png
+│   │   │   │   │   │       └── inventory.png
+│   │   │   │   │   ├── custom_hotbars
+│   │   │   │   │   │   ├── 0
+│   │   │   │   │   │   │   ├── hotbar_end.png
+│   │   │   │   │   │   │   ├── hotbar_mid.png
+│   │   │   │   │   │   │   └── hotbar_start.png
+│   │   │   │   │   │   ├── 1
+│   │   │   │   │   │   │   ├── hotbar_end.png
+│   │   │   │   │   │   │   ├── hotbar_inv.png
+│   │   │   │   │   │   │   ├── hotbar_mid.png
+│   │   │   │   │   │   │   └── hotbar_start.png
+│   │   │   │   │   │   ├── 10
+│   │   │   │   │   │   │   ├── hotbar_end.png
+│   │   │   │   │   │   │   ├── hotbar_inv.png
+│   │   │   │   │   │   │   ├── hotbar_mid.png
+│   │   │   │   │   │   │   └── hotbar_start.png
+│   │   │   │   │   │   ├── 11
+│   │   │   │   │   │   │   ├── hotbar_end.png
+│   │   │   │   │   │   │   ├── hotbar_inv.png
+│   │   │   │   │   │   │   ├── hotbar_mid.png
+│   │   │   │   │   │   │   └── hotbar_start.png
+│   │   │   │   │   │   ├── 2
+│   │   │   │   │   │   │   ├── hotbar_end.png
+│   │   │   │   │   │   │   ├── hotbar_inv.png
+│   │   │   │   │   │   │   ├── hotbar_mid.png
+│   │   │   │   │   │   │   └── hotbar_start.png
+│   │   │   │   │   │   ├── 3
+│   │   │   │   │   │   │   ├── hotbar_end.png
+│   │   │   │   │   │   │   ├── hotbar_inv.png
+│   │   │   │   │   │   │   ├── hotbar_mid.png
+│   │   │   │   │   │   │   └── hotbar_start.png
+│   │   │   │   │   │   ├── 4
+│   │   │   │   │   │   │   ├── hotbar_end.png
+│   │   │   │   │   │   │   ├── hotbar_inv.png
+│   │   │   │   │   │   │   ├── hotbar_mid.png
+│   │   │   │   │   │   │   └── hotbar_start.png
+│   │   │   │   │   │   ├── 5
+│   │   │   │   │   │   │   ├── hotbar_end.png
+│   │   │   │   │   │   │   ├── hotbar_inv.png
+│   │   │   │   │   │   │   ├── hotbar_mid.png
+│   │   │   │   │   │   │   └── hotbar_start.png
+│   │   │   │   │   │   ├── 6
+│   │   │   │   │   │   │   ├── hotbar_end.png
+│   │   │   │   │   │   │   ├── hotbar_inv.png
+│   │   │   │   │   │   │   ├── hotbar_mid.png
+│   │   │   │   │   │   │   └── hotbar_start.png
+│   │   │   │   │   │   ├── 7
+│   │   │   │   │   │   │   ├── hotbar_end.png
+│   │   │   │   │   │   │   ├── hotbar_inv.png
+│   │   │   │   │   │   │   ├── hotbar_mid.png
+│   │   │   │   │   │   │   └── hotbar_start.png
+│   │   │   │   │   │   ├── 8
+│   │   │   │   │   │   │   ├── hotbar_end.png
+│   │   │   │   │   │   │   ├── hotbar_inv.png
+│   │   │   │   │   │   │   ├── hotbar_mid.png
+│   │   │   │   │   │   │   └── hotbar_start.png
+│   │   │   │   │   │   └── 9
+│   │   │   │   │   │       ├── hotbar_end.png
+│   │   │   │   │   │       ├── hotbar_inv.png
+│   │   │   │   │   │       ├── hotbar_mid.png
+│   │   │   │   │   │       └── hotbar_start.png
+│   │   │   │   │   ├── custom_selected_hotbar
+│   │   │   │   │   │   ├── 1.png
+│   │   │   │   │   │   ├── 10.png
+│   │   │   │   │   │   ├── 11.png
+│   │   │   │   │   │   ├── 12.png
+│   │   │   │   │   │   ├── 13.png
+│   │   │   │   │   │   ├── 14.png
+│   │   │   │   │   │   ├── 15.png
+│   │   │   │   │   │   ├── 16.png
+│   │   │   │   │   │   ├── 17.png
+│   │   │   │   │   │   ├── 18.png
+│   │   │   │   │   │   ├── 19.png
+│   │   │   │   │   │   ├── 2.png
+│   │   │   │   │   │   ├── 3.png
+│   │   │   │   │   │   ├── 4.png
+│   │   │   │   │   │   ├── 5.png
+│   │   │   │   │   │   ├── 6.png
+│   │   │   │   │   │   ├── 7.png
+│   │   │   │   │   │   ├── 8.png
+│   │   │   │   │   │   └── 9.png
+│   │   │   │   │   ├── hud_images
+│   │   │   │   │   │   ├── ch_ic_s.png
+│   │   │   │   │   │   ├── ch_prev.jpeg
+│   │   │   │   │   │   ├── db_off.png
+│   │   │   │   │   │   ├── db_on.png
+│   │   │   │   │   │   ├── f1_button.png
+│   │   │   │   │   │   ├── gamma_on.png
+│   │   │   │   │   │   ├── gamma_overlay.png
+│   │   │   │   │   │   ├── gm_prev.jpg
+│   │   │   │   │   │   ├── goldenBorder.json
+│   │   │   │   │   │   ├── goldenBorder.png
+│   │   │   │   │   │   ├── hb_prev.jpg
+│   │   │   │   │   │   ├── hbs.png
+│   │   │   │   │   │   ├── hotbar_double.png
+│   │   │   │   │   │   ├── hud_tip_text_background_f1.json
+│   │   │   │   │   │   ├── hud_tip_text_background_f1.png
+│   │   │   │   │   │   ├── ivh.png
+│   │   │   │   │   │   ├── md_ic.png
+│   │   │   │   │   │   ├── plic.png
+│   │   │   │   │   │   ├── rtcic_d.png
+│   │   │   │   │   │   ├── rtcic_u.png
+│   │   │   │   │   │   ├── rxic.png
+│   │   │   │   │   │   ├── sd_nether.png
+│   │   │   │   │   │   └── sd_overworld.png
+│   │   │   │   │   └── riyo_modules
+│   │   │   │   │       └── container_guide
+│   │   │   │   │           ├── best_item_enchantment_icon.png
+│   │   │   │   │           ├── best_item_enchantment_order_icon.png
+│   │   │   │   │           ├── border.json
+│   │   │   │   │           ├── border.png
+│   │   │   │   │           ├── color_codes_icon.png
+│   │   │   │   │           ├── experience_orb.png
+│   │   │   │   │           ├── formatting_codes_icon.png
+│   │   │   │   │           ├── nametag_easter_eggs_icon.png
+│   │   │   │   │           ├── section_sign.png
+│   │   │   │   │           ├── shield.png
+│   │   │   │   │           └── xp.png
+│   │   │   │   └── witch_hut.png
+│   │   │   └── ui
+│   │   │       ├── _global_variables.json
+│   │   │       ├── _ui_defs.json
+│   │   │       ├── anvil_screen.json
+│   │   │       ├── brewing_stand_screen.json
+│   │   │       ├── chest_screen.json
+│   │   │       ├── durability_display
+│   │   │       │   ├── common.json
+│   │   │       │   ├── config.json
+│   │   │       │   ├── container_data.json
+│   │   │       │   └── hud.json
+│   │   │       ├── hud_modules
+│   │   │       │   ├── boss_percent.json
+│   │   │       │   ├── bossbar.json
+│   │   │       │   ├── coord_and_day.json
+│   │   │       │   ├── custom_crosshair.json
+│   │   │       │   ├── custom_hotbar.json
+│   │   │       │   ├── custom_selected_hotbar.json
+│   │   │       │   ├── debug.json
+│   │   │       │   ├── durability.json
+│   │   │       │   ├── essentials.json
+│   │   │       │   ├── gamma.json
+│   │   │       │   ├── hotbar_selector.json
+│   │   │       │   ├── invent_hud.json
+│   │   │       │   ├── item_name.json
+│   │   │       │   ├── menu.json
+│   │   │       │   ├── playerlist.json
+│   │   │       │   ├── rgb_xp_bar.json
+│   │   │       │   └── xp_counter.json
+│   │   │       ├── hud_screen.json
+│   │   │       ├── inventory_screen.json
+│   │   │       ├── mouse_wheel_tweaks
+│   │   │       │   ├── _defs.json
+│   │   │       │   └── main.json
+│   │   │       ├── pack_settings_screen.json
+│   │   │       ├── rainbow.json
+│   │   │       ├── smithing_table_2_screen.json
+│   │   │       ├── st_common.json
+│   │   │       ├── total_utility
+│   │   │       │   ├── brewing_guide.json
+│   │   │       │   ├── info_bar.json
+│   │   │       │   ├── item_rarity.json
+│   │   │       │   └── quick_buttons_pocket.json
+│   │   │       ├── trade_2_screen.json
+│   │   │       ├── trade_2_screen_pocket.json
+│   │   │       ├── ui_common.json
+│   │   │       └── ui_template_tabs.json
+│   │   └── personalizado
+│   │       ├── fogs
+│   │       │   ├── bamboo_jungle_fog_setting.json
+│   │       │   ├── bamboo_jungle_hills_fog_setting.json
+│   │       │   ├── basalt_deltas_fog_setting.json
+│   │       │   ├── beach_fog_setting.json
+│   │       │   ├── birch_forest_fog_setting.json
+│   │       │   ├── birch_forest_hills_fog_setting.json
+│   │       │   ├── cherry_grove_fog_setting.json
+│   │       │   ├── cold_beach_fog_setting.json
+│   │       │   ├── cold_ocean_fog_setting.json
+│   │       │   ├── cold_taiga_fog_setting.json
+│   │       │   ├── cold_taiga_hills_fog_setting.json
+│   │       │   ├── cold_taiga_mutated_fog_setting.json
+│   │       │   ├── crimson_forest_fog_setting.json
+│   │       │   ├── deep_cold_ocean_fog_setting.json
+│   │       │   ├── deep_frozen_ocean_fog_setting.json
+│   │       │   ├── deep_lukewarm_ocean_fog_setting.json
+│   │       │   ├── deep_ocean_fog_setting.json
+│   │       │   ├── deep_warm_ocean_fog_setting.json
+│   │       │   ├── default_clear_fog.json
+│   │       │   ├── default_fog_setting.json
+│   │       │   ├── desert_fog_setting.json
+│   │       │   ├── desert_hills_fog_setting.json
+│   │       │   ├── extreme_hills_edge_fog_setting.json
+│   │       │   ├── extreme_hills_fog_setting.json
+│   │       │   ├── extreme_hills_mutated_fog_setting.json
+│   │       │   ├── extreme_hills_plus_trees_fog_setting.json
+│   │       │   ├── extreme_hills_plus_trees_mutated_fog_setting.json
+│   │       │   ├── flower_forest_fog_setting.json
+│   │       │   ├── forest_fog_setting.json
+│   │       │   ├── forest_hills_fog_setting.json
+│   │       │   ├── frozen_ocean_fog_setting.json
+│   │       │   ├── frozen_river_fog_setting.json
+│   │       │   ├── hell_fog_setting.json
+│   │       │   ├── ice_mountains_fog_setting.json
+│   │       │   ├── ice_plains_fog_setting.json
+│   │       │   ├── ice_plains_spikes_fog_setting.json
+│   │       │   ├── jungle_edge_fog_setting.json
+│   │       │   ├── jungle_fog_setting.json
+│   │       │   ├── jungle_hills_fog_setting.json
+│   │       │   ├── jungle_mutated_fog_setting.json
+│   │       │   ├── lukewarm_ocean_fog_setting.json
+│   │       │   ├── mangrove_swamp_fog_setting.json
+│   │       │   ├── mega_spruce_taiga_fog_setting.json
+│   │       │   ├── mega_spruce_taiga_mutated_fog_setting.json
+│   │       │   ├── mega_taiga_fog_setting.json
+│   │       │   ├── mega_taiga_hills_fog_setting.json
+│   │       │   ├── mega_taiga_mutated_fog_setting.json
+│   │       │   ├── mesa_bryce_fog_setting.json
+│   │       │   ├── mesa_fog_setting.json
+│   │       │   ├── mesa_mutated_fog_setting.json
+│   │       │   ├── mesa_plateau_fog_setting.json
+│   │       │   ├── mesa_plateau_stone_fog_setting.json
+│   │       │   ├── mushroom_island_fog_setting.json
+│   │       │   ├── mushroom_island_shore_fog_setting.json
+│   │       │   ├── ocean_fog_setting.json
+│   │       │   ├── pale_garden_fog_setting.json
+│   │       │   ├── plains_fog_setting.json
+│   │       │   ├── river_fog_setting.json
+│   │       │   ├── roofed_forest_fog_setting.json
+│   │       │   ├── savanna_fog_setting.json
+│   │       │   ├── savanna_mutated_fog_setting.json
+│   │       │   ├── savanna_plateau_fog_setting.json
+│   │       │   ├── soulsand_valley_fog_setting.json
+│   │       │   ├── stone_beach_fog_setting.json
+│   │       │   ├── sunflower_plains_fog_setting.json
+│   │       │   ├── swampland_fog_setting.json
+│   │       │   ├── swampland_mutated_fog_setting.json
+│   │       │   ├── taiga_fog_setting.json
+│   │       │   ├── taiga_hills_fog_setting.json
+│   │       │   ├── taiga_mutated_fog_setting.json
+│   │       │   ├── the_end_fog_setting.json
+│   │       │   ├── warm_ocean_fog_setting.json
+│   │       │   └── warped_forest_fog_setting.json
+│   │       ├── font
+│   │       │   ├── glyph_F1.png
+│   │       │   └── glyph_F5.png
+│   │       ├── particles
+│   │       │   ├── flat_light_level.json
+│   │       │   ├── flat_sky_light_level.json
+│   │       │   ├── light_level.json
+│   │       │   └── light_sky_level.json
+│   │       ├── textures
+│   │       │   ├── blocks
+│   │       │   │   ├── fire_0.png
+│   │       │   │   ├── fire_1.png
+│   │       │   │   ├── hopper_outside
+│   │       │   │   │   ├── hopper_outside_left.png
+│   │       │   │   │   ├── hopper_outside_left_powered.png
+│   │       │   │   │   ├── hopper_outside_right.png
+│   │       │   │   │   └── hopper_outside_right_powered.png
+│   │       │   │   ├── hopper_top
+│   │       │   │   │   ├── hopper_top_down.png
+│   │       │   │   │   ├── hopper_top_down_powered.png
+│   │       │   │   │   ├── hopper_top_east.png
+│   │       │   │   │   ├── hopper_top_east_powered.png
+│   │       │   │   │   ├── hopper_top_north.png
+│   │       │   │   │   ├── hopper_top_north_powered.png
+│   │       │   │   │   ├── hopper_top_south.png
+│   │       │   │   │   ├── hopper_top_south_powered.png
+│   │       │   │   │   ├── hopper_top_unused.png
+│   │       │   │   │   ├── hopper_top_up.png
+│   │       │   │   │   ├── hopper_top_up_powered.png
+│   │       │   │   │   ├── hopper_top_west.png
+│   │       │   │   │   └── hopper_top_west_powered.png
+│   │       │   │   ├── observer_back.png
+│   │       │   │   ├── observer_back_lit.png
+│   │       │   │   ├── observer_front_lit.png
+│   │       │   │   ├── observer_side.png
+│   │       │   │   ├── observer_side_lit.png
+│   │       │   │   ├── observer_top.png
+│   │       │   │   ├── observer_top_lit.png
+│   │       │   │   ├── piston_side_sticky.png
+│   │       │   │   ├── piston_top_sticky.png
+│   │       │   │   ├── soul_fire_0.png
+│   │       │   │   └── soul_fire_1.png
+│   │       │   ├── crosshair
+│   │       │   │   ├── Iarrow.png
+│   │       │   │   ├── Iarrow_dot.png
+│   │       │   │   ├── Oarrow.png
+│   │       │   │   ├── Oarrow_dot.png
+│   │       │   │   ├── balance.png
+│   │       │   │   ├── balance_Ssquare.png
+│   │       │   │   ├── balance_circle.png
+│   │       │   │   ├── balance_circle_dot.png
+│   │       │   │   ├── balance_corner.png
+│   │       │   │   ├── balance_corner_dot.png
+│   │       │   │   ├── balance_dot.png
+│   │       │   │   ├── balance_dothalf.png
+│   │       │   │   ├── balancehalf.png
+│   │       │   │   ├── circle.png
+│   │       │   │   ├── circle_dot.png
+│   │       │   │   ├── corner.png
+│   │       │   │   ├── cornerI.png
+│   │       │   │   ├── corner_dot.png
+│   │       │   │   ├── cross.png
+│   │       │   │   ├── cross_dot.png
+│   │       │   │   ├── crosshalf.png
+│   │       │   │   ├── default.png
+│   │       │   │   ├── default_circle.png
+│   │       │   │   ├── default_corner.png
+│   │       │   │   ├── default_s.png
+│   │       │   │   ├── dot.png
+│   │       │   │   ├── heart.png
+│   │       │   │   ├── heartr.png
+│   │       │   │   ├── horiz.png
+│   │       │   │   ├── horiz_Ssquare.png
+│   │       │   │   ├── horiz_circle.png
+│   │       │   │   ├── horiz_circle_dot.png
+│   │       │   │   ├── horiz_dot.png
+│   │       │   │   ├── horiz_small.png
+│   │       │   │   ├── square.png
+│   │       │   │   └── square_dot.png
+│   │       │   ├── flipbook_textures.json
+│   │       │   ├── gui
+│   │       │   │   └── hud
+│   │       │   │       └── xp_bar
+│   │       │   │           └── rgb
+│   │       │   │               ├── empty_xp_bar.png
+│   │       │   │               └── full_xp_bar.png
+│   │       │   ├── items
+│   │       │   ├── misc
+│   │       │   │   └── pumpkinblur.png
+│   │       │   ├── particles
+│   │       │   │   ├── light_level_indicator.png
+│   │       │   │   └── sky_light_level_indicator.png
+│   │       │   └── ui
+│   │       │       ├── boss
+│   │       │       │   ├── dragonhead.png
+│   │       │       │   ├── ender_dragon_empty_progress_bar.png
+│   │       │       │   ├── ender_dragon_filled_progress_bar.png
+│   │       │       │   ├── raid_empty_progress_bar.png
+│   │       │       │   ├── raid_filled_progress_bar.png
+│   │       │       │   ├── raidoverlay.png
+│   │       │       │   ├── wither_empty_progress_bar.png
+│   │       │       │   ├── wither_filled_progress_bar.png
+│   │       │       │   ├── withereye.png
+│   │       │       │   ├── witherhead.png
+│   │       │       │   └── witheroverlay.png
+│   │       │       ├── containers
+│   │       │       │   ├── animations
+│   │       │       │   │   ├── anvil_hammer.png
+│   │       │       │   │   ├── armors_and_tools_slot_overlay.png
+│   │       │       │   │   ├── armors_slot_overlay.png
+│   │       │       │   │   ├── bee.png
+│   │       │       │   │   ├── brewing_bottle.png
+│   │       │       │   │   ├── compass.png
+│   │       │       │   │   ├── dye.png
+│   │       │       │   │   ├── ender_eye.png
+│   │       │       │   │   ├── fox.png
+│   │       │       │   │   ├── ingot.png
+│   │       │       │   │   ├── magma.png
+│   │       │       │   │   ├── map.png
+│   │       │       │   │   ├── obsidian.png
+│   │       │       │   │   ├── pattern.png
+│   │       │       │   │   ├── piston_1.png
+│   │       │       │   │   ├── piston_2.png
+│   │       │       │   │   ├── pocket_portal.png
+│   │       │       │   │   ├── pocket_smithing_armors_and_tools_slot_overlay.png
+│   │       │       │   │   ├── pocket_smithing_armors_slot_overlay.png
+│   │       │       │   │   ├── pocket_smithing_material_slot_overlay.png
+│   │       │       │   │   ├── pocket_smithing_templates_slot_overlay.png
+│   │       │       │   │   ├── portal.png
+│   │       │       │   │   ├── smithing_hammer.png
+│   │       │       │   │   ├── smithing_material_slot_overlay.png
+│   │       │       │   │   ├── smithing_templates_slot_overlay.png
+│   │       │       │   │   ├── snow_fox.png
+│   │       │       │   │   └── stonecutter.png
+│   │       │       │   ├── buttons
+│   │       │       │   │   ├── armor_stand.png
+│   │       │       │   │   ├── armor_stand_hover.png
+│   │       │       │   │   ├── armor_stand_pressed.png
+│   │       │       │   │   ├── arrow.png
+│   │       │       │   │   ├── arrow_active_furnace.png
+│   │       │       │   │   ├── arrow_inactive_furnace.png
+│   │       │       │   │   ├── arrow_large.png
+│   │       │       │   │   ├── banner.png
+│   │       │       │   │   ├── banner_outline.png
+│   │       │       │   │   ├── beacon_button_default.png
+│   │       │       │   │   ├── beacon_button_hover.png
+│   │       │       │   │   ├── beacon_button_locked.png
+│   │       │       │   │   ├── beacon_button_locked_hover.png
+│   │       │       │   │   ├── beacon_button_pressed.png
+│   │       │       │   │   ├── beacon_button_pressed_hover.png
+│   │       │       │   │   ├── blast_furnace_output_cell_overlay.png
+│   │       │       │   │   ├── brewing_arrow_empty.png
+│   │       │       │   │   ├── brewing_arrow_full.png
+│   │       │       │   │   ├── brewing_fuel.png
+│   │       │       │   │   ├── brewing_fuel_bar_empty.png
+│   │       │       │   │   ├── brewing_fuel_bar_full.png
+│   │       │       │   │   ├── brewing_fuel_empty_pocket.png
+│   │       │       │   │   ├── cartography_edit_box_indent.png
+│   │       │       │   │   ├── cartography_edit_box_indent_hover.png
+│   │       │       │   │   ├── cartography_plus.png
+│   │       │       │   │   ├── clear_craft.png
+│   │       │       │   │   ├── crafting_toolbar_background.png
+│   │       │       │   │   ├── flame_empty_image.png
+│   │       │       │   │   ├── flame_full_image.png
+│   │       │       │   │   ├── furnace_output_cell_overlay.png
+│   │       │       │   │   ├── ingot_image.png
+│   │       │       │   │   ├── loom_pattern_book_bg.png
+│   │       │       │   │   ├── minecoin.png
+│   │       │       │   │   ├── name_tag.png
+│   │       │       │   │   ├── name_tag_hover.png
+│   │       │       │   │   ├── name_tag_pressed.png
+│   │       │       │   │   ├── out_of_stock.png
+│   │       │       │   │   ├── plus.png
+│   │       │       │   │   ├── pocket_enchanting_default.png
+│   │       │       │   │   ├── pocket_enchanting_hover.png
+│   │       │       │   │   ├── pocket_enchanting_pressed.png
+│   │       │       │   │   ├── pocket_smithing_ingot_image.png
+│   │       │       │   │   ├── quick_craft.png
+│   │       │       │   │   ├── quick_craft_1.png
+│   │       │       │   │   ├── quick_craft_button.png
+│   │       │       │   │   ├── quick_craft_button_hover.png
+│   │       │       │   │   ├── quick_craft_button_pressed.png
+│   │       │       │   │   ├── rope.png
+│   │       │       │   │   ├── smithing_edit_box_indent.png
+│   │       │       │   │   ├── smithing_edit_box_indent_hover.png
+│   │       │       │   │   ├── smithing_guide_middle.png
+│   │       │       │   │   ├── smithing_guide_top.png
+│   │       │       │   │   ├── smithing_slider_background.png
+│   │       │       │   │   ├── smithing_slider_background_hover.png
+│   │       │       │   │   ├── smithing_slider_border.png
+│   │       │       │   │   ├── smithing_slider_progress.png
+│   │       │       │   │   ├── smithing_slider_progress_hover.png
+│   │       │       │   │   ├── smoker_output_cell_overlay.png
+│   │       │       │   │   ├── stonecutter_quick_craft.png
+│   │       │       │   │   ├── trade.png
+│   │       │       │   │   ├── trade_arrow.png
+│   │       │       │   │   ├── trade_arrow_pressed.png
+│   │       │       │   │   ├── trade_progress.png
+│   │       │       │   │   ├── trade_progress_empty.png
+│   │       │       │   │   ├── trade_progress_possible.png
+│   │       │       │   │   └── trade_scroll_bg.png
+│   │       │       │   ├── panel
+│   │       │       │   │   ├── anvil.png
+│   │       │       │   │   ├── barrel.png
+│   │       │       │   │   ├── beacon.png
+│   │       │       │   │   ├── blast_furnace.png
+│   │       │       │   │   ├── brewing_stand.png
+│   │       │       │   │   ├── cartography_table.png
+│   │       │       │   │   ├── crafter.png
+│   │       │       │   │   ├── crafting_inventory.png
+│   │       │       │   │   ├── dispenser.png
+│   │       │       │   │   ├── dropper.png
+│   │       │       │   │   ├── enchanting_table.png
+│   │       │       │   │   ├── ender_chest.png
+│   │       │       │   │   ├── furnace.png
+│   │       │       │   │   ├── grindstone.png
+│   │       │       │   │   ├── hopper.png
+│   │       │       │   │   ├── horse.png
+│   │       │       │   │   ├── large_chest.png
+│   │       │       │   │   ├── large_copper_chest.png
+│   │       │       │   │   ├── loom.png
+│   │       │       │   │   ├── minecart_chest.png
+│   │       │       │   │   ├── player_inventory.png
+│   │       │       │   │   ├── shulker.png
+│   │       │       │   │   ├── small_chest.png
+│   │       │       │   │   ├── small_copper_chest.png
+│   │       │       │   │   ├── smithing_table.png
+│   │       │       │   │   ├── smoker.png
+│   │       │       │   │   ├── stonecutter.png
+│   │       │       │   │   └── trade.png
+│   │       │       │   └── quick_loot
+│   │       │       │       ├── auto_place_all.png
+│   │       │       │       ├── auto_place_one.png
+│   │       │       │       ├── chest.png
+│   │       │       │       ├── default.png
+│   │       │       │       ├── destroy.png
+│   │       │       │       ├── drop_all.png
+│   │       │       │       ├── drop_one.png
+│   │       │       │       ├── hotbar.png
+│   │       │       │       └── inventory.png
+│   │       │       ├── custom_hotbars
+│   │       │       │   ├── 0
+│   │       │       │   │   ├── hotbar_end.png
+│   │       │       │   │   ├── hotbar_mid.png
+│   │       │       │   │   └── hotbar_start.png
+│   │       │       │   ├── 1
+│   │       │       │   │   ├── hotbar_end.png
+│   │       │       │   │   ├── hotbar_inv.png
+│   │       │       │   │   ├── hotbar_mid.png
+│   │       │       │   │   └── hotbar_start.png
+│   │       │       │   ├── 10
+│   │       │       │   │   ├── hotbar_end.png
+│   │       │       │   │   ├── hotbar_inv.png
+│   │       │       │   │   ├── hotbar_mid.png
+│   │       │       │   │   └── hotbar_start.png
+│   │       │       │   ├── 11
+│   │       │       │   │   ├── hotbar_end.png
+│   │       │       │   │   ├── hotbar_inv.png
+│   │       │       │   │   ├── hotbar_mid.png
+│   │       │       │   │   └── hotbar_start.png
+│   │       │       │   ├── 2
+│   │       │       │   │   ├── hotbar_end.png
+│   │       │       │   │   ├── hotbar_inv.png
+│   │       │       │   │   ├── hotbar_mid.png
+│   │       │       │   │   └── hotbar_start.png
+│   │       │       │   ├── 3
+│   │       │       │   │   ├── hotbar_end.png
+│   │       │       │   │   ├── hotbar_inv.png
+│   │       │       │   │   ├── hotbar_mid.png
+│   │       │       │   │   └── hotbar_start.png
+│   │       │       │   ├── 4
+│   │       │       │   │   ├── hotbar_end.png
+│   │       │       │   │   ├── hotbar_inv.png
+│   │       │       │   │   ├── hotbar_mid.png
+│   │       │       │   │   └── hotbar_start.png
+│   │       │       │   ├── 5
+│   │       │       │   │   ├── hotbar_end.png
+│   │       │       │   │   ├── hotbar_inv.png
+│   │       │       │   │   ├── hotbar_mid.png
+│   │       │       │   │   └── hotbar_start.png
+│   │       │       │   ├── 6
+│   │       │       │   │   ├── hotbar_end.png
+│   │       │       │   │   ├── hotbar_inv.png
+│   │       │       │   │   ├── hotbar_mid.png
+│   │       │       │   │   └── hotbar_start.png
+│   │       │       │   ├── 7
+│   │       │       │   │   ├── hotbar_end.png
+│   │       │       │   │   ├── hotbar_inv.png
+│   │       │       │   │   ├── hotbar_mid.png
+│   │       │       │   │   └── hotbar_start.png
+│   │       │       │   ├── 8
+│   │       │       │   │   ├── hotbar_end.png
+│   │       │       │   │   ├── hotbar_inv.png
+│   │       │       │   │   ├── hotbar_mid.png
+│   │       │       │   │   └── hotbar_start.png
+│   │       │       │   └── 9
+│   │       │       │       ├── hotbar_end.png
+│   │       │       │       ├── hotbar_inv.png
+│   │       │       │       ├── hotbar_mid.png
+│   │       │       │       └── hotbar_start.png
+│   │       │       ├── custom_selected_hotbar
+│   │       │       │   ├── 1.png
+│   │       │       │   ├── 10.png
+│   │       │       │   ├── 11.png
+│   │       │       │   ├── 12.png
+│   │       │       │   ├── 13.png
+│   │       │       │   ├── 14.png
+│   │       │       │   ├── 15.png
+│   │       │       │   ├── 16.png
+│   │       │       │   ├── 17.png
+│   │       │       │   ├── 18.png
+│   │       │       │   ├── 19.png
+│   │       │       │   ├── 2.png
+│   │       │       │   ├── 3.png
+│   │       │       │   ├── 4.png
+│   │       │       │   ├── 5.png
+│   │       │       │   ├── 6.png
+│   │       │       │   ├── 7.png
+│   │       │       │   ├── 8.png
+│   │       │       │   └── 9.png
+│   │       │       ├── hud_images
+│   │       │       │   ├── ch_ic_s.png
+│   │       │       │   ├── ch_prev.jpeg
+│   │       │       │   ├── db_off.png
+│   │       │       │   ├── db_on.png
+│   │       │       │   ├── f1_button.png
+│   │       │       │   ├── gamma_on.png
+│   │       │       │   ├── gamma_overlay.png
+│   │       │       │   ├── gm_prev.jpg
+│   │       │       │   ├── goldenBorder.json
+│   │       │       │   ├── goldenBorder.png
+│   │       │       │   ├── hb_prev.jpg
+│   │       │       │   ├── hbs.png
+│   │       │       │   ├── hotbar_double.png
+│   │       │       │   ├── hud_tip_text_background_f1.json
+│   │       │       │   ├── hud_tip_text_background_f1.png
+│   │       │       │   ├── ivh.png
+│   │       │       │   ├── md_ic.png
+│   │       │       │   ├── plic.png
+│   │       │       │   ├── rtcic_d.png
+│   │       │       │   ├── rtcic_u.png
+│   │       │       │   ├── rxic.png
+│   │       │       │   ├── sd_nether.png
+│   │       │       │   └── sd_overworld.png
+│   │       │       └── riyo_modules
+│   │       │           └── container_guide
+│   │       │               ├── best_item_enchantment_icon.png
+│   │       │               ├── best_item_enchantment_order_icon.png
+│   │       │               ├── border.json
+│   │       │               ├── border.png
+│   │       │               ├── color_codes_icon.png
+│   │       │               ├── experience_orb.png
+│   │       │               ├── formatting_codes_icon.png
+│   │       │               ├── nametag_easter_eggs_icon.png
+│   │       │               ├── section_sign.png
+│   │       │               ├── shield.png
+│   │       │               └── xp.png
+│   │       └── ui
+│   │           ├── _global_variables.json
+│   │           ├── _ui_defs.json
+│   │           ├── anvil_screen.json
+│   │           ├── brewing_stand_screen.json
+│   │           ├── chest_screen.json
+│   │           ├── durability_display
+│   │           │   ├── common.json
+│   │           │   ├── config.json
+│   │           │   ├── container_data.json
+│   │           │   └── hud.json
+│   │           ├── hud_modules
+│   │           │   ├── boss_percent.json
+│   │           │   ├── bossbar.json
+│   │           │   ├── coord_and_day.json
+│   │           │   ├── custom_crosshair.json
+│   │           │   ├── custom_hotbar.json
+│   │           │   ├── custom_selected_hotbar.json
+│   │           │   ├── debug.json
+│   │           │   ├── durability.json
+│   │           │   ├── essentials.json
+│   │           │   ├── gamma.json
+│   │           │   ├── hotbar_selector.json
+│   │           │   ├── invent_hud.json
+│   │           │   ├── item_name.json
+│   │           │   ├── menu.json
+│   │           │   ├── playerlist.json
+│   │           │   ├── rgb_xp_bar.json
+│   │           │   └── xp_counter.json
+│   │           ├── hud_screen.json
+│   │           ├── inventory_screen.json
+│   │           ├── mouse_wheel_tweaks
+│   │           │   ├── _defs.json
+│   │           │   └── main.json
+│   │           ├── pack_settings_screen.json
+│   │           ├── rainbow.json
+│   │           ├── smithing_table_2_screen.json
+│   │           ├── st_common.json
+│   │           ├── total_utility
+│   │           │   ├── brewing_guide.json
+│   │           │   ├── info_bar.json
+│   │           │   ├── item_rarity.json
+│   │           │   └── quick_buttons_pocket.json
+│   │           ├── trade_2_screen.json
+│   │           ├── trade_2_screen_pocket.json
+│   │           ├── ui_common.json
+│   │           └── ui_template_tabs.json
+│   ├── texts
+│   │   ├── de_DE.lang
+│   │   ├── en_US.lang
+│   │   ├── es_ES.lang
+│   │   ├── es_MX.lang
+│   │   ├── fr_FR.lang
+│   │   ├── it_IT.lang
+│   │   ├── languages.json
+│   │   ├── pt_BR.lang
+│   │   └── ru_RU.lang
+│   └── textures
+│       └── flipbook_textures.json
+└── scripts
+    ├── assemble_subpacks.py
+    ├── build_langs.py
+    ├── detect_leftovers.py
+    ├── fix_hud_paths.py
+    ├── list_empty_files.py
+    └── merge_mobs.py
+
+197 directories, 1638 files

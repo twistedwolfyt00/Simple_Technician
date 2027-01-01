@@ -1,1 +1,15 @@
-{"root_panel":{"modifications":[{"array_name":"controls","operation":"insert_front","value":[{"dd_content@dd_hud.dd_content":{}}]}]}}
+{
+  "root_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "dd_content@dd_hud.dd_content": {}
+          }
+        ]
+      }
+    ]
+  }
+}

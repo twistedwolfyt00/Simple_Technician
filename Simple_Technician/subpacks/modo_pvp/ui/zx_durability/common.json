@@ -69,7 +69,7 @@
           },
           {
             "binding_type": "view",
-            "source_property_name": "('\u00a77Durability: \u00a7f' + ((#ratusan + #puluhan) / 10) + '%%')",
+            "source_property_name": "('§7Durability: §f' + ((#ratusan + #puluhan) / 10) + '%%')",
             "target_property_name": "#text",
             "binding_condition": "always_when_visible"
           },
@@ -117,7 +117,7 @@
           },
           {
             "binding_type": "view",
-            "source_property_name": "('\u00a77Durability: \u00a7f' + #current_value + '\u00a77/' + #total_value)",
+            "source_property_name": "('§7Durability: §f' + #current_value + '§7/' + #total_value)",
             "target_property_name": "#text",
             "binding_condition": "always_when_visible"
           },
@@ -236,7 +236,7 @@
           },
           {
             "binding_type": "view",
-            "source_property_name": "(('%.' + ((#item_durability_total_amount > 0) * 30) + 's') * ('\u00a7r\u00a7f\u00a77\nDurability: ' + ((#ratusan + #puluhan) / 10) + '%'))",
+            "source_property_name": "(('%.' + ((#item_durability_total_amount > 0) * 30) + 's') * ('§r§f§7\nDurability: ' + ((#ratusan + #puluhan) / 10) + '%'))",
             "target_property_name": "#durability_text"
           },
           {
@@ -289,7 +289,7 @@
           },
           {
             "binding_type": "view",
-            "source_property_name": "(('\u00a7f\u00a7r\u00a77\nDurability: ' + #current_value + '/' + #total_value) - '\nDurability: 0/0')",
+            "source_property_name": "(('§f§r§7\nDurability: ' + #current_value + '/' + #total_value) - '\nDurability: 0/0')",
             "target_property_name": "#durability_text"
           },
           {
@@ -537,7 +537,7 @@
                     "target_property_name": "#text"
                   }
                 ],
-                "$armor_text_expr|default": "('\u00a7z' + #amount_current)"
+                "$armor_text_expr|default": "('§z' + #amount_current)"
               }
             }
           ]

@@ -555,7 +555,7 @@
     "$button_content": "debug.oic"
   },
   "nic@t.i": {
-    "texture": "textures/ui/.texture_assets/.hud_images/sd_nether",
+    "texture": "textures/ui/hud_images/sd_nether",
     "controls": [
       {
         "hover@helpers.ct_hover": {
@@ -575,7 +575,7 @@
     ]
   },
   "oic@t.i": {
-    "texture": "textures/ui/.texture_assets/.hud_images/sd_overworld",
+    "texture": "textures/ui/hud_images/sd_overworld",
     "controls": [
       {
         "hover@helpers.ct_hover": {

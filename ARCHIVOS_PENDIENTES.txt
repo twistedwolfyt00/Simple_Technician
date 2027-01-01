@@ -1,0 +1,14 @@
+Archivos .gitkeep eliminados: 42
+Total de archivos pendientes por programar: 10
+============================================================
+
+[PENDIENTE] Simple_Technician/subpacks/modo_tecnico/ui/brewing_stand_screen.json
+[PENDIENTE] Simple_Technician/subpacks/modo_tecnico/ui/smithing_table_2_screen.json
+[PENDIENTE] Simple_Technician/subpacks/modo_tecnico/ui/ui_template_tabs.json
+[PENDIENTE] Simple_Technician/subpacks/personalizado/ui/brewing_stand_screen.json
+[PENDIENTE] Simple_Technician/subpacks/personalizado/ui/smithing_table_2_screen.json
+[PENDIENTE] Simple_Technician/subpacks/personalizado/ui/ui_template_tabs.json
+[VACIO] Simple_Technician/subpacks/desactivado/texts/en_US.lang
+[PENDIENTE] Simple_Technician/subpacks/aventura/ui/brewing_stand_screen.json
+[PENDIENTE] Simple_Technician/subpacks/aventura/ui/smithing_table_2_screen.json
+[PENDIENTE] Simple_Technician/subpacks/aventura/ui/ui_template_tabs.json

@@ -302,7 +302,7 @@
                                 "av_bg": {
                                   "type": "image",
                                   "allow_clipping": false,
-                                  "texture": "textures/ui/.texture_assets/.hud_images/goldenBorder",
+                                  "texture": "textures/ui/hud_images/goldenBorder",
                                   "size": [
                                     "100%c+2px",
                                     "100%c+2px"
@@ -443,7 +443,7 @@
                                   "type": "image",
                                   "allow_clipping": false,
                                   "alpha": 1.0,
-                                  "texture": "textures/ui/.texture_assets/.hud_images/goldenBorder",
+                                  "texture": "textures/ui/hud_images/goldenBorder",
                                   "size": [
                                     "100%c+8px",
                                     "100%c+6px"
@@ -533,7 +533,7 @@
             }
           ],
           "type": "image",
-          "texture": "textures/ui/.texture_assets/.hud_images/rtcic_d",
+          "texture": "textures/ui/hud_images/rtcic_d",
           "size": [
             9,
             9
@@ -551,7 +551,7 @@
             }
           ],
           "type": "image",
-          "texture": "textures/ui/.texture_assets/.hud_images/rtcic_u",
+          "texture": "textures/ui/hud_images/rtcic_u",
           "size": [
             9,
             9

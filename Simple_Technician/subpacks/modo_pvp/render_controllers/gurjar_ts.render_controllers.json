@@ -3,8 +3,14 @@
   "render_controllers": {
     "controller.render.gurjar_ts.shield": {
       "geometry": "Geometry.plate",
-      "materials": [ { "*": "Material.clear" } ],
-      "textures": [ "Texture.ash" ]
+      "materials": [
+        {
+          "*": "Material.clear"
+        }
+      ],
+      "textures": [
+        "Texture.ash"
+      ]
     }
   }
 }

@@ -1,12 +1,5 @@
-// ==================================================================
-// TOTAL UTILITY PE  |  Rareza de objetos
-// Qué hace: Amarillo = poco común, cian = raro, morado = épico. Detecta el color del nombre del objeto.
-// Origen:   Total Utility PE; idea y texturas de Item Rarity Viewer, de Bruhh69
-// ==================================================================
 {
   "namespace": "totalutility:rarity",
-
-  // Brillo de color dentro de la casilla
   "slot_highlight": {
     "type": "panel",
     "controls": [
@@ -93,8 +86,6 @@
       }
     ]
   },
-
-  // Marco de color al pasar por la casilla
   "hover_frame": {
     "type": "panel",
     "controls": [
@@ -166,8 +157,6 @@
       }
     ]
   },
-
-  // Nombre del objeto + durabilidad
   "tooltip_text": {
     "type": "label",
     "text": "#text",
@@ -200,8 +189,6 @@
       }
     ]
   },
-
-  // Recuadro de color con el nombre
   "tooltip": {
     "type": "panel",
     "allow_clipping": false,
@@ -313,8 +300,6 @@
       }
     ]
   },
-
-  // Tooltip normal para objetos sin rareza
   "only_common_items": {
     "type": "panel",
     "bindings": [

@@ -328,7 +328,7 @@
                   "100%+2px",
                   "100%+1px"
                 ],
-                "texture": "textures/ui/.texture_assets/.hud_images/hud_tip_text_background_f1",
+                "texture": "textures/ui/hud_images/hud_tip_text_background_f1",
                 "alpha": 0.45,
                 "layer": -1
               }
@@ -355,7 +355,7 @@
             "100%sm+2px",
             "100%sm+1px"
           ],
-          "texture": "textures/ui/.texture_assets/.hud_images/hud_tip_text_background_f1",
+          "texture": "textures/ui/hud_images/hud_tip_text_background_f1",
           "alpha": 0.45,
           "layer": -1
         }

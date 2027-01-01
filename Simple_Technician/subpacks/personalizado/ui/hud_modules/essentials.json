@@ -16,7 +16,7 @@
       {
         "txtr": {
           "type": "image",
-          "texture": "textures/ui/.texture_assets/.hud_images/f1_button"
+          "texture": "textures/ui/hud_images/f1_button"
         }
       }
     ],
@@ -140,7 +140,7 @@
                   "100%sm + 12px",
                   "100%sm + 5px"
                 ],
-                "texture": "textures/ui/.texture_assets/.hud_images/hud_tip_text_background_f1",
+                "texture": "textures/ui/hud_images/hud_tip_text_background_f1",
                 "alpha": 0.5
               }
             },

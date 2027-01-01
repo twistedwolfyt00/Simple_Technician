@@ -19,16 +19,23 @@
         "max_lifetime": 86400
       },
       "minecraft:particle_motion_parametric": {
-	"relative_position": [
-	  -4096,
-	  "query.position(1) - 1.5",
-	  0
-	],
-	"direction": [ 0, -1, 0 ],
-	"rotation": 180
+        "relative_position": [
+          -4096,
+          "query.position(1) - 1.5",
+          0
+        ],
+        "direction": [
+          0,
+          -1,
+          0
+        ],
+        "rotation": 180
       },
       "minecraft:particle_appearance_billboard": {
-        "size": [ 2048, 2048 ],
+        "size": [
+          2048,
+          2048
+        ],
         "facing_camera_mode": "direction_z"
       }
     }

@@ -1,22 +1,27 @@
 {
   "item_panel_image": {
     "modifications": [
-      { "control_name": "item_text_label", "operation": "remove" },
+      {
+        "control_name": "item_text_label",
+        "operation": "remove"
+      },
       {
         "array_name": "controls",
         "operation": "insert_front",
         "value": [
-          { "selected_item_data@dd_container.data": {} },
-          { "item_text_label_new@dd_common.item_text_label": {} }
+          {
+            "selected_item_data@dd_container.data": {}
+          },
+          {
+            "item_text_label_new@dd_common.item_text_label": {}
+          }
         ]
       }
     ]
   },
-
   "highlight_slot_panel/highlight/hover_text": {
     "ignored": "(not $dd_ignore_hover)"
   },
-
   "highlight_slot_panel/highlight": {
     "$dd_ignore_hover|default": false,
     "modifications": [
@@ -24,22 +29,39 @@
         "array_name": "controls",
         "operation": "insert_front",
         "value": [
-          { "common_tooltip@totalutility:rarity.only_common_items": { "ignored": "$dd_ignore_hover" } },
-          { "rarity_tooltip@totalutility:rarity.tooltip": { "ignored": "$dd_ignore_hover" } },
-          { "rarity_frame@totalutility:rarity.hover_frame": { "layer": 3 } }
+          {
+            "common_tooltip@totalutility:rarity.only_common_items": {
+              "ignored": "$dd_ignore_hover"
+            }
+          },
+          {
+            "rarity_tooltip@totalutility:rarity.tooltip": {
+              "ignored": "$dd_ignore_hover"
+            }
+          },
+          {
+            "rarity_frame@totalutility:rarity.hover_frame": {
+              "layer": 3
+            }
+          }
         ]
       }
     ]
   },
-
   "container_item": {
     "modifications": [
       {
         "array_name": "controls",
         "operation": "insert_front",
         "value": [
-          { "rarity_glow@totalutility:rarity.slot_highlight": { "layer": 6 } },
-          { "mouse_wheel@deesse_mouseWheelTweaks.main": {} },
+          {
+            "rarity_glow@totalutility:rarity.slot_highlight": {
+              "layer": 6
+            }
+          },
+          {
+            "mouse_wheel@deesse_mouseWheelTweaks.main": {}
+          },
           {
             "ql@common.button_ref": {
               "$button_id_1": "button.container_auto_place",
@@ -65,7 +87,6 @@
       }
     ]
   },
-
   "button_ref": {
     "type": "panel",
     "layer": 10,
@@ -88,100 +109,156 @@
       }
     ]
   },
-
   "custom_container_slot_button_prototype@common.container_slot_button_prototype": {
     "button_mappings": [
-      { "from_button_id": "button.menu_select", "to_button_id": "$button_id_1", "mapping_type": "pressed" },
-      { "from_button_id": "button.menu_select", "to_button_id": "$button_id_2", "mapping_type": "pressed" },
-      { "from_button_id": "button.menu_inventory_drop", "to_button_id": "button.drop_one", "mapping_type": "pressed" },
-      { "from_button_id": "button.menu_inventory_drop_all", "to_button_id": "button.drop_all", "mapping_type": "pressed" }
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "$button_id_1",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "$button_id_2",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_inventory_drop",
+        "to_button_id": "button.drop_one",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_inventory_drop_all",
+        "to_button_id": "button.drop_all",
+        "mapping_type": "pressed"
+      }
     ]
   },
-
   "base_screen/loading_bars_background": {
     "ignored": true
   },
-
   "ql_bg": {
     "type": "panel",
     "anchor_from": "$ql_anchor",
     "anchor_to": "$ql_anchor",
     "$ql_anchor|default": "left_middle",
-    "$ql_offset|default": [ 171, -77 ],
+    "$ql_offset|default": [
+      171,
+      -77
+    ],
     "offset": "$ql_offset",
-    "size": [ "100%c", "100%c" ],
+    "size": [
+      "100%c",
+      "100%c"
+    ],
     "controls": [
       {
         "ql": {
           "type": "stack_panel",
           "controls": [
-            { "df@common.default": {} },
-            { "qlpd": { "type": "panel", "size": [ 1, 2 ] } },
-            { "quick_loot_toggle@common.quick_loot_toggle": {} },
-            { "qlpd0": { "type": "panel", "size": [ 1, 2 ] } },
-            { "drpo@common.drop_one": {} },
-            { "qlpd1": { "type": "panel", "size": [ 1, 2 ] } },
-            { "drp@common.drop_all": {} }
+            {
+              "df@common.default": {}
+            },
+            {
+              "qlpd": {
+                "type": "panel",
+                "size": [
+                  1,
+                  2
+                ]
+              }
+            },
+            {
+              "quick_loot_toggle@common.quick_loot_toggle": {}
+            },
+            {
+              "qlpd0": {
+                "type": "panel",
+                "size": [
+                  1,
+                  2
+                ]
+              }
+            },
+            {
+              "drpo@common.drop_one": {}
+            },
+            {
+              "qlpd1": {
+                "type": "panel",
+                "size": [
+                  1,
+                  2
+                ]
+              }
+            },
+            {
+              "drp@common.drop_all": {}
+            }
           ]
         }
       }
     ]
   },
-
   "modes_toggle_base@common_toggles.light_content_toggle": {
     "$radio_toggle_group": true,
     "$toggle_name": "inventory_modes",
     "$toggle_group_default_selected": 0,
-    "size": [ 20, 20 ]
+    "size": [
+      20,
+      20
+    ]
   },
-
   "default@common.modes_toggle_base": {
     "$toggle_view_binding_name": "default_mode",
     "$toggle_group_forced_index": 0,
     "$toggle_default_state": true,
     "$button_content": "common.default_icon"
   },
-
   "quick_loot_toggle@common.modes_toggle_base": {
     "$toggle_view_binding_name": "quick_loot",
     "$toggle_group_forced_index": 1,
     "$button_content": "common.quick_loot_icon"
   },
-
   "drop_one@common.modes_toggle_base": {
     "$toggle_view_binding_name": "drop_one_mode",
     "$toggle_group_forced_index": 2,
     "$button_content": "common.drop_one_icon"
   },
-
   "drop_all@common.modes_toggle_base": {
     "$toggle_view_binding_name": "drop_all_mode",
     "$toggle_group_forced_index": 3,
     "$button_content": "common.drop_all_icon"
   },
-
   "default_icon": {
     "type": "image",
     "texture": "textures/ui/containers/quick_loot/default",
-    "size": [ 16, 16 ]
+    "size": [
+      16,
+      16
+    ]
   },
-
   "quick_loot_icon": {
     "type": "image",
     "texture": "textures/ui/containers/quick_loot/auto_place_all",
-    "size": [ 16, 16 ]
+    "size": [
+      16,
+      16
+    ]
   },
-
   "drop_one_icon": {
     "type": "image",
     "texture": "textures/ui/containers/quick_loot/drop_one",
-    "size": [ 16, 16 ]
+    "size": [
+      16,
+      16
+    ]
   },
-
   "drop_all_icon": {
     "type": "image",
     "texture": "textures/ui/containers/quick_loot/drop_all",
-    "size": [ 16, 16 ]
+    "size": [
+      16,
+      16
+    ]
   }
 }
-
