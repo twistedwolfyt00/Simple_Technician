@@ -138,12 +138,12 @@
   },
   "ql_bg": {
     "type": "panel",
-    "anchor_from": "$ql_anchor",
-    "anchor_to": "$ql_anchor",
+    "anchor_from": "$ql_anchor_from",
+    "anchor_to": "$ql_anchor_to",
     "$ql_anchor|default": "left_middle",
     "$ql_offset|default": [
-      171,
-      -77
+      2,
+      4
     ],
     "offset": "$ql_offset",
     "size": [
@@ -197,7 +197,9 @@
           ]
         }
       }
-    ]
+    ],
+    "$ql_anchor_from|default": "top_right",
+    "$ql_anchor_to|default": "top_left"
   },
   "modes_toggle_base@common_toggles.light_content_toggle": {
     "$radio_toggle_group": true,
@@ -206,7 +208,8 @@
     "size": [
       20,
       20
-    ]
+    ],
+    "focus_enabled": false
   },
   "default@common.modes_toggle_base": {
     "$toggle_view_binding_name": "default_mode",
@@ -260,5 +263,25 @@
       16,
       16
     ]
+  },
+  "dialog_background_hollow_3": {
+    "type": "image",
+    "texture": "textures/ui/containers/panel/crafting_inventory",
+    "nineslice_size": 4
+  },
+  "light_button_default": {
+    "type": "image",
+    "texture": "textures/ui/containers/buttons/quick_craft_button",
+    "nineslice_size": 3
+  },
+  "light_button_hover": {
+    "type": "image",
+    "texture": "textures/ui/containers/buttons/quick_craft_button_hover",
+    "nineslice_size": 3
+  },
+  "light_button_pressed": {
+    "type": "image",
+    "texture": "textures/ui/containers/buttons/quick_craft_button_pressed",
+    "nineslice_size": 3
   }
 }

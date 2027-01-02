@@ -4,15 +4,27 @@
     "name": "Simple Technician",
     "description": "Pack modular de utilidad, UI oscura, PvP y herramientas técnicas para Minecraft Bedrock 1.26.71.1",
     "uuid": "8f4c1a20-7b3e-4d91-9c52-1a6e8f0d3b41",
-    "version": [ 1, 0, 0 ],
-    "min_engine_version": [ 1, 21, 0 ]
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
   },
   "modules": [
     {
       "description": "Simple Technician Core Resources",
       "type": "resources",
       "uuid": "3e9b5c12-4a8d-4f10-b673-9d2c4e8a1f50",
-      "version": [ 1, 0, 0 ]
+      "version": [
+        1,
+        0,
+        0
+      ]
     }
   ],
   "subpacks": [

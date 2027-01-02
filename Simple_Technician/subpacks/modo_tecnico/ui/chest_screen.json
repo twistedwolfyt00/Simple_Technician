@@ -23,9 +23,10 @@
           },
           {
             "st_ql@common.ql_bg": {
-              "$ql_anchor": "right_top",
+              "$ql_anchor_from": "top_right",
+              "$ql_anchor_to": "top_left",
               "$ql_offset": [
-                22,
+                2,
                 4
               ]
             }
@@ -52,9 +53,10 @@
           },
           {
             "st_ql@common.ql_bg": {
-              "$ql_anchor": "right_top",
+              "$ql_anchor_from": "top_right",
+              "$ql_anchor_to": "top_left",
               "$ql_offset": [
-                22,
+                2,
                 4
               ]
             }
