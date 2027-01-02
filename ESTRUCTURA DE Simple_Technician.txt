@@ -889,6 +889,8 @@
 │   └── textures
 │       ├── beacon.png
 │       ├── big_spawn.png
+│       ├── black_ovr.json
+│       ├── black_ovr.png
 │       ├── blocks
 │       │   ├── fire_0.png
 │       │   ├── fire_1.png
@@ -922,6 +924,8 @@
 │       │   ├── piston_top_sticky.png
 │       │   ├── soul_fire_0.png
 │       │   └── soul_fire_1.png
+│       ├── border.json
+│       ├── border.png
 │       ├── buried_treasure.png
 │       ├── chunk.png
 │       ├── crop_water.png
@@ -1213,7 +1217,8 @@
 │       │   │       ├── drop_all.png
 │       │   │       ├── drop_one.png
 │       │   │       ├── hotbar.png
-│       │   │       └── inventory.png
+│       │   │       ├── inventory.png
+│       │   │       └── order.png
 │       │   ├── custom_hotbars
 │       │   │   ├── 0
 │       │   │   │   ├── hotbar_end.png
@@ -1341,4 +1346,4 @@
     ├── list_empty_files.py
     └── merge_mobs.py
 
-135 directories, 1207 files
+135 directories, 1212 files
