@@ -887,10 +887,15 @@
 │   │   ├── pt_BR.lang
 │   │   └── ru_RU.lang
 │   └── textures
+│       ├── Black.json
+│       ├── Black.png
 │       ├── beacon.png
 │       ├── big_spawn.png
+│       ├── bl_bt.json
+│       ├── bl_bt.png
 │       ├── black_ovr.json
 │       ├── black_ovr.png
+│       ├── blank.png
 │       ├── blocks
 │       │   ├── fire_0.png
 │       │   ├── fire_1.png
@@ -927,6 +932,10 @@
 │       ├── border.json
 │       ├── border.png
 │       ├── buried_treasure.png
+│       ├── button.json
+│       ├── button.png
+│       ├── button_p.json
+│       ├── button_p.png
 │       ├── chunk.png
 │       ├── crop_water.png
 │       ├── crosshair
@@ -983,6 +992,8 @@
 │       │           └── rgb
 │       │               ├── empty_xp_bar.png
 │       │               └── full_xp_bar.png
+│       ├── hb.json
+│       ├── hb.png
 │       ├── items
 │       │   ├── apple_golden.png
 │       │   ├── arrow.png
@@ -1033,6 +1044,9 @@
 │       │   ├── light_level_indicator.png
 │       │   └── sky_light_level_indicator.png
 │       ├── pillager_target.png
+│       ├── purpleBorder.png
+│       ├── red.json
+│       ├── red.png
 │       ├── scare_radius.png
 │       ├── sim_distance.png
 │       ├── slime
@@ -1346,4 +1360,4 @@
     ├── list_empty_files.py
     └── merge_mobs.py
 
-135 directories, 1212 files
+135 directories, 1226 files
