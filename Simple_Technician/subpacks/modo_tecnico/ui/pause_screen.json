@@ -2,7 +2,7 @@
   "namespace": "pause",
   "st_pause_config_button@common_toggles.light_text_toggle": {
     "size": [
-      150,
+      160,
       22
     ],
     "$toggle_name": "st_pause_adv_toggle",
