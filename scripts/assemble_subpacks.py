@@ -1,5 +1,7 @@
 import os
 import json
+import zlib
+import struct
 import shutil
 
 ROOT = "Simple_Technician"
@@ -34,30 +36,37 @@ for item in os.listdir("."):
         shutil.copy2(src, dst)
         os.remove(src)
 
-SHARED_ASSETS = {"textures", "models", "font", "animations", "animation_controllers", "render_controllers"}
-ALLOWED_ROOT = {"manifest.json", "pack_icon.png", "texts", "subpacks"} | SHARED_ASSETS
+ZEN_UI_FILES = {
+    "background_panel.png", "button_border.png", "button_border_hover.png",
+    "button_border_pressed.png", "cell_image.png", "cell_image_invert.png",
+    "crafting_grid_background.png", "crafting_grid_background_opaque.png",
+    "dark_bg.png", "dialog_background.png", "dialog_background_opaque.png",
+    "header_bar.png", "hotbar_slot.png", "inventory_background.png",
+    "inventory_slot.png", "panel_outline.png", "recipe_back_panel.png",
+    "recipe_book_dark_button.png", "recipe_book_dark_button_pressed.png",
+    "recipe_book_light_button.png", "recipe_book_light_button_pressed.png",
+    "scroller_left_track.png", "scroller_right_track.png", "scroller_track.png",
+    "scroller_track_inventory.png", "scroller_track_recipe.png", "slots_bg.png",
+    "spyglass_scope.png", "toolbar_background.png"
+}
 
-for item in os.listdir(ROOT):
-    src = os.path.join(ROOT, item)
-    if item in ALLOWED_ROOT:
-        continue
-    if item == "ui":
-        for sp in ["aventura", "modo_tecnico", "personalizado"]:
-            dst = os.path.join(ROOT, "subpacks", sp, "ui")
-            shutil.copytree(src, dst, dirs_exist_ok=True)
-        shutil.rmtree(src)
-    else:
-        dst_trash = os.path.join(TRASH, item)
-        if os.path.exists(dst_trash):
-            shutil.rmtree(dst_trash) if os.path.isdir(dst_trash) else os.remove(dst_trash)
-        shutil.move(src, dst_trash)
-for sp in ["aventura", "modo_tecnico", "personalizado"]:
-    sp_dir = os.path.join(ROOT, "subpacks", sp)
-    for asset_folder in SHARED_ASSETS:
-        sp_asset = os.path.join(sp_dir, asset_folder)
-        if os.path.exists(sp_asset):
-            shutil.copytree(sp_asset, os.path.join(ROOT, asset_folder), dirs_exist_ok=True)
-            shutil.rmtree(sp_asset)
+root_ui_tex = os.path.join(ROOT, "textures", "ui")
+for zf in ZEN_UI_FILES:
+    zpath = os.path.join(root_ui_tex, zf)
+    if os.path.exists(zpath):
+        os.remove(zpath)
+def make_transparent_png(path):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    raw = b"\x00\x00\x00\x00\x00"
+    compressed = zlib.compress(raw)
+    def chunk(tag, data):
+        return struct.pack("!I", len(data)) + tag + data + struct.pack("!I", zlib.crc32(tag + data) & 0xffffffff)
+    ihdr = struct.pack("!IIBBBBB", 1, 1, 8, 6, 0, 0, 0)
+    png = b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", ihdr) + chunk(b"IDAT", compressed) + chunk(b"IEND", b"")
+    with open(path, "wb") as f:
+        f.write(png)
+
+make_transparent_png(os.path.join(ROOT, "textures", "ui", "null.png"))
 
 pvp_dir = os.path.join(ROOT, "subpacks", "modo_pvp")
 tech_dir = os.path.join(ROOT, "subpacks", "modo_tecnico")
@@ -85,4 +94,4 @@ os.makedirs(os.path.dirname(fb_path), exist_ok=True)
 with open(fb_path, "w", encoding="utf-8") as f:
     json.dump(BASE_FLIPBOOK, f, indent=2)
 
-print("Arquitectura sin duplicados y modo personalizado completos.")
+print("Texturas ZenXvedaUl aisladas de la raiz y null.png generado.")
