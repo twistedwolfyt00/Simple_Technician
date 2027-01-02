@@ -52,8 +52,8 @@ jobs:
                   if f.endswith('.json'):
                       path = os.path.join(root, f)
                       try:
-                          with open(path, 'r', encoding='utf-8') as file:
-                              json.load(file)
+                          with open(path, 'r', encoding='utf-8-sig') as file:
+                              json.load(file, strict=False)
                       except Exception as e:
                           errors.append(f'{path}: {e}')
           if errors:

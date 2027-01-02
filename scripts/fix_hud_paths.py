@@ -40,7 +40,7 @@ for root_dir, _, files in os.walk(ROOT):
             updated = updated.replace(old, new)
 
         try:
-            parsed = json.loads(updated)
+            parsed = json.loads(updated, strict=False)
             formatted = json.dumps(parsed, indent=2, ensure_ascii=False)
             if formatted != raw.strip():
                 with open(path, "w", encoding="utf-8") as file:
@@ -51,6 +51,7 @@ for root_dir, _, files in os.walk(ROOT):
                 with open(path, "w", encoding="utf-8") as file:
                     file.write(updated)
                 fixed_count += 1
+
 UI_SCREENS_CONTENT = {
     "brewing_stand_screen.json": {
         "namespace": "brewing_stand",
