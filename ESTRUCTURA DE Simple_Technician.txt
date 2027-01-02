@@ -149,6 +149,7 @@
 │   │   │       │   ├── _defs.json
 │   │   │       │   └── main.json
 │   │   │       ├── pack_settings_screen.json
+│   │   │       ├── pause_screen.json
 │   │   │       ├── rainbow.json
 │   │   │       ├── smithing_table_2_screen.json
 │   │   │       ├── st_common.json
@@ -591,6 +592,7 @@
 │   │   │       │   ├── _defs.json
 │   │   │       │   └── main.json
 │   │   │       ├── pack_settings_screen.json
+│   │   │       ├── pause_screen.json
 │   │   │       ├── rainbow.json
 │   │   │       ├── smithing_table_2_screen.json
 │   │   │       ├── st_common.json
@@ -861,6 +863,7 @@
 │   │           │   ├── _defs.json
 │   │           │   └── main.json
 │   │           ├── pack_settings_screen.json
+│   │           ├── pause_screen.json
 │   │           ├── rainbow.json
 │   │           ├── smithing_table_2_screen.json
 │   │           ├── st_common.json
@@ -1064,7 +1067,6 @@
 │       ├── terrain_texture.json
 │       ├── torch_light.png
 │       ├── ui
-│       │   ├── background_panel.png
 │       │   ├── boss
 │       │   │   ├── dragonhead.png
 │       │   │   ├── ender_dragon_empty_progress_bar.png
@@ -1077,11 +1079,6 @@
 │       │   │   ├── withereye.png
 │       │   │   ├── witherhead.png
 │       │   │   └── witheroverlay.png
-│       │   ├── button_border.png
-│       │   ├── button_border_hover.png
-│       │   ├── button_border_pressed.png
-│       │   ├── cell_image.png
-│       │   ├── cell_image_invert.png
 │       │   ├── containers
 │       │   │   ├── animations
 │       │   │   │   ├── anvil_hammer.png
@@ -1217,8 +1214,6 @@
 │       │   │       ├── drop_one.png
 │       │   │       ├── hotbar.png
 │       │   │       └── inventory.png
-│       │   ├── crafting_grid_background.png
-│       │   ├── crafting_grid_background_opaque.png
 │       │   ├── custom_hotbars
 │       │   │   ├── 0
 │       │   │   │   ├── hotbar_end.png
@@ -1299,11 +1294,6 @@
 │       │   │   ├── 7.png
 │       │   │   ├── 8.png
 │       │   │   └── 9.png
-│       │   ├── dark_bg.png
-│       │   ├── dialog_background.png
-│       │   ├── dialog_background_opaque.png
-│       │   ├── header_bar.png
-│       │   ├── hotbar_slot.png
 │       │   ├── hud_images
 │       │   │   ├── ch_ic_s.png
 │       │   │   ├── ch_prev.jpeg
@@ -1328,35 +1318,20 @@
 │       │   │   ├── rxic.png
 │       │   │   ├── sd_nether.png
 │       │   │   └── sd_overworld.png
-│       │   ├── inventory_background.png
-│       │   ├── inventory_slot.png
-│       │   ├── panel_outline.png
-│       │   ├── recipe_back_panel.png
-│       │   ├── recipe_book_dark_button.png
-│       │   ├── recipe_book_dark_button_pressed.png
-│       │   ├── recipe_book_light_button.png
-│       │   ├── recipe_book_light_button_pressed.png
-│       │   ├── riyo_modules
-│       │   │   └── container_guide
-│       │   │       ├── best_item_enchantment_icon.png
-│       │   │       ├── best_item_enchantment_order_icon.png
-│       │   │       ├── border.json
-│       │   │       ├── border.png
-│       │   │       ├── color_codes_icon.png
-│       │   │       ├── experience_orb.png
-│       │   │       ├── formatting_codes_icon.png
-│       │   │       ├── nametag_easter_eggs_icon.png
-│       │   │       ├── section_sign.png
-│       │   │       ├── shield.png
-│       │   │       └── xp.png
-│       │   ├── scroller_left_track.png
-│       │   ├── scroller_right_track.png
-│       │   ├── scroller_track.png
-│       │   ├── scroller_track_inventory.png
-│       │   ├── scroller_track_recipe.png
-│       │   ├── slots_bg.png
-│       │   ├── spyglass_scope.png
-│       │   └── toolbar_background.png
+│       │   ├── null.png
+│       │   └── riyo_modules
+│       │       └── container_guide
+│       │           ├── best_item_enchantment_icon.png
+│       │           ├── best_item_enchantment_order_icon.png
+│       │           ├── border.json
+│       │           ├── border.png
+│       │           ├── color_codes_icon.png
+│       │           ├── experience_orb.png
+│       │           ├── formatting_codes_icon.png
+│       │           ├── nametag_easter_eggs_icon.png
+│       │           ├── section_sign.png
+│       │           ├── shield.png
+│       │           └── xp.png
 │       └── witch_hut.png
 └── scripts
     ├── assemble_subpacks.py
@@ -1366,4 +1341,4 @@
     ├── list_empty_files.py
     └── merge_mobs.py
 
-135 directories, 1232 files
+135 directories, 1207 files
